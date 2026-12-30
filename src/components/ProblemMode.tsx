@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { SECTION_META } from '../types/study';
+import { SECTION_META, SECTION_ORDER } from '../types/study';
 import type {
   AtomicQA,
   MasteryStatus,
@@ -153,7 +153,7 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
             onChange={(e) => setPageFilter(e.target.value)}
             className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700"
           >
-            <option value="all">전체 페이지 (63~80쪽)</option>
+            <option value="all">전체 문제 페이지</option>
             {availableProblemPages.map((p) => (
               <option key={p} value={String(p)}>
                 p.{p}
@@ -167,10 +167,11 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
             className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700"
           >
             <option value="all">전체 문제 ({problems.length})</option>
-            <option value="inquiry_63">탐구 활동 (63쪽)</option>
-            <option value="basic_64_67">내신 기초 문제 (64~67쪽)</option>
-            <option value="advanced_68_75">실력 향상 문제 (68~75쪽)</option>
-            <option value="csat_76_80">수능 유형 문제 (76~80쪽)</option>
+            {SECTION_ORDER.filter((sec) => problems.some((p) => p.section === sec)).map((sec) => (
+              <option key={sec} value={sec}>
+                {SECTION_META[sec].shortTitle}
+              </option>
+            ))}
           </select>
 
           <select

@@ -35,7 +35,7 @@ export function App() {
   const [qaInitialStatus, setQaInitialStatus] = useState<
     'all' | 'unstudied' | 'weak_all' | MasteryStatus
   >('all');
-  const [qaInitialPage, setQaInitialPage] = useState<number | 'all'>(50);
+  const [qaInitialPage, setQaInitialPage] = useState<number | 'all'>(8);
   const [headerPageInput, setHeaderPageInput] = useState('');
   const [probInitialSection, setProbInitialSection] = useState<SectionId | 'all'>('all');
   const [focusedProblemId, setFocusedProblemId] = useState<string | null>(null);
@@ -128,7 +128,7 @@ export function App() {
                 통합과학1 최소단위 Q&A
               </div>
               <div className="text-[11px] text-slate-500 font-medium">
-                Ⅱ-1. 원소의 생성과 규칙성 (50~80쪽)
+                EBS 개념완성 통합과학1 전 범위 (8~184쪽)
               </div>
             </div>
           </button>
@@ -195,25 +195,25 @@ export function App() {
               onSubmit={(e) => {
                 e.preventDefault();
                 const num = Number(headerPageInput.trim());
-                if (num >= 50 && num <= 80) {
+                if (num >= 8 && num <= 184) {
                   setQaInitialSection('all');
                   setQaInitialStatus('all');
                   setQaInitialPage(num);
                   setActiveTab('qa');
                   setHeaderPageInput('');
                 } else {
-                  alert('50~80 사이의 페이지 번호를 입력해 주세요.');
+                  alert('8~184 사이의 페이지 번호를 입력해 주세요.');
                 }
               }}
               className="hidden sm:flex items-center gap-1 mr-1"
             >
               <input
                 type="number"
-                min={50}
-                max={80}
+                min={8}
+                max={184}
                 value={headerPageInput}
                 onChange={(e) => setHeaderPageInput(e.target.value)}
-                placeholder="쪽(50~80)"
+                placeholder="쪽(8~184)"
                 className="w-24 rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5 text-xs font-semibold text-slate-700 focus:bg-white focus:border-indigo-400 focus:outline-none"
               />
               <button

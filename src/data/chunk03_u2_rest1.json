@@ -1,0 +1,6214 @@
+{
+  "qas": [
+    {
+      "id": "u2r-qa-p48-01",
+      "page": 48,
+      "section": "u2_intro_48_49",
+      "subtopic": "중단원 핵심 정리",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.48 이 단원의 핵심 - 우주 초기의 원소",
+      "question": "천체에서 방출되는 빛을 분석하여 우주를 구성하는 원소의 종류를 알아내는 방법은 무엇인가?",
+      "answer": "원소의 스펙트럼 분석",
+      "explanation": "천체의 스펙트럼 분석을 통해 우주를 구성하고 있는 원소의 종류를 알 수 있다.",
+      "tags": [
+        "스펙트럼",
+        "우주 초기 원소"
+      ]
+    },
+    {
+      "id": "u2r-qa-p48-02",
+      "page": 48,
+      "section": "u2_intro_48_49",
+      "subtopic": "중단원 핵심 정리",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.48 이 단원의 핵심 - 빅뱅 우주론",
+      "question": "빅뱅 우주론의 핵심 내용은 무엇인가?",
+      "answer": "물질과 에너지가 모인 한 점에서 대폭발이 일어나고 이후 계속 우주가 팽창하면서 수소와 헬륨이 만들어졌다는 이론이다.",
+      "explanation": "빅뱅 우주론은 우주 초기 대폭발과 팽창 과정을 통해 우주를 구성하는 수소와 헬륨이 생성되었음을 설명한다.",
+      "tags": [
+        "빅뱅 우주론",
+        "수소",
+        "헬륨"
+      ]
+    },
+    {
+      "id": "u2r-qa-p48-03",
+      "page": 48,
+      "section": "u2_intro_48_49",
+      "subtopic": "중단원 핵심 정리",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.48 이 단원의 핵심 - 별의 진화와 원소의 생성",
+      "question": "별의 질량에 따라 핵융합 반응으로 생성될 수 있는 가장 무거운 원소와 철보다 무거운 원소의 생성 과정은?",
+      "answer": "태양과 비슷한 별은 탄소까지, 태양보다 훨씬 큰 별은 철까지 핵융합으로 만들며, 철보다 무거운 원소는 초신성 폭발 과정에서 만들어진다.",
+      "explanation": "질량이 태양과 비슷한 별에서는 탄소까지, 질량이 태양보다 훨씬 큰 별에서는 철까지 핵융합 반응으로 생성되며 이후 초신성 폭발로 철보다 무거운 원소가 만들어진다.",
+      "tags": [
+        "별의 진화",
+        "핵융합",
+        "초신성 폭발"
+      ]
+    },
+    {
+      "id": "u2r-qa-p48-04",
+      "page": 48,
+      "section": "u2_intro_48_49",
+      "subtopic": "중단원 핵심 정리",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.48 이 단원의 핵심 - 태양계의 형성",
+      "question": "태양과 행성은 각각 어떻게 형성되었는가?",
+      "answer": "태양은 성운이 수축해서 형성된 별이고, 지구형 행성과 목성형 행성은 미행성체들이 충돌·병합하여 형성되었다.",
+      "explanation": "성운의 수축으로 원시 태양이 생기고 원반의 미행성체들이 충돌·병합하여 지구형 행성과 목성형 행성이 되었다.",
+      "tags": [
+        "태양계 형성",
+        "미행성체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p48-05",
+      "page": 48,
+      "section": "u2_intro_48_49",
+      "subtopic": "중단원 핵심 정리",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.48 이 단원의 핵심 - 원소의 주기성",
+      "question": "원소의 주기성이란 무엇이며, 같은 족 원소의 화학적 성질이 비슷한 까닭은?",
+      "answer": "원소를 원자 번호 순서대로 배열할 때 화학적 성질이 비슷한 원소가 일정한 간격으로 나타나는 현상이며, 같은 족 원소는 원자가 전자 수가 같아 화학적 성질이 비슷하다.",
+      "explanation": "주기율표에서 1족 원소는 알칼리 금속(수소 제외), 17족 원소는 할로젠이며, 같은 족 원소는 원자가 전자 수가 같아서 화학적 성질이 비슷하다.",
+      "tags": [
+        "원소의 주기성",
+        "원자가 전자 수",
+        "알칼리 금속",
+        "할로젠"
+      ]
+    },
+    {
+      "id": "u2r-qa-p48-06",
+      "page": 48,
+      "section": "u2_intro_48_49",
+      "subtopic": "중단원 핵심 정리",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.48 이 단원의 핵심 - 이온 결합과 공유 결합",
+      "question": "이온 결합과 공유 결합의 형성 원리와 전기 전도성 특징은?",
+      "answer": "이온 결합은 금속과 비금속 원소 사이 양이온과 음이온의 정전기적 인력으로, 공유 결합은 비금속 원소 사이 전자쌍 공유로 형성되며, 두 물질은 상태에 따라 전기 전도성이 다르다.",
+      "explanation": "이온 결합 물질은 고체에서 전기 전도성이 없으나 액체·수용액에서 전기 전도성이 있고, 공유 결합 물질은 대부분 전기 전도성이 없다.",
+      "tags": [
+        "이온 결합",
+        "공유 결합",
+        "전기 전도성"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-01",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "스펙트럼",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.49 1-(1) 스펙트럼의 정의",
+      "question": "스펙트럼이란 무엇인가?",
+      "answer": "빛을 분광기나 프리즘에 통과시킬 때 빛이 나누어지면서 만들어지는 색의 띠이다.",
+      "explanation": "빛이 파장에 따라 굴절되는 정도가 다르기 때문에 프리즘이나 분광기를 통과하면 여러 색의 띠로 나누어진다.",
+      "figure": "figures/u2r_p049_spectrum.png",
+      "figureCaption": "연속 스펙트럼, 흡수 스펙트럼, 방출 스펙트럼의 비교",
+      "tags": [
+        "스펙트럼",
+        "프리즘"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-02",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "스펙트럼",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.49 THE 알기 ① 스펙트럼",
+      "question": "프리즘을 통과한 빛이 스펙트럼으로 나누어지는 물리적 원리는 무엇인가?",
+      "answer": "빛이 파장에 따라 굴절되는 정도가 다르기 때문이다.",
+      "explanation": "파장이 다른 빛은 프리즘에서 굴절률이 달라 서로 다른 각도로 꺾여 색의 띠를 만든다.",
+      "tags": [
+        "스펙트럼",
+        "파장",
+        "굴절"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-03",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "스펙트럼",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.49 1-(2) 연속 스펙트럼",
+      "question": "연속 스펙트럼은 어떤 빛을 프리즘에 통과시킬 때 나타나는가?",
+      "answer": "백열등과 같은 광원에서 방출한 빛을 프리즘에 통과시키면 연속적인 색의 띠가 나타난다.",
+      "explanation": "고온의 광원(백열등 등)에서 나온 빛을 프리즘에 통과시키면 끊김 없는 연속적인 색의 띠인 연속 스펙트럼이 만들어진다.",
+      "figure": "figures/u2r_p049_spectrum.png",
+      "figureCaption": "연속 스펙트럼, 흡수 스펙트럼, 방출 스펙트럼의 비교",
+      "tags": [
+        "연속 스펙트럼",
+        "백열등"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-04",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "스펙트럼",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.49 1-(2) 흡수 스펙트럼",
+      "question": "흡수 스펙트럼은 어떻게 형성되며 어떤 모습으로 관찰되는가?",
+      "answer": "광원에서 나온 빛이 저온의 기체를 통과한 후 프리즘을 통과하면 연속 스펙트럼을 배경으로 검은 선이 나타난다.",
+      "explanation": "저온의 기체가 특정 파장의 빛을 흡수하기 때문에 연속 스펙트럼 바탕에 검은 흡수선이 나타난다.",
+      "figure": "figures/u2r_p049_spectrum.png",
+      "figureCaption": "연속 스펙트럼, 흡수 스펙트럼, 방출 스펙트럼의 비교",
+      "tags": [
+        "흡수 스펙트럼",
+        "저온의 기체",
+        "흡수선"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-05",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "스펙트럼",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.49 THE 알기 ② 흡수 스펙트럼",
+      "question": "별에서 나오는 빛을 분광기로 관찰할 때 흡수 스펙트럼이 나타나는 까닭은?",
+      "answer": "별의 표면에서 나온 빛이 상대적으로 온도가 낮은 별의 대기를 통과하면서 대기 중 원소가 특정 파장의 빛을 흡수하기 때문이다.",
+      "explanation": "별의 표면 빛 자체는 연속 스펙트럼이지만, 상대적으로 저온인 별의 대기를 지나면서 대기에 있는 원소가 특정 파장의 빛을 흡수하여 검은 선(흡수선)이 생긴다.",
+      "tags": [
+        "흡수 스펙트럼",
+        "별의 대기",
+        "태양 스펙트럼"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-06",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "스펙트럼",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.49 1-(2) 방출 스펙트럼",
+      "question": "방출 스펙트럼은 어떻게 형성되며 어떤 모습으로 관찰되는가?",
+      "answer": "기체 방전관과 같이 고온의 특정 원소가 내는 빛이 프리즘을 통과하면 검은 바탕에 몇 가지 색깔의 밝은 선이 나타난다.",
+      "explanation": "고온의 기체 원소가 특정 파장의 빛만 방출하므로 검은 바탕에 밝은 선(방출선)으로 이루어진 방출 스펙트럼이 나타난다.",
+      "figure": "figures/u2r_p049_spectrum.png",
+      "figureCaption": "연속 스펙트럼, 흡수 스펙트럼, 방출 스펙트럼의 비교",
+      "tags": [
+        "방출 스펙트럼",
+        "고온의 기체",
+        "기체 방전관"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-07",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "원소의 선 스펙트럼",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.49 1-(3) 원소의 선 스펙트럼 특징",
+      "question": "원소의 선 스펙트럼에서 같은 원소의 흡수선과 방출선의 위치 관계 및 원소별 차이는?",
+      "answer": "한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 동일하며, 선의 위치·굵기·개수는 원소에 따라 다르다.",
+      "explanation": "원소는 저마다 고유의 스펙트럼을 나타내므로 별·은하 등 천체에서 방출되는 빛의 스펙트럼을 분석하면 우주에 존재하는 원소의 정보를 얻을 수 있다.",
+      "tags": [
+        "선 스펙트럼",
+        "흡수선",
+        "방출선",
+        "원소 분석"
+      ]
+    },
+    {
+      "id": "u2r-qa-p49-08",
+      "page": 49,
+      "section": "u2_intro_48_49",
+      "subtopic": "원소의 선 스펙트럼",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.49 THE 알기 ③ 원소의 선 스펙트럼 원리",
+      "question": "원소마다 고유한 선 스펙트럼이 나타나는 미시적 원인은 무엇인가?",
+      "answer": "원자핵 주위 전자가 에너지 준위가 다른 곳으로 전이할 때 에너지 준위 차이에 해당하는 빛을 방출하거나 흡수하는데, 원소마다 전자 수와 에너지 준위가 다르기 때문이다.",
+      "explanation": "원소마다 전자의 수가 다르고 전자의 에너지 준위도 다르므로 방출하거나 흡수하는 빛의 파장이 달라져 원소마다 고유한 선 스펙트럼이 나타난다.",
+      "tags": [
+        "선 스펙트럼",
+        "에너지 준위",
+        "전자 전이"
+      ]
+    },
+    {
+      "id": "u2r-qa-c21-1",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 전자 배치",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.81 수능 21번 발문 분석",
+      "question": "원자 X~Z의 원자가 전자 수가 각각 1, 3, 6이고 안정한 이온 X^(a+), Y^(b+), Z^(c-)가 모두 네온(Ne)과 같은 전자 배치를 이룰 때 X, Y, Z는 각각 어떤 원소이며 a, b, c는?",
+      "answer": "X=Na(3주기 1족, a=1), Y=Al(3주기 13족, b=3), Z=O(2주기 16족, c=2)",
+      "explanation": "전자 배치가 전자 10개(Ne)이므로 전자를 잃어 양이온이 된 X, Y는 3주기 원소(Na+, Al3+), 전자를 얻어 음이온이 된 Z는 2주기 원소(O2-)이다.",
+      "problemId": "u2r-prob-c21",
+      "tags": [
+        "이온의 전자 배치",
+        "네온",
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c21-2",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 전자 배치",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 21번 ㄱ (O)",
+      "question": "[21번 ㄱ] X^(a+), Y^(b+), Z^(c-)에서 b > c이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Y는 13족 원소 Al이므로 b=3, Z는 16족 원소 O이므로 c=2이다. 따라서 b > c이다.",
+      "problemId": "u2r-prob-c21",
+      "tags": [
+        "이온 전하"
+      ]
+    },
+    {
+      "id": "u2r-qa-c21-3",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 전자 배치",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.81 수능 21번 ㄴ (X)",
+      "question": "[21번 ㄴ] 원자 번호는 Z > X이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "원자 번호는 X(Na)가 11, Z(O)가 8이므로 X > Z이다.",
+      "problemId": "u2r-prob-c21",
+      "tags": [
+        "원자 번호"
+      ]
+    },
+    {
+      "id": "u2r-qa-c21-4",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 전자 배치",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 21번 ㄷ (O)",
+      "question": "[21번 ㄷ] X2Z는 액체 상태에서 전기 전도성이 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "X2Z(Na2O)는 금속 원소 X(Na)와 비금속 원소 Z(O)가 결합한 이온 결합 물질이므로 액체 상태에서 전기 전도성이 있다.",
+      "problemId": "u2r-prob-c21",
+      "tags": [
+        "이온 결합 물질",
+        "전기 전도성"
+      ]
+    },
+    {
+      "id": "u2r-qa-c22-1",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온의 전자 배치와 주기율",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.81 수능 22번 발문 분석",
+      "question": "이온 X+, Y2-가 네온(Ne)과 같은 전자 배치(전자 10개), Z2-가 아르곤(Ar)과 같은 전자 배치(전자 18개)일 때 X, Y, Z는 각각 어떤 원소인가?",
+      "answer": "X=Na(3주기 1족), Y=O(2주기 16족), Z=S(3주기 16족)",
+      "explanation": "X+는 전자 10개이므로 원래 전자 11개인 Na, Y2-는 전자 10개이므로 원래 전자 8개인 O, Z2-는 전자 18개이므로 원래 전자 16개인 S이다.",
+      "problemId": "u2r-prob-c22",
+      "tags": [
+        "이온의 전자 배치",
+        "주기율"
+      ]
+    },
+    {
+      "id": "u2r-qa-c22-2",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온의 전자 배치와 주기율",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 22번 ㄱ (O)",
+      "question": "[22번 ㄱ] X(Na)와 Z(S)는 같은 주기 원소이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "X(Na)와 Z(S)는 모두 3주기 원소이다.",
+      "problemId": "u2r-prob-c22",
+      "tags": [
+        "같은 주기"
+      ]
+    },
+    {
+      "id": "u2r-qa-c22-3",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온의 전자 배치와 주기율",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 22번 ㄴ (O)",
+      "question": "[22번 ㄴ] Y(O)와 Z(S)는 원자가 전자 수가 같다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Y(O)와 Z(S)는 모두 16족 원소이므로 원자가 전자 수가 6으로 같다.",
+      "problemId": "u2r-prob-c22",
+      "tags": [
+        "원자가 전자 수",
+        "16족"
+      ]
+    },
+    {
+      "id": "u2r-qa-c22-4",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온의 전자 배치와 주기율",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 22번 ㄷ (O)",
+      "question": "[22번 ㄷ] 원자핵 속 양성자 수는 Z(S)가 Y(O)의 2배이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Y(O)와 Z(S)의 원자 번호는 각각 8, 16이고 원자핵 속 양성자 수는 원자 번호와 같으므로 Z(16)가 Y(8)의 2배이다.",
+      "problemId": "u2r-prob-c22",
+      "tags": [
+        "양성자 수",
+        "원자 번호"
+      ]
+    },
+    {
+      "id": "u2r-qa-c23-1",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합 모형",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.81 수능 23번 발문 분석",
+      "question": "이온 결합 화합물 AB와 CD에서 A+는 전자 2개(He), B-는 전자 10개(Ne), C+는 전자 10개(Ne), D-는 전자 18개(Ar)일 때 A~D는 각각 어떤 원소인가?",
+      "answer": "A=Li(2주기 1족), B=F(2주기 17족), C=Na(3주기 1족), D=Cl(3주기 17족)",
+      "explanation": "각 이온의 전자 수에서 전하량만큼 되돌리면 원자 번호가 3(Li), 9(F), 11(Na), 17(Cl)임을 알 수 있다.",
+      "problemId": "u2r-prob-c23",
+      "tags": [
+        "이온 결합",
+        "알칼리 금속",
+        "할로젠"
+      ]
+    },
+    {
+      "id": "u2r-qa-c23-2",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합 모형",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 23번 ㄱ (O)",
+      "question": "[23번 ㄱ] A(Li)와 C(Na)는 알칼리 금속이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "A(Li)와 C(Na)는 각각 2주기 1족, 3주기 1족 원소이므로 알칼리 금속이다.",
+      "problemId": "u2r-prob-c23",
+      "tags": [
+        "알칼리 금속"
+      ]
+    },
+    {
+      "id": "u2r-qa-c23-3",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합 모형",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 23번 ㄴ (O)",
+      "question": "[23번 ㄴ] B(F)와 D(Cl)는 화학적 성질이 비슷하다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "B(F)와 D(Cl)는 모두 17족 원소인 할로젠이므로 원자가 전자 수가 7로 같아 화학적 성질이 비슷하다.",
+      "problemId": "u2r-prob-c23",
+      "tags": [
+        "할로젠",
+        "화학적 성질"
+      ]
+    },
+    {
+      "id": "u2r-qa-c23-4",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합 모형",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.81 수능 23번 ㄷ (X)",
+      "question": "[23번 ㄷ] A~D 중 3주기 원소는 3가지이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "A(Li), B(F)는 2주기 원소이고, 3주기 원소는 C(Na), D(Cl) 2가지이다.",
+      "problemId": "u2r-prob-c23",
+      "tags": [
+        "3주기 원소"
+      ]
+    },
+    {
+      "id": "u2r-qa-c24-1",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "원자가 전자 수와 전자 껍질 수",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.81 수능 24번 그래프 해석",
+      "question": "전자 껍질 수와 원자가 전자 수가 A(1, 0), B(3, 1), C(1, 1), D(2, 6), E(3, 7)일 때 A~E는 각각 어떤 원소인가?",
+      "answer": "A=He, B=Na, C=H, D=O, E=Cl",
+      "explanation": "전자 껍질 수는 주기와 같고 원자가 전자 수가 0, 1, 6, 7인 원소는 각각 18족, 1족, 16족, 17족 원소이다.",
+      "figure": "figures/u2r_p081_q24.png",
+      "figureCaption": "원자 A~E의 원자가 전자 수와 전자 껍질 수 그래프",
+      "problemId": "u2r-prob-c24",
+      "tags": [
+        "전자 껍질 수",
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c24-2",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "원자가 전자 수와 전자 껍질 수",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.81 수능 24번 ㄱ (O)",
+      "question": "[24번 ㄱ] 초기 우주에서 만들어진 양은 C(H) > A(He)이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "초기 우주에서 만들어진 양(질량비)은 수소(H)가 헬륨(He)의 약 3배로 많으므로 C(H) > A(He)이다.",
+      "problemId": "u2r-prob-c24",
+      "tags": [
+        "초기 우주",
+        "수소와 헬륨"
+      ]
+    },
+    {
+      "id": "u2r-qa-c24-3",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "원자가 전자 수와 전자 껍질 수",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.81 수능 24번 ㄴ (X)",
+      "question": "[24번 ㄴ] 화합물 BE(NaCl)와 CE(HCl)는 화학 결합의 종류가 같다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "화합물 BE는 NaCl로 금속 원소와 비금속 원소가 결합한 이온 결합 물질이고, CE는 HCl로 비금속 원소끼리 결합한 공유 결합 물질이다.",
+      "problemId": "u2r-prob-c24",
+      "tags": [
+        "이온 결합",
+        "공유 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-c24-4",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "subtopic": "원자가 전자 수와 전자 껍질 수",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.81 수능 24번 ㄷ (X)",
+      "question": "[24번 ㄷ] C(H) 원자 2개와 D(O) 원자 1개가 결합한 화합물(H2O)의 공유 전자쌍 수는 4이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "C(H) 원자 2개와 D(O) 원자 1개가 결합한 화합물인 H2O의 공유 전자쌍 수는 2이다.",
+      "problemId": "u2r-prob-c24",
+      "tags": [
+        "공유 전자쌍 수",
+        "물"
+      ]
+    },
+    {
+      "id": "u2r-qa-c25-1",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "공유 결합 모형",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.82 수능 25번 모형 분석",
+      "question": "그림의 화합물 (가)와 (나)는 각각 어떤 분자이며 결합 방식은?",
+      "answer": "(가)는 CO2(이중 결합 2개), (나)는 HCN(단일 결합 1개, 삼중 결합 1개)으로 모두 공유 결합 물질이다.",
+      "explanation": "(가)는 중앙 C 원자가 양쪽 O 원자와 전자쌍 2개씩 공유(CO2), (나)는 왼쪽 H 원자가 중앙 C와 1쌍, 중앙 C와 오른쪽 N이 3쌍을 공유(HCN)한다.",
+      "figure": "figures/u2r_p082_q25.png",
+      "figureCaption": "화합물 (가) CO2와 (나) HCN의 공유 결합 모형",
+      "problemId": "u2r-prob-c25",
+      "tags": [
+        "공유 결합",
+        "이중 결합",
+        "삼중 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-c25-2",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "공유 결합 모형",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 25번 ㄱ (O)",
+      "question": "[25번 ㄱ] (가)와 (나)는 모두 공유 결합 물질이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "(가)와 (나)는 모두 비금속 원자들이 전자쌍을 공유하여 화학 결합을 하므로 공유 결합 물질이다.",
+      "problemId": "u2r-prob-c25",
+      "tags": [
+        "공유 결합 물질"
+      ]
+    },
+    {
+      "id": "u2r-qa-c25-3",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "공유 결합 모형",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 25번 ㄴ (O)",
+      "question": "[25번 ㄴ] (가)와 (나)는 모두 공유 전자쌍 수가 4이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "(가) CO2는 2+2=4쌍, (나) HCN은 1+3=4쌍으로 공유 전자쌍 수가 4로 같다.",
+      "problemId": "u2r-prob-c25",
+      "tags": [
+        "공유 전자쌍 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c25-4",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "공유 결합 모형",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.82 수능 25번 ㄷ (X)",
+      "question": "[25번 ㄷ] (가)와 (나) 모두에서 모든 구성 원자는 네온(Ne)과 같은 전자 배치를 이룬다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "(가)에서는 모든 구성 원자가 네온(Ne)과 같은 전자 배치를 이루지만, (나)에서는 수소(H) 원자가 헬륨(He)과 같은 전자 배치를 이룬다.",
+      "problemId": "u2r-prob-c25",
+      "tags": [
+        "전자 배치",
+        "옥텟 규칙"
+      ]
+    },
+    {
+      "id": "u2r-qa-c26-1",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.82 수능 26번 자료 해석",
+      "question": "주기율표 빗금 칸(H, Ne, Na, Cl)에 위치한 A~D 중 A와 B는 원자가 전자 수가 같고 B+의 전자 배치가 C와 같을 때 A~D는?",
+      "answer": "A=H(1주기 1족), B=Na(3주기 1족), C=Ne(2주기 18족), D=Cl(3주기 17족)",
+      "explanation": "원자가 전자 수가 같은 A, B는 1족(H, Na)이고 B+가 C와 같은 전자 배치이므로 B=Na, C=Ne, A=H, 나머지 D=Cl이다.",
+      "figure": "figures/u2r_p082_q26.png",
+      "figureCaption": "주기율표의 빗금 친 영역(H, Ne, Na, Cl)",
+      "problemId": "u2r-prob-c26",
+      "tags": [
+        "주기율표",
+        "이온 전자 배치"
+      ]
+    },
+    {
+      "id": "u2r-qa-c26-2",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 26번 ㄱ (O)",
+      "question": "[26번 ㄱ] D(Cl)는 할로젠이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "D(Cl)는 3주기 17족 원소이므로 할로젠이다.",
+      "problemId": "u2r-prob-c26",
+      "tags": [
+        "할로젠"
+      ]
+    },
+    {
+      "id": "u2r-qa-c26-3",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 26번 ㄴ (O)",
+      "question": "[26번 ㄴ] AD(HCl)는 공유 결합 물질이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "AD(HCl)는 비금속 원소인 H와 Cl 사이에 형성된 공유 결합 물질이다.",
+      "problemId": "u2r-prob-c26",
+      "tags": [
+        "공유 결합 물질"
+      ]
+    },
+    {
+      "id": "u2r-qa-c26-4",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.82 수능 26번 ㄷ (X)",
+      "question": "[26번 ㄷ] B(Na)와 C(Ne)는 이온 결합을 형성한다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "C(Ne)는 18족 비활성 기체 원소이므로 다른 원소와 화학 결합을 형성하지 않는다.",
+      "problemId": "u2r-prob-c26",
+      "tags": [
+        "18족 원소",
+        "비활성 기체"
+      ]
+    },
+    {
+      "id": "u2r-qa-c27-1",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "탄소와 산소의 전자 배치",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 27번 ㄱ (O)",
+      "question": "[27번 ㄱ] 원자가 전자 수는 O > C이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "원자가 전자 수는 C가 4, O가 6이므로 O > C이다.",
+      "problemId": "u2r-prob-c27",
+      "tags": [
+        "원자가 전자 수",
+        "탄소",
+        "산소"
+      ]
+    },
+    {
+      "id": "u2r-qa-c27-2",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "탄소와 산소의 전자 배치",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 27번 ㄴ (O)",
+      "question": "[27번 ㄴ] 전자가 들어 있는 전자 껍질 수는 C와 O가 같다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "C와 O는 모두 2주기 원소이므로 전자가 들어 있는 전자 껍질 수가 2로 같다.",
+      "problemId": "u2r-prob-c27",
+      "tags": [
+        "전자 껍질 수",
+        "2주기"
+      ]
+    },
+    {
+      "id": "u2r-qa-c27-3",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "탄소와 산소의 전자 배치",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.82 수능 27번 ㄷ (X)",
+      "question": "[27번 ㄷ] CO2에서 공유 전자쌍 수는 2이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "C는 원자가 전자 수가 4이므로 2개의 O 원자와 각각 2개씩 전자쌍을 공유하여(이중 결합 2개) CO2의 공유 전자쌍 수는 4이다.",
+      "problemId": "u2r-prob-c27",
+      "tags": [
+        "이산화 탄소",
+        "공유 전자쌍 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c28-1",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "지각 구성 원소와 규산염 사면체",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.82 수능 28번 자료 해석",
+      "question": "지각을 구성하는 주요 원소의 질량비에서 가장 많은 X(46.6%)와 두 번째로 많은 Y(27.7%)는 각각 무엇인가?",
+      "answer": "X=산소(O), Y=규소(Si)",
+      "explanation": "지각 구성 원소 질량비 순서는 산소(46.6%) > 규소(27.7%) > 알루미늄(8.1%) > 철(5.0%)이다.",
+      "problemId": "u2r-prob-c28",
+      "tags": [
+        "지각 구성 원소",
+        "산소",
+        "규소"
+      ]
+    },
+    {
+      "id": "u2r-qa-c28-2",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "지각 구성 원소와 규산염 사면체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 28번 ㄱ (O)",
+      "question": "[28번 ㄱ] 2주기 16족(전자 껍질 2개, 원자가 전자 6개) 모형 (나)는 X(산소)의 전자 배치 모형이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "(나)는 2주기 16족 원소의 전자 배치이므로 X(O)의 전자 배치 모형이다.",
+      "problemId": "u2r-prob-c28",
+      "tags": [
+        "산소",
+        "전자 배치"
+      ]
+    },
+    {
+      "id": "u2r-qa-c28-3",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "지각 구성 원소와 규산염 사면체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.82 수능 28번 ㄴ (O)",
+      "question": "[28번 ㄴ] Y(규소)는 다른 원자와 다중 결합을 형성할 수 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Y는 규소(Si)로 원자가 전자 수가 4이므로 다른 원자와 다중 결합(2중 결합, 3중 결합)을 형성할 수 있다.",
+      "problemId": "u2r-prob-c28",
+      "tags": [
+        "규소",
+        "다중 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-c28-4",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "subtopic": "지각 구성 원소와 규산염 사면체",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.82 수능 28번 ㄷ (X)",
+      "question": "[28번 ㄷ] YX2(SiO2)는 규산염 사면체이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "YX2는 SiO2인데, 규산염 사면체는 Si 원자 1개에 O 원자 4개가 결합한 구조(SiO4^4-)이다.",
+      "problemId": "u2r-prob-c28",
+      "tags": [
+        "규산염 사면체",
+        "SiO4"
+      ]
+    },
+    {
+      "id": "u2r-qa-c29-1",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "염화 나트륨의 구조와 전기 전도성",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.83 수능 29번 ㄱ (X)",
+      "question": "[29번 ㄱ] 염화 나트륨(NaCl)에서 아르곤(Ar)과 같은 전자 배치를 이루는 ㉠은 Na+이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "Na+는 네온(Ne), Cl-은 아르곤(Ar)과 같은 전자 배치를 이루므로 ㉠은 Cl-, ㉡은 Na+이다.",
+      "figure": "figures/u2r_p083_q29.png",
+      "figureCaption": "고체 NaCl 구조와 수용액에서의 이온 이동",
+      "problemId": "u2r-prob-c29",
+      "tags": [
+        "염화 나트륨",
+        "이온 전자 배치"
+      ]
+    },
+    {
+      "id": "u2r-qa-c29-2",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "염화 나트륨의 구조와 전기 전도성",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 29번 ㄴ (O)",
+      "question": "[29번 ㄴ] 염화 나트륨 수용액에서 ㉡(Na+)이 이동하는 전극 B는 (-)극이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "양이온인 ㉡(Na+)은 전원의 (-)극 쪽으로 이동하므로 전극 B는 (-)극이다.",
+      "problemId": "u2r-prob-c29",
+      "tags": [
+        "이온의 이동",
+        "전극"
+      ]
+    },
+    {
+      "id": "u2r-qa-c29-3",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "염화 나트륨의 구조와 전기 전도성",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 29번 ㄷ (O)",
+      "question": "[29번 ㄷ] 염화 나트륨은 수용액 상태에서 전기 전도성이 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "염화 나트륨은 이온 결합 물질로 고체에서는 전기 전도성이 없으나, 수용액에서는 이온이 자유롭게 이동할 수 있어 전기 전도성이 있다.",
+      "problemId": "u2r-prob-c29",
+      "tags": [
+        "이온 결합 물질",
+        "수용액 전기 전도성"
+      ]
+    },
+    {
+      "id": "u2r-qa-c30-1",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 공유 결합 모형 비교",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.83 수능 30번 모형 분석",
+      "question": "이온 결합 화합물 AB에서 A+와 B-가 모두 Ne 전자 배치이고, 공유 결합 화합물 C2D에서 C는 H, D는 O일 때 AB와 C2D는?",
+      "answer": "A=Na, B=F (AB=NaF), C=H, D=O (C2D=H2O)",
+      "explanation": "A+는 3주기 1족 Na+, B-는 2주기 17족 F-이며, C2D에서 C는 1주기 1족 H, D는 2주기 16족 O이다.",
+      "problemId": "u2r-prob-c30",
+      "tags": [
+        "NaF",
+        "H2O",
+        "화학 결합 모형"
+      ]
+    },
+    {
+      "id": "u2r-qa-c30-2",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 공유 결합 모형 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 30번 ㄱ (O)",
+      "question": "[30번 ㄱ] 원자 번호는 B(F) > D(O)이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "B(F)는 원자 번호 9, D(O)는 원자 번호 8이므로 B > D이다.",
+      "problemId": "u2r-prob-c30",
+      "tags": [
+        "원자 번호"
+      ]
+    },
+    {
+      "id": "u2r-qa-c30-3",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 공유 결합 모형 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.83 수능 30번 ㄴ (X)",
+      "question": "[30번 ㄴ] A(Na)와 C(H)는 모두 물과 반응하여 수소 기체를 발생한다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "A(Na)와 C(H)는 모두 1족 원소이지만, A는 알칼리 금속이고 C(수소)는 비금속 원소이므로 A만 물과 반응하여 수소 기체를 발생한다.",
+      "problemId": "u2r-prob-c30",
+      "tags": [
+        "알칼리 금속",
+        "수소 예외"
+      ]
+    },
+    {
+      "id": "u2r-qa-c30-4",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "이온 결합과 공유 결합 모형 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.83 수능 30번 ㄷ (X)",
+      "question": "[30번 ㄷ] DB2(OF2)에서 공유 전자쌍 수는 4이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "DB2는 OF2이고, D(O)는 2개의 B(F)와 각각 전자쌍 1개씩을 공유하므로 공유 전자쌍 수는 2이다.",
+      "problemId": "u2r-prob-c30",
+      "tags": [
+        "OF2",
+        "공유 전자쌍 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c31-1",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "전자 이동과 화합물 화학식 추론",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.83 수능 31번 자료 분석",
+      "question": "공유 결합 화합물 AC2가 OF2이고, A는 x개의 전자를 얻어 Ne 배치, B는 x+1개의 전자를 잃어 Ne 배치가 될 때 A, B, C와 x는?",
+      "answer": "A=O, C=F, x=2, B=Al(3주기 13족)",
+      "explanation": "(나)의 AC2는 중앙 A가 양쪽 C와 1쌍씩 공유하고 모두 Ne 배치이므로 A=O, C=F이다. O는 전자 2개를 얻어 Ne 배치가 되므로 x=2이고, B는 x+1=3개의 전자를 잃어 Ne 배치가 되므로 B=Al이다.",
+      "problemId": "u2r-prob-c31",
+      "tags": [
+        "화합물 추론",
+        "이온 전하"
+      ]
+    },
+    {
+      "id": "u2r-qa-c31-2",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "전자 이동과 화합물 화학식 추론",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.83 수능 31번 ㄱ (X)",
+      "question": "[31번 ㄱ] x=1이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "A(O)는 2주기 16족 원소로 전자 2개를 얻어 네온 배치를 이루므로 x=2이다.",
+      "problemId": "u2r-prob-c31",
+      "tags": [
+        "산소",
+        "음이온"
+      ]
+    },
+    {
+      "id": "u2r-qa-c31-3",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "전자 이동과 화합물 화학식 추론",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 31번 ㄴ (O)",
+      "question": "[31번 ㄴ] 원자가 전자 수는 A(O)가 B(Al)의 2배이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "원자가 전자 수는 A(O)가 6, B(Al)가 3이므로 A가 B의 2배이다.",
+      "problemId": "u2r-prob-c31",
+      "tags": [
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c31-4",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "전자 이동과 화합물 화학식 추론",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 31번 ㄷ (O)",
+      "question": "[31번 ㄷ] B(Al)와 C(F)는 1 : 3으로 결합하여 안정한 화합물(AlF3)을 형성한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "B(Al)는 금속, C(F)는 비금속이므로 이온 결합을 하며 B3+와 C-이 1 : 3으로 결합하여 전기적으로 중성인 안정한 화합물을 형성한다.",
+      "problemId": "u2r-prob-c31",
+      "tags": [
+        "이온 결합 비",
+        "AlF3"
+      ]
+    },
+    {
+      "id": "u2r-qa-c32-1",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "규산염 사면체의 구조와 결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 32번 ㄱ (O)",
+      "question": "[32번 ㄱ] 규산염 사면체 중심 원자 A(Si)와 꼭짓점 원자 B(O)에서 원자가 전자 수는 B > A이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "규산염 사면체에서 중심 A는 Si(원자가 전자 수 4), 꼭짓점 B는 O(원자가 전자 수 6)이므로 B > A이다.",
+      "figure": "figures/u2r_p083_q32.png",
+      "figureCaption": "규산염 사면체 구조 (중심 A=Si, 꼭짓점 B=O)",
+      "problemId": "u2r-prob-c32",
+      "tags": [
+        "규산염 사면체",
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-c32-2",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "규산염 사면체의 구조와 결합",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.83 수능 32번 ㄴ (X)",
+      "question": "[32번 ㄴ] 규산염 사면체 내부의 Si-O 결합 (가)는 이온 결합이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "결합 (가)는 비금속 원소인 규소(Si)와 산소(O) 사이의 화학 결합이므로 공유 결합이다.",
+      "problemId": "u2r-prob-c32",
+      "tags": [
+        "공유 결합",
+        "규산염 사면체"
+      ]
+    },
+    {
+      "id": "u2r-qa-c32-3",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "subtopic": "규산염 사면체의 구조와 결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.83 수능 32번 ㄷ (O)",
+      "question": "[32번 ㄷ] 규산염 사면체는 금속 양이온과 화학 결합을 할 수 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "규산염 사면체는 전체적으로 -4의 음전하를 띠는 음이온(SiO4^4-)이므로 금속 양이온(Fe2+, Mg2+ 등)과 결합하여 이온 결합을 형성할 수 있다.",
+      "problemId": "u2r-prob-c32",
+      "tags": [
+        "규산염 사면체",
+        "음이온",
+        "이온 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-p84-01",
+      "page": 84,
+      "section": "u2_nature_84_102",
+      "subtopic": "자연의 구성 물질 개요",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.84 이 단원의 핵심 - 지각과 생명체",
+      "question": "지각을 구성하는 규산염 광물과 생명체를 구성하는 탄소 화합물의 기본 골격과 규칙성은?",
+      "answer": "규산염 광물은 규산염 사면체(Si-O)가 직선형·평면·입체 모양으로 이어져 기본 골격을 이루고, 생명체의 탄소 화합물은 탄소를 중심으로 한 단위체가 다양하게 결합하여 단백질·핵산 등을 만든다.",
+      "explanation": "지각은 규소와 산소의 규산염 사면체가 규칙적으로 결합해 광물을 이루며, 생명체는 탄소 중심 단위체가 결합해 고분자 탄소 화합물을 형성한다.",
+      "tags": [
+        "규산염 광물",
+        "탄소 화합물"
+      ]
+    },
+    {
+      "id": "u2r-qa-p84-02",
+      "page": 84,
+      "section": "u2_nature_84_102",
+      "subtopic": "물질의 전기적 성질 개요",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.84 이 단원의 핵심 - 도체·부도체·반도체",
+      "question": "도체, 부도체, 반도체를 전기 저항과 자유 전자 관점에서 구분하면?",
+      "answer": "도체는 전기 저항이 작고 자유 전자가 많아 전류가 잘 흐르며(철, 구리, 알루미늄), 부도체는 전기 저항이 매우 크고 자유 전자가 적어 전류가 거의 흐르지 않고(고무, 유리, 나무), 반도체는 조건에 따라 전기 저항이 변해 중간 성질을 갖는다(규소, 저마늄).",
+      "explanation": "물질의 전기적 성질은 자유 전자의 수와 전기 저항에 따라 도체, 부도체, 반도체로 구분된다.",
+      "tags": [
+        "도체",
+        "부도체",
+        "반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p84-03",
+      "page": 84,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체의 활용 개요",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.84 이 단원의 핵심 - 다이오드·LED·트랜지스터",
+      "question": "다이오드, 발광 다이오드(LED), 트랜지스터의 주요 기능은 각각 무엇인가?",
+      "answer": "다이오드는 전류를 한 방향으로만 흐르게 하는 정류 작용, 발광 다이오드(LED)는 전류가 흐를 때 빛 방출, 트랜지스터는 전류·전압의 흐름을 조절 및 제어(증폭·스위치)한다.",
+      "explanation": "트랜지스터는 아주 작은 크기로 만들 수 있고 소비 전력이 작아 대부분의 전자 제품에 이용된다.",
+      "tags": [
+        "다이오드",
+        "LED",
+        "트랜지스터"
+      ]
+    },
+    {
+      "id": "u2r-qa-p85-01",
+      "page": 85,
+      "section": "u2_nature_84_102",
+      "subtopic": "지각과 생명체의 구성 성분",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.85 1-(1) 지각과 생명체 비교",
+      "question": "지각과 생명체를 구성하는 주요 물질과 주성분 원소는 어떻게 다른가?",
+      "answer": "지각은 장석(51%), 석영(12%), 휘석(11%) 등 규산염 광물이 대부분이며 주성분 원소는 산소와 규소이다. 생명체는 물(70%)이 가장 많고 물을 제외하면 단백질(18%)·지질(4%)·핵산(1.5%)·탄수화물(0.5%) 등의 탄소 화합물(유기물)이 대부분이며 주성분 원소는 탄소, 산소, 수소 등이다.",
+      "explanation": "지각은 규산염 광물(장석 51%, 석영 12%, 휘석 11%, 각섬석 5%, 흑운모 5%, 기타 16%), 생명체는 물 70%, 단백질 18%, 지질 4%, 핵산 1.5%, 탄수화물 0.5%, 기타 6%로 구성된다.",
+      "tags": [
+        "지각 구성 물질",
+        "생명체 구성 물질",
+        "규산염 광물",
+        "탄소 화합물"
+      ]
+    },
+    {
+      "id": "u2r-qa-p85-02",
+      "page": 85,
+      "section": "u2_nature_84_102",
+      "subtopic": "사람을 구성하는 원소",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.85 THE 알기 ① 사람을 구성하는 원소의 비율",
+      "question": "사람을 구성하는 원소의 질량비 순서는 어떻게 되는가?",
+      "answer": "산소(65%) > 탄소(18.5%) > 수소(9.5%) > 질소(3.3%) > 칼슘(1.5%) > 기타(2.2%)",
+      "explanation": "인체에서 가장 많은 원소는 물과 유기물에 모두 포함된 산소(65%)이고, 두 번째가 유기물의 중심 원소인 탄소(18.5%)이다.",
+      "tags": [
+        "인체 구성 원소",
+        "산소",
+        "탄소"
+      ]
+    },
+    {
+      "id": "u2r-qa-p85-03",
+      "page": 85,
+      "section": "u2_nature_84_102",
+      "subtopic": "유기물",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.85 THE 알기 ② 유기물",
+      "question": "유기물의 정의는 무엇이며 제외되는 탄소 화합물의 예는?",
+      "answer": "생명체를 구성하는 주성분으로 CO, CO2 등과 같은 탄소 산화물을 제외한 탄소 화합물이다.",
+      "explanation": "일산화 탄소(CO)나 이산화 탄소(CO2)는 탄소를 포함하지만 유기물에서 제외된다.",
+      "tags": [
+        "유기물",
+        "탄소 화합물"
+      ]
+    },
+    {
+      "id": "u2r-qa-p85-04",
+      "page": 85,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 사면체",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.85 THE 알기 ③ Si-O 사면체의 구조",
+      "question": "Si-O(규산염) 사면체는 어떻게 만들어지며 중심 원소는 무엇인가?",
+      "answer": "원자가 전자가 4개인 규소(Si) 1개에 4개의 산소(O)가 공유 결합하여 정사면체 모양으로 만들어지며, 중심 원소는 규소(Si)이다.",
+      "explanation": "Si-O 사면체는 규산염 광물의 단위체로, 중심에 규소(Si) 1개와 꼭짓점에 산소(O) 4개가 공유 결합한다.",
+      "tags": [
+        "규산염 사면체",
+        "규소",
+        "산소",
+        "공유 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-p85-05",
+      "page": 85,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 결합 규칙성",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.85 2-(2) 규산염 광물의 5가지 결합 구조",
+      "question": "규산염 광물의 5가지 결합 구조와 각 구조에 해당하는 대표적인 광물을 짝지으면?",
+      "answer": "독립형 구조(감람석), 단사슬 구조(휘석), 복사슬 구조(각섬석), 판상 구조(흑운모), 망상 구조(석영, 장석)",
+      "explanation": "Si-O 사면체가 한 개(독립형), 한 줄(단사슬), 두 줄(복사슬), 평면(판상), 입체(망상) 모양으로 규칙적으로 결합하며, 구조에 따라 풍화에 강한 정도, 깨짐이나 쪼개짐이 다르게 나타난다.",
+      "figure": "figures/u2r_p085_silicate.png",
+      "figureCaption": "규산염 광물의 5가지 결합 구조와 대표 광물",
+      "tags": [
+        "독립형",
+        "단사슬",
+        "복사슬",
+        "판상",
+        "망상",
+        "규산염 광물"
+      ]
+    },
+    {
+      "id": "u2r-qa-p86-01",
+      "page": 86,
+      "section": "u2_nature_84_102",
+      "subtopic": "탄소 화합물",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.86 3-(1),(2) 탄소 화합물과 고분자 형성",
+      "question": "탄소 화합물이란 무엇이며, 생명체를 구성하는 탄소 화합물은 어떻게 형성되는가?",
+      "answer": "탄소, 수소, 산소, 질소 등이 공유 결합하여 만들어진 화합물(중심 원소: 탄소)로, 탄소를 중심으로 한 단위체가 다양한 형태로 결합하여 고분자 화합물을 형성한다.",
+      "explanation": "탄소 원자는 원자가 전자가 4개이므로 최대 4개의 공유 결합을 형성할 수 있어 사슬 모양, 고리 모양, 가지 모양 등 다양한 기본 골격을 만든다.",
+      "tags": [
+        "탄소 화합물",
+        "단위체",
+        "고분자"
+      ]
+    },
+    {
+      "id": "u2r-qa-p86-02",
+      "page": 86,
+      "section": "u2_nature_84_102",
+      "subtopic": "탄소의 결합 방식",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.86 THE 알기 ①②③ 탄소·결합방식·단위체",
+      "question": "탄소 원자가 다양한 화합물을 만들 수 있는 이유와 단위체의 뜻은?",
+      "answer": "탄소는 원자가 전자가 4개이므로 최대 4개의 공유 결합을 형성해 사슬·고리·가지 모양 등의 골격을 만들 수 있고, 단위체는 고분자 화합물을 구성하는 기본 단위 역할을 하는 저분자 물질이다.",
+      "explanation": "규소(Si)와 마찬가지로 14족인 탄소(C)는 원자가 전자가 4개이며 탄소끼리 단일·2중·3중 결합과 다양한 골격을 형성한다.",
+      "tags": [
+        "탄소",
+        "원자가 전자",
+        "사슬 모양",
+        "고리 모양",
+        "가지 모양",
+        "단위체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p86-03",
+      "page": 86,
+      "section": "u2_nature_84_102",
+      "subtopic": "단백질의 단위체와 구조",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.86 3-(3) 단백질과 펩타이드결합",
+      "question": "단백질의 단위체는 무엇이며, 아미노산들이 결합하여 단백질이 합성되는 과정은?",
+      "answer": "단위체는 약 20여 가지의 아미노산이며, 아미노산들이 물 분자가 빠져나가며 펩타이드결합으로 연결되어 폴리펩타이드를 형성하고, 이것이 입체 구조를 형성하여 단백질이 합성된다.",
+      "explanation": "각 아미노산의 기본 구조(-NH2, -COOH, -H)는 같지만 종류에 따라 특정한 작용기(R)가 다르다. 2개의 아미노산이 결합할 때 물(H2O) 1분자가 방출되며 펩타이드결합이 형성된다.",
+      "figure": "figures/u2r_p086_protein.png",
+      "figureCaption": "아미노산의 펩타이드결합과 폴리펩타이드·단백질 형성",
+      "tags": [
+        "단백질",
+        "아미노산",
+        "펩타이드결합",
+        "폴리펩타이드"
+      ]
+    },
+    {
+      "id": "u2r-qa-p86-04",
+      "page": 86,
+      "section": "u2_nature_84_102",
+      "subtopic": "단백질의 다양성과 변성",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.86 본문 3-(3)-③ & THE 알기 ④⑤",
+      "question": "단백질의 입체 구조와 기능을 결정하는 3가지 요소는 무엇이며, 단백질의 변성이란?",
+      "answer": "단백질을 구성하는 아미노산의 종류, 수, 결합 순서에 따라 입체 구조와 기능(효소, 항체, 호르몬, 케라틴, 콜라겐 등)이 달라지며, 온도나 pH 변화로 입체 구조가 변해 기능을 잃는 현상을 변성이라 한다.",
+      "explanation": "머리카락을 이루는 케라틴 단백질과 피부를 이루는 콜라겐 단백질은 아미노산의 종류·수·결합 순서가 달라 서로 다른 입체 구조와 기능을 갖는다.",
+      "tags": [
+        "단백질의 입체 구조",
+        "단백질의 변성",
+        "효소",
+        "항체",
+        "호르몬"
+      ]
+    },
+    {
+      "id": "u2r-qa-p86-05",
+      "page": 86,
+      "section": "u2_nature_84_102",
+      "subtopic": "탄수화물과 중성 지방",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.86 THE 들여다보기 - 탄수화물과 중성 지방",
+      "question": "다당류(녹말, 글리코젠)와 중성 지방은 각각 어떤 물질로 구성되는가?",
+      "answer": "탄수화물(다당류)은 포도당 같은 단당류가 단위체로 결합해 녹말·글리코젠 등을 형성하고, 중성 지방은 글리세롤과 지방산으로 구성된다.",
+      "explanation": "글리세롤과 지방산 외의 다른 물질이 결합하여 인지질 등도 만들어진다.",
+      "tags": [
+        "탄수화물",
+        "포도당",
+        "중성 지방",
+        "글리세롤",
+        "지방산"
+      ]
+    },
+    {
+      "id": "u2r-qa-p87-01",
+      "page": 87,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 단위체",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.87 3-(4)-① 뉴클레오타이드와 DNA/RNA 비교",
+      "question": "핵산의 단위체는 무엇이며, DNA와 RNA의 뉴클레오타이드는 당과 염기에서 어떤 차이가 있는가?",
+      "answer": "단위체는 인산·당·염기가 1:1:1로 결합한 뉴클레오타이드이다. DNA는 당이 디옥시라이보스, 염기가 A·G·C·T이며, RNA는 당이 라이보스, 염기가 A·G·C·U이다.",
+      "explanation": "DNA의 D는 디옥시라이보스(Deoxyribose), RNA의 R은 라이보스(Ribose)의 첫 글자를 의미한다.",
+      "figure": "figures/u2r_p087_dna_rna.png",
+      "figureCaption": "DNA와 RNA의 구조 및 기능 비교",
+      "tags": [
+        "핵산",
+        "뉴클레오타이드",
+        "디옥시라이보스",
+        "라이보스",
+        "염기"
+      ]
+    },
+    {
+      "id": "u2r-qa-p87-02",
+      "page": 87,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA와 RNA의 구조와 기능",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.87 3-(4)-②③ DNA 이중나선과 상보결합",
+      "question": "DNA와 RNA의 구조 및 기능을 비교하고, DNA 이중나선의 염기 상보결합 규칙을 설명하시오.",
+      "answer": "DNA는 2개의 폴리뉴클레오타이드가 꼬인 이중나선구조로 유전정보를 저장하며 A는 T와, G는 C와 상보결합한다. RNA는 단일 가닥 구조로 유전정보를 전달(및 단백질 합성 관여)한다.",
+      "explanation": "단위체인 뉴클레오타이드가 다양한 순서와 길이로 결합하여 염기서열이 다양한 핵산이 만들어지며, DNA의 염기서열이 유전정보가 되어 생명체마다 서로 다른 형질이 나타난다.",
+      "figure": "figures/u2r_p087_dna_rna.png",
+      "figureCaption": "DNA(이중나선)와 RNA(단일 가닥)의 구조 및 기능",
+      "tags": [
+        "DNA",
+        "RNA",
+        "이중나선구조",
+        "상보결합",
+        "유전정보"
+      ]
+    },
+    {
+      "id": "u2r-qa-p87-03",
+      "page": 87,
+      "section": "u2_nature_84_102",
+      "subtopic": "RNA의 종류",
+      "sourceType": "THE 알기",
+      "sourceLabel": "p.87 THE 들여다보기 - RNA의 종류",
+      "question": "mRNA, tRNA, rRNA의 역할은 각각 무엇인가?",
+      "answer": "mRNA는 핵 속 DNA 정보를 세포질로 전달하여 아미노산서열 정보를 제공하고, tRNA는 mRNA 유전정보에 따라 아미노산을 운반하며, rRNA는 단백질과 결합해 리보솜을 구성한다.",
+      "explanation": "RNA는 유전정보 전달(mRNA)뿐만 아니라 아미노산 운반(tRNA), 리보솜 구성(rRNA) 등 단백질 합성에 직접 관여한다.",
+      "tags": [
+        "mRNA",
+        "tRNA",
+        "rRNA",
+        "리보솜"
+      ]
+    },
+    {
+      "id": "u2r-qa-p88-01",
+      "page": 88,
+      "section": "u2_nature_84_102",
+      "subtopic": "개념 체크 - 지각과 생명체",
+      "sourceType": "개념 체크",
+      "sourceLabel": "p.88 빈칸 완성 1~5번",
+      "question": "[개념 체크 p.88 빈칸 1~5] (1) 지각 암석의 주 광물: ( ) 광물 / (2) 생명체 구성 화합물: ( ) 화합물 / (3) 규산염 광물 구성 원소: ( )와 ( ) / (4) 단백질 단위체 ( )의 결합: ( )결합 / (5) 핵산 단위체 ( )의 중심 성분: ( )에 염기·인산 결합",
+      "answer": "(1) 규산염 / (2) 탄소 / (3) 규소, 산소 / (4) 아미노산, 펩타이드 / (5) 뉴클레오타이드, 당",
+      "explanation": "규산염 광물은 규소와 산소로 이루어진 Si-O 사면체가 기본 골격이고, 단백질은 아미노산이 펩타이드결합으로 연결되며, 뉴클레오타이드는 당에 염기와 인산이 결합한 구조이다.",
+      "tags": [
+        "개념 체크",
+        "규산염",
+        "탄소 화합물",
+        "아미노산",
+        "뉴클레오타이드"
+      ]
+    },
+    {
+      "id": "u2r-qa-p88-02",
+      "page": 88,
+      "section": "u2_nature_84_102",
+      "subtopic": "개념 체크 - 단백질과 핵산",
+      "sourceType": "개념 체크",
+      "sourceLabel": "p.88 둘 중에 고르기 6~9번",
+      "question": "[개념 체크 p.88 고르기 6~9] (6) 단백질 종류는 아미노산의 (결합 종류/결합 순서)에 따라 달라진다. (7) 유라실(U) 염기를 가지는 핵산은? (8) DNA에서 아데닌(A)과 상보결합하는 염기는? (9) RNA와 DNA는 각각 몇 가닥의 폴리뉴클레오타이드인가?",
+      "answer": "(6) 결합 순서 / (7) RNA / (8) 타이민(T) / (9) RNA: 1가닥, DNA: 2가닥",
+      "explanation": "아미노산 사이의 결합은 모두 펩타이드결합으로 동일하며 결합 순서·수·종류에 따라 단백질이 달라진다. RNA는 U 염기를 갖는 1가닥, DNA는 A-T, G-C 상보결합을 하는 2가닥이다.",
+      "tags": [
+        "개념 체크",
+        "결합 순서",
+        "유라실",
+        "타이민"
+      ]
+    },
+    {
+      "id": "u2r-qa-p88-03",
+      "page": 88,
+      "section": "u2_nature_84_102",
+      "subtopic": "개념 체크 - 단답형·연결하기",
+      "sourceType": "개념 체크",
+      "sourceLabel": "p.88 단답형 1~4 & 바르게 연결하기 5번",
+      "question": "[개념 체크 p.88 단답형 1~4] (1) 4개의 아미노산으로 구성된 폴리펩타이드의 펩타이드결합 수 / (2) 생물을 구성하는 아미노산 종류 수 / (3) 뉴클레오타이드의 당 ㉠(RNA, DNA 각각) / (4) 유전정보 저장 및 이중나선구조인 핵산은?",
+      "answer": "(1) 3개 / (2) 약 20여 가지 / (3) RNA: 라이보스, DNA: 디옥시라이보스 / (4) DNA",
+      "explanation": "n개의 아미노산이 사슬 모양으로 연결될 때 펩타이드결합 수는 n-1개이다. 연결하기 5번: (1)DNA-㉡(A,G,C,T·이중나선), (2)RNA-㉢(유전정보 세포질 전달), (3)단백질-㉠(입체 구조·효소·호르몬·항체).",
+      "tags": [
+        "개념 체크",
+        "펩타이드결합 수",
+        "라이보스",
+        "디옥시라이보스"
+      ]
+    },
+    {
+      "id": "u2r-qa-p89-01",
+      "page": 89,
+      "section": "u2_nature_84_102",
+      "subtopic": "원자와 자유 전자",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.89 1-(1) 자유 전자의 정의",
+      "question": "자유 전자란 무엇인가?",
+      "answer": "원자가 결합하면서 원자 간의 상호작용으로 원자에서 떨어져 나와 자유롭게 이동할 수 있는 전자를 말한다.",
+      "explanation": "원자 내 전자는 전기력에 의해 원자핵에 속박되어 있으나, 결합 과정에서 떨어져 나와 자유롭게 이동하는 전자를 자유 전자라 한다.",
+      "tags": [
+        "자유 전자",
+        "전기력"
+      ]
+    },
+    {
+      "id": "u2r-qa-p89-02",
+      "page": 89,
+      "section": "u2_nature_84_102",
+      "subtopic": "전류와 자유 전자의 이동",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.89 1-(2)-① 전류의 방향과 자유 전자",
+      "question": "전류가 흐를 때와 흐르지 않을 때 자유 전자의 운동 차이 및 전류의 방향은?",
+      "answer": "전류가 흐를 때는 자유 전자가 일정한 방향으로 이동하며 전류의 방향은 자유 전자의 이동 방향과 반대이다. 전류가 흐르지 않을 때는 자유 전자가 무작위적으로 움직인다.",
+      "explanation": "무작위적인 방향은 선호하는 방향이 없어 모든 방향 운동이 균일하므로 어느 한쪽 방향으로의 흐름(전류)이 일어나지 않는다.",
+      "tags": [
+        "전류 방향",
+        "자유 전자 이동",
+        "무작위 운동"
+      ]
+    },
+    {
+      "id": "u2r-qa-p89-03",
+      "page": 89,
+      "section": "u2_nature_84_102",
+      "subtopic": "도체와 부도체 비교",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.89 1-(2)-② 도체와 부도체 비교 및 THE 알기 ②③",
+      "question": "도체와 부도체(유전체·절연체)를 전기 전도성, 전기 전도도, 자유 전자의 수로 비교하면?",
+      "answer": "도체는 자유 전자가 많아 전기 전도도가 크고 전기 전도성이 좋다(은, 구리, 철 등). 부도체는 자유 전자가 적어 전기 전도도가 작고 전기 전도성이 나쁘다(나무, 다이아몬드, 유리 등).",
+      "explanation": "부도체, 유전체, 절연체는 같은 대상을 지칭하는 다른 이름이며, 전기 전도도(단위 1/Ω·m)가 클수록 전기 전도성이 좋다. 예: 은(6.30×10^7) > 구리(5.96×10^7) > 철(1.03×10^7) > 실리콘(4.35×10^-4) > 다이아몬드(10^-13).",
+      "figure": "figures/u2r_p089_conductor.png",
+      "figureCaption": "도체와 부도체의 전기 전도성, 전기 전도도, 원자 내 전자 상태 비교",
+      "tags": [
+        "도체",
+        "부도체",
+        "절연체",
+        "전기 전도도"
+      ]
+    },
+    {
+      "id": "u2r-qa-p90-01",
+      "page": 90,
+      "section": "u2_nature_84_102",
+      "subtopic": "순수한 반도체와 도핑",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.90 2-(1) 반도체와 도핑 & THE 알기 ①②",
+      "question": "순수한 반도체의 대표 물질과 도핑의 뜻 및 불순물 반도체의 장점은?",
+      "answer": "순수한 반도체는 주로 14족 원소(원자가 전자 4개)인 규소(Si)와 저마늄(Ge)이다. 여기에 소량의 불순물을 첨가하는 것을 도핑이라 하며, 불순물 반도체는 순수한 반도체보다 전기 전도성이 좋다.",
+      "explanation": "도핑에 의해 추가된 자유 전자나 양공의 농도가 순수 반도체보다 훨씬 커져 전기 전도성이 크게 높아진다.",
+      "tags": [
+        "순수 반도체",
+        "규소",
+        "저마늄",
+        "도핑",
+        "불순물 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p90-02",
+      "page": 90,
+      "section": "u2_nature_84_102",
+      "subtopic": "n형 반도체와 p형 반도체",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.90 2-(1)-④ n형·p형 반도체 비교 & THE 알기 ③",
+      "question": "n형 반도체와 p형 반도체의 첨가 불순물과 주된 전하 운반체를 비교하시오.",
+      "answer": "n형 반도체는 원자가 전자가 5개인 15족 원소(인 P, 비소 As, 안티모니 Sb 등)를 도핑하여 주로 자유 전자가 전류를 흐르게 한다. p형 반도체는 원자가 전자가 3개인 13족 원소(붕소 B, 알루미늄 Al, 갈륨 Ga, 인듐 In 등)를 도핑하여 주로 양공(전자의 빈자리, +전하 취급)이 전류를 흐르게 한다.",
+      "explanation": "자유 전자와 양공을 전하 운반체라고 하며, 양공은 공유 결합에서 전자의 빈자리로 전자가 반대 방향으로 이동함에 따라 양(+)전하를 띤 가상의 입자처럼 이동한다.",
+      "figure": "figures/u2r_p090_semiconductor.png",
+      "figureCaption": "n형 반도체와 p형 반도체의 원자가 전자 배열과 전하 운반체",
+      "tags": [
+        "n형 반도체",
+        "p형 반도체",
+        "15족",
+        "13족",
+        "양공",
+        "전하 운반체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p90-03",
+      "page": 90,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체의 성질과 활용",
+      "sourceType": "개념 본문",
+      "sourceLabel": "p.90 2-(2) 반도체의 성질과 소자 활용",
+      "question": "반도체의 빛·전류 제어 성질과 이를 이용한 대표적 소자 및 데이터 처리 반도체의 구분은?",
+      "answer": "전류가 흐르면 빛 방출(발광 다이오드 LED: 영상 표시 장치, 조명), 빛을 받으면 전류 발생(태양 전지), 전류 제어(다이오드: 한 방향 전류, 트랜지스터: 전기 신호 증폭·전류 흐름 조절, 마이크로컨트롤러 MCU: 복합적 전기 신호 제어)에 쓰인다. 데이터 처리 반도체는 저장용 메모리 반도체와 연산용 시스템 반도체로 나뉜다.",
+      "explanation": "열이 적게 발생하고 소비 전력이 작은 성질을 이용해 웨어러블 스마트 기기, 자율 주행 자동차 등에도 널리 이용된다.",
+      "tags": [
+        "LED",
+        "태양 전지",
+        "다이오드",
+        "트랜지스터",
+        "MCU",
+        "메모리 반도체",
+        "시스템 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p91-01",
+      "page": 91,
+      "section": "u2_nature_84_102",
+      "subtopic": "개념 체크 - 전기적 성질",
+      "sourceType": "개념 체크",
+      "sourceLabel": "p.91 빈칸 완성 1~4 & 둘 중에 고르기 5~8번",
+      "question": "[개념 체크 p.91 1~8] (1) 원자 내 전자를 속박하는 힘 / (2) 유리·다이아몬드처럼 전류가 잘 흐르지 않는 물질 / (3) 도체에 전류가 잘 흐르는 까닭 / (4) 특정 조건에서 전류가 잘 흐르는 물질 / (5) 자유 전자가 (많을/적을)수록 전기 전도도 큼 / (6) 절연 장갑 소재 / (7) 원자가 전자 3개 도핑 반도체 / (8) n형 반도체의 주 전하 운반체",
+      "answer": "(1) 전기력 / (2) 부도체 / (3) 자유 전자 / (4) 반도체 / (5) 많을 / (6) 나쁜 / (7) p형 / (8) 전자",
+      "explanation": "원자가 전자가 3개인 13족 불순물을 넣으면 양공이 생겨 p형 반도체, 15족을 넣으면 잉여 전자가 생겨 n형 반도체가 된다.",
+      "tags": [
+        "개념 체크",
+        "도체",
+        "부도체",
+        "p형 반도체",
+        "n형 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-p91-02",
+      "page": 91,
+      "section": "u2_nature_84_102",
+      "subtopic": "개념 체크 - O·X 퀴즈 및 단답형",
+      "sourceType": "개념 체크",
+      "sourceLabel": "p.91 O·X 1~6 & 단답형 7~11번",
+      "question": "[개념 체크 p.91 O·X & 단답형] O·X: (1) 도체/부도체 구분 기준은 색깔 (2) 철·알루미늄은 반도체 (3) 전선 피복은 도체 (4) 순수 반도체가 불순물 반도체보다 전류 잘 흐름 (5) 태양 전지는 빛→전기 (6) LED는 전류→빛. 단답형: (7) 순수 반도체 2가지 (8) 불순물 첨가 과정 (9) 전자의 빈자리 (+전하 취급) (10) 자유롭게 이동하는 전자 (11) 전기 신호 증폭·조절 소자",
+      "answer": "O·X: (1)X (2)X (3)X (4)X (5)O (6)O / 단답형: (7) 규소, 저마늄 (8) 도핑 (9) 양공 (10) 자유 전자 (11) 트랜지스터",
+      "explanation": "도체와 부도체는 자유 전자 수(전기 전도도)로 구분하며, 철·알루미늄은 도체, 전선 피복은 부도체이다. 불순물 반도체가 순수 반도체보다 전류가 훨씬 잘 흐른다.",
+      "tags": [
+        "개념 체크",
+        "도핑",
+        "양공",
+        "트랜지스터"
+      ]
+    },
+    {
+      "id": "u2r-qa-p92-01",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA 모형 탐구",
+      "sourceType": "탐구 활동",
+      "sourceLabel": "p.92 탐구 활동 결과 정리 및 해석",
+      "question": "DNA 모형 만들기 탐구에서 확인되는 DNA의 3가지 구조적 특징은?",
+      "answer": "(1) 각 가닥은 뉴클레오타이드가 연결되어 폴리뉴클레오타이드를 이룬다. (2) 2개의 폴리뉴클레오타이드가 결합하여 이중나선구조를 이룬다. (3) 염기의 결합 순서에 따라 다양한 형질을 결정하는 유전정보가 저장된다.",
+      "explanation": "모형 제작 시 A와 T, G와 C끼리 연결하고 기존 모형과 새 모형의 당과 인산이 일직선으로 연결되도록 붙인다.",
+      "figure": "figures/u2r_p092_dna_model.png",
+      "figureCaption": "뉴클레오타이드 모형과 DNA 이중나선 모형",
+      "tags": [
+        "DNA 모형",
+        "폴리뉴클레오타이드",
+        "이중나선구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-inq1-1",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA 모형 탐구",
+      "sourceType": "탐구 활동",
+      "sourceLabel": "p.92 탐구 분석 1번",
+      "question": "DNA 이중나선구조 모형에서 반복적으로 나타나는 단위체는 무엇인가?",
+      "answer": "뉴클레오타이드",
+      "explanation": "DNA는 인산, 당, 염기로 구성된 뉴클레오타이드가 반복적으로 결합하여 형성되는 폴리뉴클레오타이드이다.",
+      "figure": "figures/u2r_p092_dna_model.png",
+      "figureCaption": "뉴클레오타이드 모형",
+      "problemId": "u2r-prob-inq1",
+      "tags": [
+        "뉴클레오타이드",
+        "DNA 단위체"
+      ]
+    },
+    {
+      "id": "u2r-qa-inq2-1",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA 모형 탐구",
+      "sourceType": "탐구 활동",
+      "sourceLabel": "p.92 탐구 분석 2번",
+      "question": "DNA의 단위체(뉴클레오타이드)를 이루는 3가지 성분은 무엇인가?",
+      "answer": "인산, 당(디옥시라이보스), 염기",
+      "explanation": "DNA를 구성하는 뉴클레오타이드는 인산, 당(디옥시라이보스), 염기(A, G, C, T)로 구성되고, RNA는 인산, 당(라이보스), 염기(A, G, C, U)로 구성된다.",
+      "problemId": "u2r-prob-inq2",
+      "tags": [
+        "인산",
+        "디옥시라이보스",
+        "염기"
+      ]
+    },
+    {
+      "id": "u2r-qa-inq3-1",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA 모형 탐구",
+      "sourceType": "탐구 활동",
+      "sourceLabel": "p.92 탐구 분석 3번",
+      "question": "DNA를 이루고 있는 2가닥이 서로 결합된 부분에서 관찰되는 규칙성은 무엇인가?",
+      "answer": "아데닌(A) 염기는 타이민(T) 염기와, 사이토신(C) 염기는 구아닌(G) 염기와 상보결합을 한다.",
+      "explanation": "DNA는 2개의 폴리뉴클레오타이드 가닥을 구성하는 뉴클레오타이드의 염기 사이에 수소 결합이 형성되어 이중나선구조를 이루며, 이때 A-T, G-C가 짝을 이뤄 상보적으로 결합한다.",
+      "problemId": "u2r-prob-inq3",
+      "tags": [
+        "상보결합",
+        "수소 결합",
+        "DNA"
+      ]
+    },
+    {
+      "id": "u2r-qa-b01-1",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "생명체 구성 원소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 01번 ㄱ (O)",
+      "question": "[내신 01번 ㄱ] 인체 구성 원소 중 18.5%인 ㉠(탄소)은 탄소 화합물의 중심 원소이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "생명체를 구성하는 유기물인 탄소 화합물의 중심 원소는 탄소(㉠, 18.5%)이다.",
+      "problemId": "u2r-prob-b01",
+      "tags": [
+        "인체 구성 원소",
+        "탄소"
+      ]
+    },
+    {
+      "id": "u2r-qa-b01-2",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "생명체 구성 원소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 01번 ㄴ (O)",
+      "question": "[내신 01번 ㄴ] 인체 구성 원소 중 65%인 ㉡(산소)은 규산염 광물을 구성하는 원소에 포함된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "규산염 광물은 Si-O 사면체가 다양하게 배열되어 형성되므로 산소(㉡)는 규소와 함께 규산염 광물을 구성하는 원소에 포함된다.",
+      "problemId": "u2r-prob-b01",
+      "tags": [
+        "산소",
+        "규산염 광물"
+      ]
+    },
+    {
+      "id": "u2r-qa-b01-3",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "생명체 구성 원소",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.93 내신 01번 ㄷ (X)",
+      "question": "[내신 01번 ㄷ] 탄소(㉠)와 산소(㉡)의 원자가 전자 수는 모두 4이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "원자가 전자 수는 탄소(㉠) 원자가 4, 산소(㉡) 원자가 6이다.",
+      "problemId": "u2r-prob-b01",
+      "tags": [
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-b02-1",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 사면체",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.93 내신 02번 ② (정답/옳지 않음)",
+      "question": "[내신 02번 ②] Si-O 사면체 중심 원자 ㉡(규소)은 핵산의 구성 성분이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "규소(㉡)는 핵산의 구성 성분에 포함되지 않는다. 핵산의 구성 성분은 C, H, O, N, P 등이다.",
+      "problemId": "u2r-prob-b02",
+      "tags": [
+        "규소",
+        "핵산 구성 원소"
+      ]
+    },
+    {
+      "id": "u2r-qa-b02-2",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 사면체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 02번 ①③④ (O)",
+      "question": "[내신 02번 ①③④] Si-O 사면체에서 꼭짓점 ㉠은 산소이고 중심 ㉡(규소)의 원자가 전자 수는 4이며, 1개의 ㉡에 4개의 ㉠이 결합한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Si-O 사면체는 1개의 규소(㉡, 원자가 전자 수 4) 원자에 4개의 산소(㉠) 원자가 공유 결합한 구조이다.",
+      "problemId": "u2r-prob-b02",
+      "tags": [
+        "Si-O 사면체"
+      ]
+    },
+    {
+      "id": "u2r-qa-b02-3",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 사면체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 02번 ⑤ (O)",
+      "question": "[내신 02번 ⑤] Si-O 사면체는 규산염 광물의 단위체이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "규산염 광물은 Si-O 사면체를 단위체(기본 골격)로 하여 형성된다.",
+      "problemId": "u2r-prob-b02",
+      "tags": [
+        "규산염 광물 단위체"
+      ]
+    },
+    {
+      "id": "u2r-qa-b03-1",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "단백질의 종류 결정 요소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 03번 학생 A, B, C (모두 O)",
+      "question": "[내신 03번] 단백질의 종류를 결정하는 3가지 요소는 무엇인가?",
+      "answer": "구성 아미노산의 수, 종류, 배열 순서",
+      "explanation": "단위체가 아미노산인 단백질은 펩타이드결합으로 연결된 아미노산의 수, 종류, 배열 순서에 따라 입체 구조와 기능이 달라진다.",
+      "problemId": "u2r-prob-b03",
+      "tags": [
+        "단백질",
+        "아미노산"
+      ]
+    },
+    {
+      "id": "u2r-qa-b04-1",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 단위체",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.93 내신 04번 ③ (정답/옳지 않음)",
+      "question": "[내신 04번 ③] 인산(㉠), 당(㉡), 염기로 구성된 단위체 X는 단백질의 단위체이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "X는 핵산의 단위체인 뉴클레오타이드이며, 단백질의 단위체는 아미노산이다.",
+      "problemId": "u2r-prob-b04",
+      "tags": [
+        "뉴클레오타이드",
+        "핵산"
+      ]
+    },
+    {
+      "id": "u2r-qa-b04-2",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 단위체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 04번 ①②④ (O)",
+      "question": "[내신 04번 ①②④] 뉴클레오타이드 X에서 ㉠은 인산, ㉡은 당(DNA의 경우 디옥시라이보스)이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "뉴클레오타이드는 오각형 당(㉡)에 동그란 인산(㉠)과 염기가 결합한 구조이며 DNA의 당은 디옥시라이보스이다.",
+      "problemId": "u2r-prob-b04",
+      "tags": [
+        "인산",
+        "디옥시라이보스"
+      ]
+    },
+    {
+      "id": "u2r-qa-b04-3",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 단위체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 04번 ⑤ (O)",
+      "question": "[내신 04번 ⑤] 뉴클레오타이드 X의 구성 원소에 탄소(C)가 포함된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "뉴클레오타이드는 탄소(C)를 중심으로 여러 원소가 결합한 탄소 화합물에 해당한다.",
+      "problemId": "u2r-prob-b04",
+      "tags": [
+        "탄소 화합물"
+      ]
+    },
+    {
+      "id": "u2r-qa-b05-1",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "펩타이드결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 05번 ㄱ (O)",
+      "question": "[내신 05번 ㄱ] 두 단위체 사이에 펩타이드결합이 형성될 때 단위체 ⓐ는 아미노산이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "두 단위체 사이에 형성된 결합이 펩타이드결합이므로 ⓐ는 단백질의 단위체인 아미노산이다.",
+      "problemId": "u2r-prob-b05",
+      "tags": [
+        "아미노산",
+        "펩타이드결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-b05-2",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "펩타이드결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 05번 ㄴ (O)",
+      "question": "[내신 05번 ㄴ] 펩타이드결합이 형성되는 과정 (가)에서 물이 방출된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "아미노산 2개가 펩타이드결합으로 연결될 때 물(H2O) 1분자가 빠져나간다.",
+      "problemId": "u2r-prob-b05",
+      "tags": [
+        "물 방출",
+        "펩타이드결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-b05-3",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "펩타이드결합",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.93 내신 05번 ㄷ (X)",
+      "question": "[내신 05번 ㄷ] 아미노산(ⓐ)에서는 인산, 당, 염기가 1:1:1로 결합되어 있다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "인산, 당, 염기가 1:1:1로 결합한 단위체는 뉴클레오타이드이다.",
+      "problemId": "u2r-prob-b05",
+      "tags": [
+        "뉴클레오타이드",
+        "아미노산"
+      ]
+    },
+    {
+      "id": "u2r-qa-b06-1",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 결합 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.93 내신 06번 ㄱ (X)",
+      "question": "[내신 06번 ㄱ] Si-O 사면체가 한 줄로 길게 연결된 구조는 복사슬 구조이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "한 줄로 길게 연결된 구조는 단사슬 구조(휘석)이다. 두 줄이 복사슬 구조(각섬석)이다.",
+      "problemId": "u2r-prob-b06",
+      "tags": [
+        "단사슬 구조",
+        "복사슬 구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-b06-2",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 결합 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.93 내신 06번 ㄴ (X)",
+      "question": "[내신 06번 ㄴ] 단사슬 구조는 감람석에서 관찰되는 구조이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "감람석은 독립형 구조이며, 단사슬 구조인 규산염 광물에는 휘석이 있다.",
+      "problemId": "u2r-prob-b06",
+      "tags": [
+        "감람석",
+        "휘석"
+      ]
+    },
+    {
+      "id": "u2r-qa-b06-3",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 결합 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.93 내신 06번 ㄷ (O)",
+      "question": "[내신 06번 ㄷ] 단사슬 구조에서는 Si-O 사면체 사이에 산소를 공유한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "단사슬 구조는 인접한 Si-O 사면체 사이에 산소(사면체당 2개)를 공유하여 형성된다.",
+      "problemId": "u2r-prob-b06",
+      "tags": [
+        "산소 공유"
+      ]
+    },
+    {
+      "id": "u2r-qa-b07-1",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "부도체의 성질과 활용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 07번 ①, ③ (정답)",
+      "question": "[내신 07번 ①③] 부도체(절연체)의 전기 저항 특징과 주요 용도는?",
+      "answer": "전기 저항이 매우 큰 물질로, 전류의 흐름을 차단해야 하는 곳에 사용된다.",
+      "explanation": "부도체는 자유 전자가 적어 전기 저항과 비저항이 매우 크므로 전류 차단용으로 쓰인다.",
+      "problemId": "u2r-prob-b07",
+      "tags": [
+        "부도체",
+        "절연체"
+      ]
+    },
+    {
+      "id": "u2r-qa-b07-2",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "부도체의 성질과 활용",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.94 내신 07번 ②④⑤ (X)",
+      "question": "[내신 07번 ②④⑤] 교류를 직류로 바꾸는 소자, 전류가 흐르면 빛을 내는 소자, 빛을 받으면 전류가 흐르는 소자는 모두 부도체인가?",
+      "answer": "X (모두 반도체)",
+      "explanation": "교류→직류는 다이오드, 전류→빛은 발광 다이오드(LED), 빛→전류는 태양 전지·광센서로 모두 반도체로 제작한다.",
+      "problemId": "u2r-prob-b07",
+      "tags": [
+        "다이오드",
+        "LED",
+        "태양 전지"
+      ]
+    },
+    {
+      "id": "u2r-qa-b08-1",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "전류와 자유 전자",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 08번 ② (정답)",
+      "question": "[내신 08번 ②] 자유 전자의 이동 방향과 전류의 방향의 관계는?",
+      "answer": "서로 반대이다.",
+      "explanation": "음(-)전하를 띤 전자는 전자기 이론이 정립된 이후 발견되었기 때문에 전류의 방향(+→-)과 자유 전자의 이동 방향(-→+)은 서로 반대이다.",
+      "problemId": "u2r-prob-b08",
+      "tags": [
+        "전류 방향",
+        "자유 전자"
+      ]
+    },
+    {
+      "id": "u2r-qa-b08-2",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "전류와 자유 전자",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.94 내신 08번 ①③④⑤ (X)",
+      "question": "[내신 08번 ①③④⑤] 도체의 전류, 전류가 흐르지 않을 때 자유 전자 운동, 옴의 법칙(I=V/R)에서 전류와 저항·전압의 관계는?",
+      "answer": "도체는 전류가 잘 흐르며, 전류가 없을 때 자유 전자는 무작위 운동을 하고, 전류는 저항에 반비례하고 전압에 비례한다.",
+      "explanation": "전압이 같을 때 저항이 클수록 전류는 작고, 저항이 같을 때 전압이 클수록 전류는 크다.",
+      "problemId": "u2r-prob-b08",
+      "tags": [
+        "옴의 법칙",
+        "무작위 운동"
+      ]
+    },
+    {
+      "id": "u2r-qa-b09-1",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "순수한 반도체와 도핑",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 09번 ②, ③ (정답)",
+      "question": "[내신 09번 ②③] 순수한 반도체의 원자가 전자 수와 불순물 첨가 과정의 명칭은?",
+      "answer": "주로 원자가 전자가 4개인 규소(Si)·저마늄(Ge)이며, 불순물 첨가 과정을 도핑이라 한다.",
+      "explanation": "순수 반도체(14족)에 13족이나 15족 원소를 추가해 전기 전도도를 높이는 과정이 도핑이다.",
+      "problemId": "u2r-prob-b09",
+      "tags": [
+        "순수 반도체",
+        "도핑"
+      ]
+    },
+    {
+      "id": "u2r-qa-b09-2",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "순수한 반도체와 도핑",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.94 내신 09번 ①④⑤ (X)",
+      "question": "[내신 09번 ①④⑤] 순수 반도체에 불순물을 첨가하면 전기 전도도는 어떻게 변하며 어떤 두 종류로 구분되는가?",
+      "answer": "전기 전도도가 크게 증가하며, p형 반도체와 n형 반도체로 구분된다.",
+      "explanation": "불순물 반도체가 순수 반도체보다 전류가 훨씬 잘 흐르며, a형·b형이 아니라 p형·n형 반도체로 구분한다.",
+      "problemId": "u2r-prob-b09",
+      "tags": [
+        "불순물 반도체",
+        "p형",
+        "n형"
+      ]
+    },
+    {
+      "id": "u2r-qa-b10-1",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체의 활용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 10번 ㄱ (O)",
+      "question": "[내신 10번 ㄱ] 열이 적게 발생하는 반도체는 스마트 기기에 이용하기 적합하다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "발열과 소비 전력이 적은 반도체는 휴대용·착용형 스마트 기기에 적합하다.",
+      "problemId": "u2r-prob-b10",
+      "tags": [
+        "스마트 기기",
+        "반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-b10-2",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체의 활용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 10번 ㄴ (O)",
+      "question": "[내신 10번 ㄴ] 데이터 처리 기능이 있는 반도체로 메모리 반도체를 만들 수 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "데이터 처리 기능이 있는 반도체는 데이터를 저장하는 메모리 반도체와 데이터를 연산하는 시스템 반도체에 적합하다.",
+      "problemId": "u2r-prob-b10",
+      "tags": [
+        "메모리 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-b10-3",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체의 활용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 10번 ㄷ (O)",
+      "question": "[내신 10번 ㄷ] 전류가 흐르면 빛을 내는 성질을 이용하여 조명 장치를 만들 수 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "전기 에너지를 빛에너지로 전환하는 발광 다이오드(LED)는 조명 장치와 영상 표시 장치에 활용된다.",
+      "problemId": "u2r-prob-b10",
+      "tags": [
+        "LED",
+        "조명 장치"
+      ]
+    },
+    {
+      "id": "u2r-qa-b11-1",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "발광 다이오드(LED)",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 11번 ② (정답)",
+      "question": "[내신 11번 ②] 발광 다이오드(LED)가 영상 표시 장치에 사용되는 까닭은?",
+      "answer": "전기 신호를 받아 빛을 내는 특성을 가진 반도체 소자이기 때문이다.",
+      "explanation": "발광 다이오드(LED)는 전류가 흐를 때 빛을 방출하므로 디스플레이(영상 표시 장치)와 조명에 쓰인다.",
+      "problemId": "u2r-prob-b11",
+      "tags": [
+        "LED",
+        "영상 표시 장치"
+      ]
+    },
+    {
+      "id": "u2r-qa-b11-2",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "발광 다이오드(LED)",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.94 내신 11번 ①③④⑤ (X)",
+      "question": "[내신 11번 ①③④⑤] 증폭·스위치 작용 소자, 고체·액체 성질을 모두 가진 물질, 특정 온도 이하에서 전기 저항 0인 물질은 각각 무엇인가?",
+      "answer": "트랜지스터, 액정(Liquid Crystal), 초전도체",
+      "explanation": "발광 다이오드는 부도체가 아니라 반도체 소자이며, 증폭·스위치는 트랜지스터, 고체+액체 성질은 액정, 저항 0은 초전도체이다.",
+      "problemId": "u2r-prob-b11",
+      "tags": [
+        "트랜지스터",
+        "액정",
+        "초전도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-b12-1",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "트랜지스터",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.94 내신 12번 ㄱ (X)",
+      "question": "[내신 12번 ㄱ] 트랜지스터는 부도체이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "트랜지스터는 대표적인 반도체 소자이다.",
+      "problemId": "u2r-prob-b12",
+      "tags": [
+        "트랜지스터"
+      ]
+    },
+    {
+      "id": "u2r-qa-b12-2",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "트랜지스터",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.94 내신 12번 ㄴ (O)",
+      "question": "[내신 12번 ㄴ] 트랜지스터는 전기 신호를 증폭한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "트랜지스터는 전기 신호의 증폭 작용과 스위치 작용을 한다.",
+      "problemId": "u2r-prob-b12",
+      "tags": [
+        "트랜지스터",
+        "증폭 작용"
+      ]
+    },
+    {
+      "id": "u2r-qa-b12-3",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "subtopic": "트랜지스터",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.94 내신 12번 ㄷ (X)",
+      "question": "[내신 12번 ㄷ] 트랜지스터는 전류가 흐르면 빛을 방출한다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "전류가 흐르면 빛을 방출하는 반도체 소자는 발광 다이오드(LED)이다.",
+      "problemId": "u2r-prob-b12",
+      "tags": [
+        "LED"
+      ]
+    },
+    {
+      "id": "u2r-qa-a01-1",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 결합 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.95 실력 01번 ① (정답)",
+      "question": "[실력 01번] 독립형 구조(A), 단사슬 구조(B), 복사슬 구조(C)를 갖는 대표 규산염 광물은?",
+      "answer": "A: 감람석, B: 휘석, C: 각섬석",
+      "explanation": "독립형은 감람석, 단사슬은 휘석, 복사슬은 각섬석, 판상은 흑운모, 망상은 석영·장석이다.",
+      "problemId": "u2r-prob-a01",
+      "tags": [
+        "감람석",
+        "휘석",
+        "각섬석"
+      ]
+    },
+    {
+      "id": "u2r-qa-a02-1",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 공유 산소 수",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.95 실력 02번 ㄱ (O)",
+      "question": "[실력 02번 ㄱ] 규산염 광물 모형에서 큰 구슬 A(산소 O)는 단백질의 구성 원소이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "A는 산소(O) 원자, B는 규소(Si) 원자이며 산소(O)는 단백질(C, H, O, N 등)의 구성 원소에 포함된다.",
+      "figure": "figures/u2r_p095_q02.png",
+      "figureCaption": "(가) 복사슬 구조와 (나) 판상 구조 비교",
+      "problemId": "u2r-prob-a02",
+      "tags": [
+        "산소",
+        "단백질"
+      ]
+    },
+    {
+      "id": "u2r-qa-a02-2",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 공유 산소 수",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.95 실력 02번 ㄴ (X)",
+      "question": "[실력 02번 ㄴ] 휘석은 판상 구조 (나)와 같은 구조를 가진다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "(가)는 복사슬 구조(각섬석), (나)는 판상 구조(흑운모)이다. 휘석은 단사슬 구조를 갖는다.",
+      "problemId": "u2r-prob-a02",
+      "tags": [
+        "휘석",
+        "흑운모",
+        "판상 구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-a02-3",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "규산염 광물의 공유 산소 수",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.95 실력 02번 ㄷ (X)",
+      "question": "[실력 02번 ㄷ] 규산염 사면체 1개당 공유되는 산소의 수는 복사슬 구조 (가)에서가 판상 구조 (나)에서보다 많다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "독립형(0개) → 단사슬(2개) → 복사슬(2~3개) → 판상(3개) → 망상(4개)으로 갈수록 공유 산소 수가 많아지므로 (나)에서가 (가)에서보다 많다.",
+      "problemId": "u2r-prob-a02",
+      "tags": [
+        "공유 산소 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-a03-1",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "인체 구성 물질과 탄소",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.95 실력 03번 ㄱ (X)",
+      "question": "[실력 03번 ㄱ] 탄소 원자는 최대 2개의 공유 결합을 이룰 수 있다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "탄소 원자의 원자가 전자 수는 4이므로 최대 4개의 공유 결합을 형성할 수 있다.",
+      "problemId": "u2r-prob-a03",
+      "tags": [
+        "탄소",
+        "공유 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-a03-2",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "인체 구성 물질과 탄소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.95 실력 03번 ㄴ (O)",
+      "question": "[실력 03번 ㄴ] 인체 구성 물질 중 단백질(㉠)과 핵산(㉡)의 구성 원소에는 공통적으로 탄소(C)가 포함된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "단백질(㉠)과 핵산(㉡)은 모두 탄소 화합물에 해당하므로 탄소(C)가 공통적으로 포함된다.",
+      "problemId": "u2r-prob-a03",
+      "tags": [
+        "단백질",
+        "핵산",
+        "탄소 화합물"
+      ]
+    },
+    {
+      "id": "u2r-qa-a03-3",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "인체 구성 물질과 탄소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.95 실력 03번 ㄷ (O)",
+      "question": "[실력 03번 ㄷ] 인체에서 물 다음으로 많은 ㉠(단백질)의 단위체는 아미노산이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "인체 구성 물질 비율은 물 > 단백질(㉠) > 지질 > 무기염류/핵산(㉡) > 탄수화물이며 단백질의 단위체는 아미노산이다.",
+      "problemId": "u2r-prob-a03",
+      "tags": [
+        "단백질 단위체",
+        "아미노산"
+      ]
+    },
+    {
+      "id": "u2r-qa-a04-1",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "subtopic": "흑운모와 석영의 구조 차이",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.95 실력 04번 서술형 모범 답안",
+      "question": "[실력 04번 서술형] 흑운모와 석영이 동일한 Si-O 사면체로 구성되지만 흑운모는 판 모양으로 쪼개지고 석영은 깨지는 까닭은?",
+      "answer": "흑운모는 판상 구조를, 석영은 망상 구조를 이루고 있어 서로 다른 특성을 나타낸다.",
+      "explanation": "동일한 단위체인 Si-O 사면체로 구성되지만 흑운모는 판상 구조(층간 결합이 약해 판 모양 쪼개짐), 석영은 입체적인 망상 구조(모든 방향 결합이 강해 깨짐)를 이루기 때문이다.",
+      "problemId": "u2r-prob-a04",
+      "tags": [
+        "흑운모",
+        "석영",
+        "판상 구조",
+        "망상 구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-a05-1",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산과 단백질의 단위체 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.96 실력 05번 ㄱ (O)",
+      "question": "[실력 05번 ㄱ] 인산·당·염기로 구성된 (가)는 뉴클레오타이드이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "인산, 당, 염기가 결합한 (가)는 핵산의 단위체인 뉴클레오타이드이다.",
+      "problemId": "u2r-prob-a05",
+      "tags": [
+        "뉴클레오타이드"
+      ]
+    },
+    {
+      "id": "u2r-qa-a05-2",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산과 단백질의 단위체 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.96 실력 05번 ㄴ (O)",
+      "question": "[실력 05번 ㄴ] 아미노기(-NH2)와 카복실기(-COOH)를 가진 (나)가 펩타이드결합으로 연결되어 단백질이 만들어진다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "(나)는 아미노산이며, 여러 종류의 아미노산 사이에 펩타이드결합이 형성되어 단백질이 만들어진다.",
+      "problemId": "u2r-prob-a05",
+      "tags": [
+        "아미노산",
+        "펩타이드결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-a05-3",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산과 단백질의 단위체 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.96 실력 05번 ㄷ (X)",
+      "question": "[실력 05번 ㄷ] 생명체 내 단위체의 종류는 뉴클레오타이드(가)가 아미노산(나)보다 많다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "생명체 내 단위체의 종류는 뉴클레오타이드(가)가 8가지(DNA 4종 + RNA 4종), 아미노산(나)이 약 20여 가지이므로 (나)가 더 많다.",
+      "problemId": "u2r-prob-a05",
+      "tags": [
+        "단위체 종류 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-a06-1",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA, RNA, 단백질 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.96 실력 06번 ㄱ (X)",
+      "question": "[실력 06번 ㄱ] '효소의 성분이다(O), 유라실 염기를 갖는다(X)'인 A의 단위체는 뉴클레오타이드이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "효소의 성분인 A는 단백질이므로 A의 단위체는 아미노산이다.",
+      "problemId": "u2r-prob-a06",
+      "tags": [
+        "단백질",
+        "효소"
+      ]
+    },
+    {
+      "id": "u2r-qa-a06-2",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA, RNA, 단백질 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.96 실력 06번 ㄴ (O)",
+      "question": "[실력 06번 ㄴ] 유라실(U) 염기를 갖는 B(RNA)는 단일 가닥 구조이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "유라실(U) 염기를 갖는 B는 RNA이고, RNA는 단일 가닥 구조이다.",
+      "problemId": "u2r-prob-a06",
+      "tags": [
+        "RNA",
+        "단일 가닥"
+      ]
+    },
+    {
+      "id": "u2r-qa-a06-3",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA, RNA, 단백질 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.96 실력 06번 ㄷ (X)",
+      "question": "[실력 06번 ㄷ] C(DNA)의 '유라실(U) 염기를 갖는다' 여부 ⓐ는 '○'이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "C는 DNA이며 DNA는 타이민(T)을 갖고 유라실(U)을 갖지 않으므로 ⓐ는 '×'이다.",
+      "problemId": "u2r-prob-a06",
+      "tags": [
+        "DNA",
+        "유라실"
+      ]
+    },
+    {
+      "id": "u2r-qa-a07-1",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA의 구조와 상보결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.96 실력 07번 ㄱ (O)",
+      "question": "[실력 07번 ㄱ] DNA 골격의 바깥쪽 동그라미 ㉠은 인산이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "DNA의 당(㉡)-인산(㉠) 골격에서 ㉠은 인산이다.",
+      "problemId": "u2r-prob-a07",
+      "tags": [
+        "DNA 구조",
+        "인산"
+      ]
+    },
+    {
+      "id": "u2r-qa-a07-2",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA의 구조와 상보결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.96 실력 07번 ㄴ (O)",
+      "question": "[실력 07번 ㄴ] DNA 뉴클레오타이드의 오각형 당 ㉡은 디옥시라이보스이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "DNA의 당은 디옥시라이보스, RNA의 당은 라이보스이다.",
+      "problemId": "u2r-prob-a07",
+      "tags": [
+        "디옥시라이보스"
+      ]
+    },
+    {
+      "id": "u2r-qa-a07-3",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA의 구조와 상보결합",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.96 실력 07번 ㄷ (X)",
+      "question": "[실력 07번 ㄷ] A와 상보결합하는 ㉢(T)과 C와 상보결합하는 ㉣(G)은 모두 RNA에도 있다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "㉢은 타이민(T), ㉣은 구아닌(G)이다. 타이민(T) 염기는 RNA에 없다(RNA는 U를 가짐).",
+      "problemId": "u2r-prob-a07",
+      "tags": [
+        "타이민",
+        "구아닌",
+        "RNA"
+      ]
+    },
+    {
+      "id": "u2r-qa-a08-1",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA 염기서열과 유전정보",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.96 실력 08번 (1) 상보적 염기서열",
+      "question": "[실력 08번 (1)] DNA 한 가닥의 염기서열이 AGGCTACGTAG일 때 상보적 가닥의 염기서열은?",
+      "answer": "TCCGATGCATC",
+      "explanation": "DNA에서 A는 T와, C는 G와 상보결합하므로 A→T, G→C, C→G, T→A로 대응시키면 TCCGATGCATC가 된다.",
+      "problemId": "u2r-prob-a08",
+      "tags": [
+        "상보결합",
+        "염기서열"
+      ]
+    },
+    {
+      "id": "u2r-qa-a08-2",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "subtopic": "DNA 염기서열과 유전정보",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.96 실력 08번 (2) 유전정보 저장 원리",
+      "question": "[실력 08번 (2)] DNA가 다양한 유전정보를 저장할 수 있는 원리는?",
+      "answer": "염기의 종류가 다른 뉴클레오타이드가 다양한 순서대로 결합하여 염기서열이 다른 DNA가 만들어질 수 있기 때문이다.",
+      "explanation": "4종류의 뉴클레오타이드가 다양한 순서와 길이로 배열되어 서로 다른 염기서열을 이루므로 다양한 유전정보를 저장할 수 있다.",
+      "problemId": "u2r-prob-a08",
+      "tags": [
+        "유전정보",
+        "염기서열의 다양성"
+      ]
+    },
+    {
+      "id": "u2r-qa-a09-1",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "도체·반도체·부도체 활용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.97 실력 09번 ③ (정답)",
+      "question": "[실력 09번] 피뢰침, 다이오드, 절연 장갑·전선 피복은 각각 도체, 반도체, 부도체 중 무엇을 활용한 예인가?",
+      "answer": "도체: 피뢰침 / 반도체: 다이오드 / 부도체: 절연 장갑, 전선의 피복",
+      "explanation": "도체는 전류가 잘 흘러야 하는 피뢰침에, 부도체는 전류를 차단하는 절연 장갑·전선 피복에, 반도체는 다이오드에 활용된다.",
+      "problemId": "u2r-prob-a09",
+      "tags": [
+        "피뢰침",
+        "다이오드",
+        "절연 장갑"
+      ]
+    },
+    {
+      "id": "u2r-qa-a10-1",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "부도체의 특성과 활용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.97 실력 10번 ① (정답)",
+      "question": "[실력 10번 ①] 전선 외피에 부도체가 사용되는 까닭은?",
+      "answer": "전류의 흐름을 차단하여 감전을 방지해야 하기 때문이다.",
+      "explanation": "부도체는 전기 전도도가 매우 작아 전류 차단이 필요한 전선 외피에 사용된다.",
+      "problemId": "u2r-prob-a10",
+      "tags": [
+        "전선 외피",
+        "부도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a10-2",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "부도체의 특성과 활용",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.97 실력 10번 ②③④⑤ (X)",
+      "question": "[실력 10번 ②③④⑤] 정전기 방지 패드에 사용되는 물질은 도체인가 부도체인가?",
+      "answer": "도체 (잔류 전류를 잘 흘려 주어야 하므로)",
+      "explanation": "부도체는 도체보다 전기 전도도가 작고 자유 전자가 적으며, 정전기 방지 패드는 도체, 규소(Si)에 불순물을 첨가한 것은 불순물 반도체이다.",
+      "problemId": "u2r-prob-a10",
+      "tags": [
+        "정전기 방지 패드",
+        "도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a11-1",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "도체·반도체·부도체 구분 기준",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.97 실력 11번 ⑤ (정답)",
+      "question": "[실력 11번] 도체, 반도체, 부도체를 전기적 특성(전류가 잘 흐르는 정도)으로 나눌 때의 핵심 기준은?",
+      "answer": "자유 전자의 수 (전기 전도도)",
+      "explanation": "전류가 잘 흐르는 정도는 전기 전도도로 표현되며, 같은 부피 내 자유 전자가 많을수록 전기 전도도가 크다.",
+      "problemId": "u2r-prob-a11",
+      "tags": [
+        "자유 전자의 수",
+        "전기 전도도"
+      ]
+    },
+    {
+      "id": "u2r-qa-a12-1",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "발광 다이오드(LED)의 구조와 소재",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.97 실력 12번 ④ (정답)",
+      "question": "[실력 12번] 발광 다이오드(LED)의 외피, 발광부, 전극에 각각 적합한 소재는?",
+      "answer": "외피: 부도체, 발광부: 반도체, 전극: 도체",
+      "explanation": "외피는 내부 소자를 보호하고 외부 전기 자극을 차단해야 하므로 부도체, 발광부는 반도체, 전극은 전류가 잘 흘러야 하므로 도체가 적합하다.",
+      "problemId": "u2r-prob-a12",
+      "tags": [
+        "LED 구조",
+        "부도체",
+        "반도체",
+        "도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a13-1",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "구리 도선과 전선 피복의 자유 전자 수",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.97 실력 13번 서술형 모범 답안",
+      "question": "[실력 13번 서술형] 같은 부피의 구리 도선과 전선 피복 중 자유 전자 수가 더 많은 쪽과 그 까닭은?",
+      "answer": "구리 도선이 전선 피복보다 자유 전자 수가 더 많다. 구리 도선은 전류가 잘 흐르는 도체이고 전선 피복은 전류가 잘 흐르지 않는 부도체이기 때문이다.",
+      "explanation": "도체와 부도체의 전기 전도도는 같은 부피 안에 들어 있는 자유 전자의 수에 따라 결정된다.",
+      "problemId": "u2r-prob-a13",
+      "tags": [
+        "구리 도선",
+        "전선 피복",
+        "자유 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-a14-1",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "subtopic": "터치스크린의 강화 유리",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.97 실력 14번 서술형 모범 답안",
+      "question": "[실력 14번 서술형] 터치스크린의 가장 바깥쪽을 부도체인 강화 유리로 만드는 까닭은?",
+      "answer": "강화 유리는 투명도가 높아 디스플레이 보호막으로 적절하고, 입력 신호를 정확히 감지하기 위해 전류가 잘 흐르지 않는 부도체를 이용해야 하기 때문이다.",
+      "explanation": "보호 기능과 전류 차단 기능을 모두 충족하기 위해 부도체인 강화 유리를 사용한다.",
+      "problemId": "u2r-prob-a14",
+      "tags": [
+        "터치스크린",
+        "강화 유리",
+        "부도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a15-1",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "p형 반도체의 원자가 전자 배열",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 15번 ⑤ (정답)",
+      "question": "[실력 15번 ⑤] 규소(Si)에 갈륨(Ga)을 도핑해 양공이 생긴 반도체의 종류와 주된 전하 운반체는?",
+      "answer": "p형 반도체이며, 주로 양공이 전류를 흐르게 한다.",
+      "explanation": "규소(원자가 전자 4개)에 13족 원소인 갈륨(Ga, 원자가 전자 3개)을 도핑하면 양공이 생성되는 p형 반도체가 된다.",
+      "figure": "figures/u2r_p098_q15.png",
+      "figureCaption": "규소(Si)에 갈륨(Ga)을 도핑한 p형 반도체",
+      "problemId": "u2r-prob-a15",
+      "tags": [
+        "p형 반도체",
+        "갈륨",
+        "양공"
+      ]
+    },
+    {
+      "id": "u2r-qa-a15-2",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "p형 반도체의 원자가 전자 배열",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.98 실력 15번 ①②③④ (X)",
+      "question": "[실력 15번 ①~④] 규소(Si)와 갈륨(Ga)의 원자가 전자 수는 각각 몇 개인가?",
+      "answer": "규소(Si)는 4개, 갈륨(Ga)은 3개이다.",
+      "explanation": "불순물(Ga)이 추가되어 있으므로 순수 반도체가 아니라 p형 불순물 반도체이다.",
+      "problemId": "u2r-prob-a15",
+      "tags": [
+        "규소",
+        "갈륨",
+        "원자가 전자"
+      ]
+    },
+    {
+      "id": "u2r-qa-a16-1",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "휴대용 라디오의 안테나와 트랜지스터",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.98 실력 16번 ② (정답/옳지 않음)",
+      "question": "[실력 16번 ②] 금속 안테나는 전류가 흐를 때 빛을 낸다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "전류가 흐를 때 빛을 내는 반도체 소자는 발광 다이오드(LED)이다. 금속 안테나는 자유 전자가 많은 도체이다.",
+      "problemId": "u2r-prob-a16",
+      "tags": [
+        "금속 안테나",
+        "LED"
+      ]
+    },
+    {
+      "id": "u2r-qa-a16-2",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "휴대용 라디오의 안테나와 트랜지스터",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 16번 ①③④⑤ (O)",
+      "question": "[실력 16번 ①③④⑤] 휴대용 라디오 속 금속 안테나와 트랜지스터의 소재 및 역할은?",
+      "answer": "안테나는 자유 전자가 많은 도체, 트랜지스터는 반도체로 전기 신호를 증폭한다.",
+      "explanation": "금속 안테나는 도체, 트랜지스터는 대표적인 반도체 소자로 전기 신호를 증폭하거나 제어한다.",
+      "problemId": "u2r-prob-a16",
+      "tags": [
+        "트랜지스터",
+        "도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a17-1",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "태양 전지의 특징",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 17번 ② (정답)",
+      "question": "[실력 17번 ②] 태양 전지는 어떤 물질의 어떤 성질을 이용해 제작하는가?",
+      "answer": "빛을 받으면 전류가 흐르는 성질이 있는 반도체를 이용해 제작한다.",
+      "explanation": "태양 전지는 빛 에너지를 전기 에너지로 전환하는 반도체 소자이다.",
+      "problemId": "u2r-prob-a17",
+      "tags": [
+        "태양 전지",
+        "반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a17-2",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "태양 전지의 특징",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.98 실력 17번 ①③④⑤ (X)",
+      "question": "[실력 17번 ①③④⑤] 태양 전지는 부도체보다 전기 전도성이 나쁘다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "반도체로 제작된 태양 전지는 부도체보다 전기 전도성이 좋다. 약한 신호 증폭은 트랜지스터, 전류→빛 방출은 LED이다.",
+      "problemId": "u2r-prob-a17",
+      "tags": [
+        "태양 전지",
+        "전기 전도성"
+      ]
+    },
+    {
+      "id": "u2r-qa-a18-1",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "다이오드의 정류 작용",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 18번 ① (정답)",
+      "question": "[실력 18번 ①] 휴대 전화 충전기에서 교류를 직류로 바꾸는(정류 작용) 반도체 소자는?",
+      "answer": "다이오드",
+      "explanation": "다이오드는 전류를 한 방향으로만 흐르게 하여 교류를 직류로 바꾸는 정류 작용을 하며 반도체로 만든다.",
+      "problemId": "u2r-prob-a18",
+      "tags": [
+        "다이오드",
+        "정류 작용"
+      ]
+    },
+    {
+      "id": "u2r-qa-a18-2",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "다이오드의 정류 작용",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.98 실력 18번 ②③④⑤ (X)",
+      "question": "[실력 18번 ④⑤] 특정 온도 이하에서 전기 저항이 0이 되고 작은 전류로 강한 자기장을 만드는 물질은?",
+      "answer": "초전도체",
+      "explanation": "다이오드는 반도체 소자이며, 저항이 0이고 강한 자기장을 만드는 것은 초전도체의 특징이다.",
+      "problemId": "u2r-prob-a18",
+      "tags": [
+        "초전도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a19-1",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "트랜지스터의 성질",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.98 실력 19번 ㄱ (X)",
+      "question": "[실력 19번 ㄱ] 다양한 입력 신호를 제어·출력하는 트랜지스터는 빛을 받으면 전류를 흐르게 한다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "빛을 받으면 전류를 흐르게 하는 반도체 소자는 태양 전지이다.",
+      "problemId": "u2r-prob-a19",
+      "tags": [
+        "태양 전지",
+        "트랜지스터"
+      ]
+    },
+    {
+      "id": "u2r-qa-a19-2",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "트랜지스터의 성질",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 19번 ㄴ (O)",
+      "question": "[실력 19번 ㄴ] 트랜지스터는 스위치 작용과 증폭 작용을 한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "컴퓨터·스마트폰 등에서 입력 신호를 제어하고 출력하는 트랜지스터는 증폭 작용과 스위치 작용을 한다.",
+      "problemId": "u2r-prob-a19",
+      "tags": [
+        "트랜지스터",
+        "스위치 작용"
+      ]
+    },
+    {
+      "id": "u2r-qa-a19-3",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "트랜지스터의 성질",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 19번 ㄷ (O)",
+      "question": "[실력 19번 ㄷ] 트랜지스터는 불순물 반도체를 이용해 제작할 수 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "트랜지스터는 p형·n형 불순물 반도체를 접합해 제작한다.",
+      "problemId": "u2r-prob-a19",
+      "tags": [
+        "불순물 반도체",
+        "트랜지스터"
+      ]
+    },
+    {
+      "id": "u2r-qa-a20-1",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체 활용 사례 구분",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 20번 ㄱ (O)",
+      "question": "[실력 20번 ㄱ] 컴퓨터의 중앙 처리 장치(CPU)는 반도체의 전기적 성질을 이용한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "중앙 처리 장치는 반도체의 전기적 특성(연산·저장 제어)을 이용한다.",
+      "problemId": "u2r-prob-a20",
+      "tags": [
+        "중앙 처리 장치",
+        "반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-a20-2",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체 활용 사례 구분",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.98 실력 20번 ㄴ (O)",
+      "question": "[실력 20번 ㄴ] 태양 전지는 반도체의 전기적 성질을 이용한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "태양 전지는 빛을 받았을 때 전류가 흐르는 반도체의 특징을 이용한다.",
+      "problemId": "u2r-prob-a20",
+      "tags": [
+        "태양 전지"
+      ]
+    },
+    {
+      "id": "u2r-qa-a20-3",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "subtopic": "반도체 활용 사례 구분",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.98 실력 20번 ㄷ (X)",
+      "question": "[실력 20번 ㄷ] 자기 부상 열차는 반도체의 전기적 성질을 이용하는 사례이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "자기 부상 열차는 초전도체나 자석의 자기적 특징을 이용한다.",
+      "problemId": "u2r-prob-a20",
+      "tags": [
+        "자기 부상 열차",
+        "초전도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s01-1",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "지각과 생명체 구성 물질",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.99 수능 01번 학생 A (X)",
+      "question": "[수능 01번 A] 지각의 구성 원소 중 가장 비율이 높은 것은 규소이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "지각의 구성 원소 중 질량비가 가장 높은 원소는 산소(46.6%)이고, 규소(27.7%)는 두 번째이다.",
+      "problemId": "u2r-prob-s01",
+      "tags": [
+        "지각 구성 원소",
+        "산소"
+      ]
+    },
+    {
+      "id": "u2r-qa-s01-2",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "지각과 생명체 구성 물질",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 01번 학생 B (O)",
+      "question": "[수능 01번 B] 단백질의 단위체는 아미노산이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "단백질의 단위체는 아미노산이고, 펩타이드결합에 의해 복잡한 입체 구조를 이룬다.",
+      "problemId": "u2r-prob-s01",
+      "tags": [
+        "단백질",
+        "아미노산"
+      ]
+    },
+    {
+      "id": "u2r-qa-s01-3",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "지각과 생명체 구성 물질",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 01번 학생 C (O)",
+      "question": "[수능 01번 C] 지각의 광물 중 대부분은 Si-O 사면체를 기본 골격으로 하여 구조를 이룬다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "지각을 이루는 암석의 대부분은 Si-O 사면체를 기본 골격으로 하는 규산염 광물이다.",
+      "problemId": "u2r-prob-s01",
+      "tags": [
+        "규산염 광물",
+        "Si-O 사면체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s02-1",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "Si-O 사면체와 전자 배치",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 02번 ㄱ (O)",
+      "question": "[수능 02번 ㄱ] Si-O 사면체에서 꼭짓점 ㉠(산소)과 중심 ㉡(규소)은 공유 결합으로 연결되어 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Si-O 사면체에서 비금속 원소인 규소(㉡)와 산소(㉠)는 공유 결합으로 연결되어 있다.",
+      "problemId": "u2r-prob-s02",
+      "tags": [
+        "Si-O 사면체",
+        "공유 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-s02-2",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "Si-O 사면체와 전자 배치",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.99 수능 02번 ㄴ (X)",
+      "question": "[수능 02번 ㄴ] 전자 껍질 2개, 원자가 전자 6개인 모형 (나)는 ㉡(규소)의 전자 배치이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "(나)는 원자가 전자의 수가 6인 2주기 16족 산소(㉠)의 전자 배치이다. 규소(㉡)는 3주기 14족이다.",
+      "problemId": "u2r-prob-s02",
+      "tags": [
+        "산소 전자 배치"
+      ]
+    },
+    {
+      "id": "u2r-qa-s02-3",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "Si-O 사면체와 전자 배치",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 02번 ㄷ (O)",
+      "question": "[수능 02번 ㄷ] 산소(㉠)는 생명체를 구성하는 탄소 화합물의 구성 성분이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "탄소 화합물은 탄소(C)를 기본 골격으로 수소(H), 산소(O), 질소(N) 등이 공유 결합하여 형성되므로 산소(㉠)가 포함된다.",
+      "problemId": "u2r-prob-s02",
+      "tags": [
+        "탄소 화합물",
+        "산소"
+      ]
+    },
+    {
+      "id": "u2r-qa-s03-1",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "단사슬과 복사슬 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 03번 ㄱ (O)",
+      "question": "[수능 03번 ㄱ] Si-O 사면체가 산소 2개를 공유하고 단사슬 구조를 이루는 광물 X는 한 줄 구조 (가)를 갖는다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "Si-O 사면체가 산소 2개를 공유하여 한 줄로 연결된 것이 단사슬 구조인 (가)이다.",
+      "problemId": "u2r-prob-s03",
+      "tags": [
+        "단사슬 구조",
+        "산소 2개 공유"
+      ]
+    },
+    {
+      "id": "u2r-qa-s03-2",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "단사슬과 복사슬 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 03번 ㄴ (O)",
+      "question": "[수능 03번 ㄴ] 휘석은 단사슬 구조 광물 X에 해당한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "휘석은 단사슬 구조를 갖는 대표적인 규산염 광물이다.",
+      "problemId": "u2r-prob-s03",
+      "tags": [
+        "휘석"
+      ]
+    },
+    {
+      "id": "u2r-qa-s03-3",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "단사슬과 복사슬 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.99 수능 03번 ㄷ (X)",
+      "question": "[수능 03번 ㄷ] 두 줄이 연결된 (나)는 망상 구조이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "(나)는 단사슬 2줄이 결합된 복사슬 구조(각섬석)이다.",
+      "problemId": "u2r-prob-s03",
+      "tags": [
+        "복사슬 구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-s04-1",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "폴리펩타이드 화학 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.99 수능 04번 ㄱ (X)",
+      "question": "[수능 04번 ㄱ] -CO-NH- 결합(ⓐ)을 포함하는 물질 X는 RNA이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "펩타이드결합(ⓐ, -CO-NH-)이 있는 X는 단백질(폴리펩타이드)이다.",
+      "problemId": "u2r-prob-s04",
+      "tags": [
+        "펩타이드결합",
+        "단백질"
+      ]
+    },
+    {
+      "id": "u2r-qa-s04-2",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "폴리펩타이드 화학 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.99 수능 04번 ㄴ (X)",
+      "question": "[수능 04번 ㄴ] 제시된 단백질(X)의 구조에서 탄소는 고리 모양의 골격을 이룬다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "제시된 단백질(X) 사슬에서 탄소는 사슬 모양으로 골격을 형성하고 있다.",
+      "problemId": "u2r-prob-s04",
+      "tags": [
+        "사슬 모양 골격"
+      ]
+    },
+    {
+      "id": "u2r-qa-s04-3",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "subtopic": "폴리펩타이드 화학 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.99 수능 04번 ㄷ (O)",
+      "question": "[수능 04번 ㄷ] 펩타이드결합 ⓐ의 형성 과정에서 물이 방출된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "아미노산들이 펩타이드결합(ⓐ)으로 연결될 때 물 분자(H2O)가 방출된다.",
+      "problemId": "u2r-prob-s04",
+      "tags": [
+        "물 방출"
+      ]
+    },
+    {
+      "id": "u2r-qa-s05-1",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "단백질의 다양성과 기능",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 05번 ㄱ (O)",
+      "question": "[수능 05번 ㄱ] 근육 수축에 관여하는 단백질인 액틴의 단위체는 아미노산이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "액틴, 케라틴, 헤모글로빈은 모두 단백질이므로 단위체는 아미노산이다.",
+      "problemId": "u2r-prob-s05",
+      "tags": [
+        "액틴",
+        "아미노산"
+      ]
+    },
+    {
+      "id": "u2r-qa-s05-2",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "단백질의 다양성과 기능",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 05번 ㄴ (O)",
+      "question": "[수능 05번 ㄴ] 케라틴(㉠)에서 단위체는 펩타이드결합으로 연결된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "케라틴(㉠)을 구성하는 아미노산들은 공유 결합인 펩타이드결합으로 연결된다.",
+      "problemId": "u2r-prob-s05",
+      "tags": [
+        "케라틴",
+        "펩타이드결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-s05-3",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "단백질의 다양성과 기능",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.100 수능 05번 ㄷ (X)",
+      "question": "[수능 05번 ㄷ] 케라틴(㉠)과 헤모글로빈(㉡)의 단위체는 배열 순서가 서로 같다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "케라틴과 헤모글로빈은 서로 기능이 다른 단백질이므로 입체 구조가 다르며, 아미노산(단위체)의 배열 순서도 서로 다르다.",
+      "problemId": "u2r-prob-s05",
+      "tags": [
+        "헤모글로빈",
+        "아미노산 배열 순서"
+      ]
+    },
+    {
+      "id": "u2r-qa-s06-1",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 종류와 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 06번 ㄱ (O)",
+      "question": "[수능 06번 ㄱ] 핵산의 단위체 ㉠(뉴클레오타이드)의 성분에 당이 포함된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "뉴클레오타이드는 인산, 당, 염기가 1:1:1로 결합한 구조이므로 당이 포함된다.",
+      "problemId": "u2r-prob-s06",
+      "tags": [
+        "뉴클레오타이드",
+        "당"
+      ]
+    },
+    {
+      "id": "u2r-qa-s06-2",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 종류와 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.100 수능 06번 ㄴ (X)",
+      "question": "[수능 06번 ㄴ] 두 가닥의 사슬이 꼬인 이중나선구조인 ㉡은 RNA이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "이중나선구조를 갖는 ㉡은 DNA이고, 단일 가닥 구조인 ㉢이 RNA이다.",
+      "problemId": "u2r-prob-s06",
+      "tags": [
+        "DNA",
+        "이중나선구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-s06-3",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산의 종류와 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.100 수능 06번 ㄷ (X)",
+      "question": "[수능 06번 ㄷ] 단일 가닥 구조인 ㉢(RNA)은 타이민(T) 염기를 갖는다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "RNA(㉢)를 구성하는 염기에는 타이민(T)이 없고 유라실(U) 염기가 있다.",
+      "problemId": "u2r-prob-s06",
+      "tags": [
+        "RNA",
+        "유라실"
+      ]
+    },
+    {
+      "id": "u2r-qa-s07-1",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산과 단백질 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 07번 ㄱ (O)",
+      "question": "[수능 07번 ㄱ] 유전정보를 저장하고 전달하는 물질 A(핵산)의 단위체는 뉴클레오타이드이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "유전정보를 저장·전달하는 A는 핵산이고, 핵산의 단위체는 뉴클레오타이드이다.",
+      "problemId": "u2r-prob-s07",
+      "tags": [
+        "핵산",
+        "뉴클레오타이드"
+      ]
+    },
+    {
+      "id": "u2r-qa-s07-2",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산과 단백질 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 07번 ㄴ (O)",
+      "question": "[수능 07번 ㄴ] 효소, 항체, 호르몬의 성분인 B(단백질)의 단위체는 펩타이드결합으로 연결된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "B는 단백질이며, 단백질의 단위체인 아미노산은 펩타이드결합으로 연결된다.",
+      "problemId": "u2r-prob-s07",
+      "tags": [
+        "단백질",
+        "펩타이드결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-s07-3",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "핵산과 단백질 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 07번 ㄷ (O)",
+      "question": "[수능 07번 ㄷ] 핵산(A)과 단백질(B)은 모두 탄소 화합물에 해당한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "핵산과 단백질은 모두 탄소를 기본 골격으로 형성된 고분자 탄소 화합물이다.",
+      "problemId": "u2r-prob-s07",
+      "tags": [
+        "탄소 화합물"
+      ]
+    },
+    {
+      "id": "u2r-qa-s08-1",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "탄소 화합물과 규산염 광물 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.100 수능 08번 학생 A (X)",
+      "question": "[수능 08번 A] 원자가 전자의 수는 탄소 원자가 규소 원자보다 많다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "탄소(2주기 14족)와 규소(3주기 14족)는 모두 14족 원소이므로 원자가 전자의 수가 4로 서로 같다.",
+      "problemId": "u2r-prob-s08",
+      "tags": [
+        "탄소",
+        "규소",
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "u2r-qa-s08-2",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "탄소 화합물과 규산염 광물 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 08번 학생 B (O)",
+      "question": "[수능 08번 B] 탄소 화합물의 결합 구조 (가)에서 탄소와 탄소는 공유 결합으로 연결된다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "비금속 원소인 탄소 원자끼리는 전자쌍을 공유하여 단일·다중 공유 결합으로 연결된다.",
+      "problemId": "u2r-prob-s08",
+      "tags": [
+        "공유 결합"
+      ]
+    },
+    {
+      "id": "u2r-qa-s08-3",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "subtopic": "탄소 화합물과 규산염 광물 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.100 수능 08번 학생 C (O)",
+      "question": "[수능 08번 C] 흑운모는 Si-O 사면체가 평면으로 배열된 판상 구조 (나)를 갖는 광물에 해당한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "(나)는 판상 구조이며 흑운모가 이에 해당한다.",
+      "problemId": "u2r-prob-s08",
+      "tags": [
+        "흑운모",
+        "판상 구조"
+      ]
+    },
+    {
+      "id": "u2r-qa-s09-1",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "도체·반도체·부도체 분류",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 09번 ① (정답)",
+      "question": "[수능 09번] 구리, 나무, 규소를 '상온에서 전기 전도성이 좋다(예→가)', '불순물을 첨가해 전기 소자를 만든다(예→나, 아니요→다)'로 분류하면 (가), (나), (다)는?",
+      "answer": "(가) 구리(도체), (나) 규소(반도체), (다) 나무(부도체)",
+      "explanation": "상온에서 전기 전도성이 좋은 도체는 구리, 도핑해 전기 소자를 만드는 반도체는 규소, 나머지 부도체는 나무이다.",
+      "problemId": "u2r-prob-s09",
+      "tags": [
+        "구리",
+        "규소",
+        "나무"
+      ]
+    },
+    {
+      "id": "u2r-qa-s10-1",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "교통 카드의 구조와 소재",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 10번 ㄱ (O)",
+      "question": "[수능 10번 ㄱ] 교통 카드의 IC 칩은 반도체를 이용해 제작한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "IC 칩은 정보를 저장·처리하는 메모리 반도체 등을 이용해 제작한다.",
+      "problemId": "u2r-prob-s10",
+      "tags": [
+        "IC 칩",
+        "반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s10-2",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "교통 카드의 구조와 소재",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 10번 ㄴ (O)",
+      "question": "[수능 10번 ㄴ] 교통 카드 내부의 금속 도선에는 자유 전자가 많다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "금속 도선은 도체이므로 자유 전자가 많아 전류가 잘 흐른다.",
+      "problemId": "u2r-prob-s10",
+      "tags": [
+        "금속 도선",
+        "자유 전자"
+      ]
+    },
+    {
+      "id": "u2r-qa-s10-3",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "교통 카드의 구조와 소재",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 10번 ㄷ (O)",
+      "question": "[수능 10번 ㄷ] 교통 카드의 플라스틱 외피는 부도체이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "플라스틱 외피는 외부 전류를 차단하고 내부 회로를 보호해야 하므로 부도체로 제작한다.",
+      "problemId": "u2r-prob-s10",
+      "tags": [
+        "플라스틱 외피",
+        "부도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s11-1",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "전류 측정 실험과 도체·부도체",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.101 수능 11번 ㄱ (X)",
+      "question": "[수능 11번 ㄱ] 전류가 흐르는 클립은 전류가 흐르지 않는 나무 막대보다 전기 전도도가 작다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "클립은 나무 막대보다 전류가 잘 흐르므로 전기 전도도가 크다.",
+      "problemId": "u2r-prob-s11",
+      "tags": [
+        "전기 전도도",
+        "도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s11-2",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "전류 측정 실험과 도체·부도체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 11번 ㄴ (O)",
+      "question": "[수능 11번 ㄴ] 클립은 지우개보다 자유 전자가 많다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "클립(도체)은 지우개(부도체)보다 전류가 잘 흐르므로 자유 전자가 많다.",
+      "problemId": "u2r-prob-s11",
+      "tags": [
+        "자유 전자"
+      ]
+    },
+    {
+      "id": "u2r-qa-s11-3",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "전류 측정 실험과 도체·부도체",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 11번 ㄷ (O)",
+      "question": "[수능 11번 ㄷ] 전류가 흐르지 않는 지우개와 나무 도막은 부도체이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "지우개와 나무 도막은 전류가 흐르지 않으므로 부도체이다.",
+      "problemId": "u2r-prob-s11",
+      "tags": [
+        "부도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s12-1",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "n형 반도체 도핑 분석",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.101 수능 12번 ㄱ (X)",
+      "question": "[수능 12번 ㄱ] 규소(Si)에 불순물 a를 도핑했을 때 남는 전자(자유 전자) 1개가 생겼다면 a의 원자가 전자는 3개이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "원자가 전자가 4개인 규소에 a를 도핑해 과잉 전자 1개가 생겼으므로 a는 원자가 전자가 5개인 15족 원소이다.",
+      "problemId": "u2r-prob-s12",
+      "tags": [
+        "15족 원소",
+        "n형 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s12-2",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "n형 반도체 도핑 분석",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.101 수능 12번 ㄴ (O)",
+      "question": "[수능 12번 ㄴ] 원자가 전자가 5개인 불순물 a를 도핑한 반도체 A는 n형 반도체이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "15족 원소를 도핑해 자유 전자가 생기는 반도체는 n형 반도체이다.",
+      "problemId": "u2r-prob-s12",
+      "tags": [
+        "n형 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s12-3",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "subtopic": "n형 반도체 도핑 분석",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.101 수능 12번 ㄷ (X)",
+      "question": "[수능 12번 ㄷ] n형 반도체 A는 주로 양공이 전류를 흐르게 한다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "n형 반도체 A는 불순물 도핑으로 자유 전자가 많아졌으므로 주로 전자가 전류를 흐르게 한다.",
+      "problemId": "u2r-prob-s12",
+      "tags": [
+        "자유 전자",
+        "전하 운반체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s13-1",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "무선 마우스의 부품 소재",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.102 수능 13번 학생 A (X)",
+      "question": "[수능 13번 A] USB 수신기에서 장치에 삽입되는 부분은 부도체이다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "USB 수신기 삽입부는 장치로부터 전기 신호를 주고받아야 하므로 도체를 사용해야 한다.",
+      "problemId": "u2r-prob-s13",
+      "tags": [
+        "USB 수신기",
+        "도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s13-2",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "무선 마우스의 부품 소재",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.102 수능 13번 학생 B (X)",
+      "question": "[수능 13번 B] 마우스 휠은 전류가 잘 흐르는 소재(도체)로 제작한다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "손가락이 직접 닿는 마우스 휠은 외부 전류를 차단해야 하므로 부도체로 제작하는 것이 적합하다.",
+      "problemId": "u2r-prob-s13",
+      "tags": [
+        "마우스 휠",
+        "부도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s13-3",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "무선 마우스의 부품 소재",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 13번 학생 C (O)",
+      "question": "[수능 13번 C] 발광 다이오드(LED)는 반도체로 제작한다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "발광 다이오드는 대표적인 반도체 소자이다.",
+      "problemId": "u2r-prob-s13",
+      "tags": [
+        "LED",
+        "반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s14-1",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "전기 전도도 실험 자료 해석",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.102 수능 14번 ㄱ (X)",
+      "question": "[수능 14번 ㄱ] 전기 전도도가 6.0×10^7 (1/Ω·m)인 A는 상온에서 전기가 잘 통하지 않는다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "A는 전기 전도도가 매우 크므로 도체이며, 상온에서 전기가 매우 잘 통한다.",
+      "problemId": "u2r-prob-s14",
+      "tags": [
+        "전기 전도도",
+        "도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s14-2",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "전기 전도도 실험 자료 해석",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 14번 ㄴ (O)",
+      "question": "[수능 14번 ㄴ] 전기 전도도가 2.2 (1/Ω·m)로 A(6.0×10^7)와 C(4.3×10^-8)의 중간인 B는 반도체이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "B는 전기 전도도가 도체(A)와 부도체(C)의 중간 정도이므로 반도체이다.",
+      "problemId": "u2r-prob-s14",
+      "tags": [
+        "반도체",
+        "전기 전도도"
+      ]
+    },
+    {
+      "id": "u2r-qa-s14-3",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "전기 전도도 실험 자료 해석",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.102 수능 14번 ㄷ (X)",
+      "question": "[수능 14번 ㄷ] 전기 전도도가 4.3×10^-8 (1/Ω·m)인 C는 피뢰침에 이용할 수 있다. (O/X)",
+      "answer": "X (틀림)",
+      "explanation": "C는 전기 전도도가 매우 작으므로 부도체이다. 피뢰침은 낙뢰를 대신 맞아 전류를 지면으로 흘려 주어야 하므로 도체(A)로 만들어야 한다.",
+      "problemId": "u2r-prob-s14",
+      "tags": [
+        "부도체",
+        "피뢰침"
+      ]
+    },
+    {
+      "id": "u2r-qa-s15-1",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "p형과 n형 반도체 및 다이오드",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 15번 ㄱ (O)",
+      "question": "[수능 15번 ㄱ] 저마늄(Ge)에 인듐(In)을 도핑해 양공이 생긴 X는 p형 반도체이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "13족 인듐(In)을 도핑해 양공이 주로 전류를 흐르게 하는 X는 p형 반도체이다.",
+      "figure": "figures/u2r_p102_q15.png",
+      "figureCaption": "저마늄(Ge)에 인듐(In), 비소(As)를 도핑한 반도체 X(p형), Y(n형)",
+      "problemId": "u2r-prob-s15",
+      "tags": [
+        "p형 반도체",
+        "인듐",
+        "양공"
+      ]
+    },
+    {
+      "id": "u2r-qa-s15-2",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "p형과 n형 반도체 및 다이오드",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 15번 ㄴ (O)",
+      "question": "[수능 15번 ㄴ] 저마늄(Ge)에 도핑되어 과잉 전자를 만드는 비소(As)의 원자가 전자 수는 5개이다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "원자가 전자가 4개인 저마늄(Ge)에 비소(As)를 도핑해 과잉 전자 1개가 생겼으므로 비소는 15족(원자가 전자 5개) 원소이다.",
+      "problemId": "u2r-prob-s15",
+      "tags": [
+        "비소",
+        "15족",
+        "n형 반도체"
+      ]
+    },
+    {
+      "id": "u2r-qa-s15-3",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "p형과 n형 반도체 및 다이오드",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 15번 ㄷ (O)",
+      "question": "[수능 15번 ㄷ] p형 반도체 X와 n형 반도체 Y를 접합해 다이오드를 제작할 수 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "p형 반도체와 n형 반도체를 접합(p-n 접합)하면 정류 작용을 하는 다이오드를 만들 수 있다.",
+      "problemId": "u2r-prob-s15",
+      "tags": [
+        "p-n 접합",
+        "다이오드"
+      ]
+    },
+    {
+      "id": "u2r-qa-s16-1",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "스마트 기기의 반도체 소자",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 16번 ㄱ (O)",
+      "question": "[수능 16번 ㄱ] 전류가 흐르면 빛을 내는 반도체의 성질(㉠)을 이용한 예로 발광 다이오드(LED)가 있다. (O/X)",
+      "answer": "O (옳음)",
+      "explanation": "발광 다이오드(LED)는 전류가 흐르면 빛을 내어 스마트 밴드의 영상 표시 장치에 활용된다.",
+      "problemId": "u2r-prob-s16",
+      "tags": [
+        "LED",
+        "스마트 밴드"
+      ]
+    },
+    {
+      "id": "u2r-qa-s16-2",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "subtopic": "스마트 기기의 반도체 소자",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.102 수능 16번 ㄴ, ㄷ (O)",
+      "question": "[수능 16번 ㄴㄷ] 휴대성이 높은 스마트 밴드용 전기 소자의 전력 소비(㉡)와 발열(㉢) 조건은?",
+      "answer": "전력 소비는 '적어야' 하고, 전기 소자에서 '열'이 많이 발생하면 안 된다.",
+      "explanation": "휴대용 전자 기기는 주로 배터리를 이용해 작동하므로 소비 전력이 적고 발열량이 적을수록 유리하다.",
+      "problemId": "u2r-prob-s16",
+      "tags": [
+        "소비 전력",
+        "발열량",
+        "웨어러블 기기"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "u2r-prob-c21",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "number": "21",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "이온 결합과 전자 배치",
+      "stem": "그림은 원자 X~Z의 안정한 이온 X^(a+), Y^(b+), Z^(c-)의 전자 배치를 모형으로 나타낸 것이다. 원자가 전자 수는 X~Z가 각각 1, 3, 6이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X~Z는 임의의 원소 기호이다.)",
+      "answer": "③",
+      "correctExplanation": "X~Z의 원자가 전자 수가 각각 1, 3, 6이고, 안정한 이온의 전자 배치가 네온(Ne)과 같으므로 X는 3주기 1족 원소인 나트륨(Na), Y는 3주기 13족 원소인 알루미늄(Al), Z는 2주기 16족 원소인 산소(O)이다. 따라서 안정한 이온은 각각 X+, Y3+, Z2-이고, a=1, b=3, c=2이다.\nㄱ. b=3, c=2이므로 b>c이다.\nㄷ. X2Z(Na2O)는 금속 원소인 X(Na)와 비금속 원소인 Z(O)가 결합한 이온 결합 물질이므로 액체 상태에서 전기 전도성이 있다.",
+      "relatedQaIds": [
+        "u2r-qa-c21-1",
+        "u2r-qa-c21-2",
+        "u2r-qa-c21-3",
+        "u2r-qa-c21-4"
+      ],
+      "code": "25594-0150",
+      "wrongExplanation": "ㄴ. 원자 번호는 X(Na), Z(O)가 각각 11, 8이므로 X>Z이다.",
+      "boxItems": [
+        "ㄱ. b > c이다.",
+        "ㄴ. 원자 번호는 Z > X이다.",
+        "ㄷ. X₂Z는 액체 상태에서 전기 전도성이 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c22",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "number": "22",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "이온의 전자 배치와 주기율",
+      "stem": "그림은 이온 X+, Y2-, Z2-의 전자 배치를 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X~Z는 임의의 원소 기호이다.)",
+      "answer": "⑤",
+      "correctExplanation": "X+과 Y2-은 모두 2주기 18족 원소인 네온(Ne)과 같은 전자 배치를 이루므로 X는 3주기 1족 원소인 나트륨(Na)이고, Y는 2주기 16족 원소인 산소(O)이다. Z2-은 3주기 18족 원소인 아르곤(Ar)과 같은 전자 배치를 이루므로 Z는 3주기 16족 원소인 황(S)이다.\nㄱ. X(Na)와 Z(S)는 모두 3주기 원소이다.\nㄴ. Y(O)와 Z(S)는 모두 16족 원소이므로 원자가 전자 수가 6으로 같다.\nㄷ. Y(O)와 Z(S)의 원자 번호는 각각 8, 16이고 원자핵 속 양성자 수는 원자 번호와 같으므로 Z가 Y의 2배이다.",
+      "relatedQaIds": [
+        "u2r-qa-c22-1",
+        "u2r-qa-c22-2",
+        "u2r-qa-c22-3",
+        "u2r-qa-c22-4"
+      ],
+      "code": "25594-0151",
+      "boxItems": [
+        "ㄱ. X와 Z는 같은 주기 원소이다.",
+        "ㄴ. Y와 Z는 원자가 전자 수가 같다.",
+        "ㄷ. 원자핵 속 양성자 수는 Z가 Y의 2배이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c23",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "number": "23",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "이온 결합 모형",
+      "stem": "그림은 화합물 AB와 CD를 화학 결합 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~D는 임의의 원소 기호이다.)",
+      "answer": "③",
+      "correctExplanation": "A는 2주기 1족 원소인 리튬(Li), B는 2주기 17족 원소인 플루오린(F), C는 3주기 1족 원소인 나트륨(Na), D는 3주기 17족 원소인 염소(Cl)이다.\nㄱ. A(Li)와 C(Na)는 각각 2주기 1족, 3주기 1족 원소이므로 알칼리 금속이다.\nㄴ. B(F)와 D(Cl)는 모두 17족 원소인 할로젠이므로 화학적 성질이 비슷하다.",
+      "relatedQaIds": [
+        "u2r-qa-c23-1",
+        "u2r-qa-c23-2",
+        "u2r-qa-c23-3",
+        "u2r-qa-c23-4"
+      ],
+      "code": "25594-0152",
+      "wrongExplanation": "ㄷ. A~D 중 3주기 원소는 C(Na), D(Cl) 2가지이다.",
+      "boxItems": [
+        "ㄱ. A와 C는 알칼리 금속이다.",
+        "ㄴ. B와 D는 화학적 성질이 비슷하다.",
+        "ㄷ. A~D 중 3주기 원소는 3가지이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c24",
+      "page": 81,
+      "section": "u2_csat_81_83",
+      "number": "24",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "원자가 전자 수와 전자 껍질 수",
+      "stem": "그림은 원자 A~E의 원자가 전자 수와 전자가 들어 있는 전자 껍질 수를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~E는 임의의 원소 기호이다.)",
+      "answer": "①",
+      "correctExplanation": "전자가 들어 있는 전자 껍질 수는 주기와 같고, 원자가 전자 수가 0, 1, 2, 3, 4, 5, 6, 7인 원소는 각각 18족, 1족, 2족, 13족, 14족, 15족, 16족, 17족 원소이다. 따라서 A~E는 각각 He, Na, H, O, Cl이다.\nㄱ. 초기 우주에서 만들어진 양은 수소가 헬륨의 약 3배로 많으므로 C(H)>A(He)이다.",
+      "relatedQaIds": [
+        "u2r-qa-c24-1",
+        "u2r-qa-c24-2",
+        "u2r-qa-c24-3",
+        "u2r-qa-c24-4"
+      ],
+      "code": "25594-0153",
+      "wrongExplanation": "ㄴ. 화합물 BE는 NaCl으로 금속 원소와 비금속 원소가 결합한 이온 결합 물질이고, CE는 HCl로 비금속 원소끼리 결합한 공유 결합 물질이다.\nㄷ. C(H) 원자 2개와 D(O) 원자 1개가 결합한 화합물인 H2O의 공유 전자쌍 수는 2이다.",
+      "boxItems": [
+        "ㄱ. 초기 우주에서 만들어진 양은 C > A이다.",
+        "ㄴ. 화합물 BE와 CE는 화학 결합의 종류가 같다.",
+        "ㄷ. C 원자 2개와 D 원자 1개가 결합한 화합물의 공유 전자쌍 수는 4이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "figure": "figures/u2r_p081_q24.png",
+      "figureCaption": "원자 A~E의 원자가 전자 수와 전자 껍질 수 그래프"
+    },
+    {
+      "id": "u2r-prob-c25",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "number": "25",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "공유 결합 모형",
+      "stem": "그림은 화합물 (가)와 (나)를 화학 결합 모형으로 나타낸 것이다. (가)와 (나)의 공통점에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. (가)와 (나)는 모두 원자들이 전자쌍을 공유하여 화학 결합을 하므로 공유 결합 물질이다.\nㄴ. (가)와 (나)의 공유 전자쌍 수는 4로 같다.",
+      "relatedQaIds": [
+        "u2r-qa-c25-1",
+        "u2r-qa-c25-2",
+        "u2r-qa-c25-3",
+        "u2r-qa-c25-4"
+      ],
+      "code": "25594-0154",
+      "wrongExplanation": "ㄷ. (가)에서는 모든 구성 원자가 네온(Ne)과 같은 전자 배치를 이루지만, (나)에서는 헬륨(He)과 같은 전자 배치를 이루는 원자가 있다.",
+      "boxItems": [
+        "ㄱ. 공유 결합 물질이다.",
+        "ㄴ. 공유 전자쌍 수가 4이다.",
+        "ㄷ. 각 화합물에서 모든 구성 원자는 네온(Ne)과 같은 전자 배치를 이룬다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "figure": "figures/u2r_p082_q25.png",
+      "figureCaption": "화합물 (가)와 (나)의 화학 결합 모형"
+    },
+    {
+      "id": "u2r-prob-c26",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "number": "26",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "주기율표와 화학 결합",
+      "stem": "다음은 원소 A~D에 대한 자료이다.\n• A~D는 각각 주기율표의 빗금 친 부분 중 한 곳에 위치한다.\n• A와 B는 원자가 전자 수가 같다.\n• B+의 안정한 전자 배치는 C와 같다.\n이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~D는 임의의 원소 기호이다.)",
+      "answer": "④",
+      "correctExplanation": "A와 B는 원자가 전자 수가 같으므로 같은 족 원소이다. 따라서 A와 B는 1족 원소이다. B+의 안정한 전자 배치는 C와 같으므로 C는 2주기 18족 원소인 네온(Ne)이고, B는 3주기 1족 원소인 나트륨(Na)이다. 따라서 A는 1주기 1족 원소인 수소(H)이고, D는 3주기 17족 원소인 염소(Cl)이다.\nㄱ. D(Cl)는 17족 원소이므로 할로젠이다.\nㄴ. AD(HCl)는 비금속 원소 사이에 형성된 공유 결합 물질이다.",
+      "relatedQaIds": [
+        "u2r-qa-c26-1",
+        "u2r-qa-c26-2",
+        "u2r-qa-c26-3",
+        "u2r-qa-c26-4"
+      ],
+      "code": "25594-0155",
+      "wrongExplanation": "ㄷ. C(Ne)는 18족 원소이므로 화학 결합을 형성하지 않는다.",
+      "boxItems": [
+        "ㄱ. D는 할로젠이다.",
+        "ㄴ. AD는 공유 결합 물질이다.",
+        "ㄷ. B와 C는 이온 결합을 형성한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "figure": "figures/u2r_p082_q26.png",
+      "figureCaption": "주기율표의 빗금 친 영역"
+    },
+    {
+      "id": "u2r-prob-c27",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "number": "27",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "탄소와 산소의 전자 배치",
+      "stem": "그림은 탄소(C) 원자와 산소(O) 원자의 전자 배치를 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. 원자가 전자 수는 C와 O가 각각 4, 6이므로 O>C이다.\nㄴ. 전자가 들어 있는 전자 껍질 수는 C와 O가 2로 같다.",
+      "relatedQaIds": [
+        "u2r-qa-c27-1",
+        "u2r-qa-c27-2",
+        "u2r-qa-c27-3"
+      ],
+      "code": "25594-0156",
+      "wrongExplanation": "ㄷ. C는 원자가 전자 수가 4이므로 18족 원소와 같은 전자 배치를 이루려면 4개의 전자가 필요하다. 따라서 C 원자는 2개의 O 원자와 각각 2개씩의 전자쌍을 공유하여 결합을 하므로 CO2에서 공유 전자쌍 수는 4이다.",
+      "boxItems": [
+        "ㄱ. 원자가 전자 수는 O > C이다.",
+        "ㄴ. 전자가 들어 있는 전자 껍질 수는 C와 O가 같다.",
+        "ㄷ. CO₂에서 공유 전자쌍 수는 2이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c28",
+      "page": 82,
+      "section": "u2_csat_81_83",
+      "number": "28",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "지각 구성 원소와 규산염 사면체",
+      "stem": "그림 (가)는 지각을 구성하는 주요 원소의 질량비를, (나)는 (가)의 X와 Y 중 한 원소의 전자 배치를 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X와 Y는 임의의 원소 기호이다.)",
+      "answer": "④",
+      "correctExplanation": "지각을 구성하는 원소 중 질량이 가장 많은 원소 X와 두 번째로 많은 원소 Y는 각각 산소(O), 규소(Si)이다.\nㄱ. (나)는 2주기 16족 원소의 전자 배치이므로 X(O)의 전자 배치 모형이다.\nㄴ. Y는 Si로 원자가 전자 수가 4이므로 다른 원자와 다중 결합(2중 결합, 3중 결합)을 형성할 수 있다.",
+      "relatedQaIds": [
+        "u2r-qa-c28-1",
+        "u2r-qa-c28-2",
+        "u2r-qa-c28-3",
+        "u2r-qa-c28-4"
+      ],
+      "code": "25594-0157",
+      "wrongExplanation": "ㄷ. YX2는 SiO2인데, 규산염 사면체는 Si 원자 1개에 O 원자 4개가 결합한 것이다.",
+      "boxItems": [
+        "ㄱ. (나)는 X의 전자 배치 모형이다.",
+        "ㄴ. Y는 다른 원자와 다중 결합을 형성할 수 있다.",
+        "ㄷ. YX₂는 규산염 사면체이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c29",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "number": "29",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "염화 나트륨의 구조와 전기 전도성",
+      "stem": "그림 (가)는 고체 염화 나트륨(NaCl)의 구조를, (나)는 염화 나트륨 수용액에 전원을 연결하였을 때 이온이 이동하는 모습을 나타낸 것이다. ㉠과 ㉡은 각각 아르곤(Ar), 네온(Ne)과 같은 전자 배치를 이룬다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "④",
+      "correctExplanation": "고체 염화 나트륨(NaCl)은 Na+과 Cl-이 정전기적 인력으로 결합한 물질이며, NaCl에서 Na+은 네온(Ne), Cl-은 아르곤(Ar)과 같은 전자 배치를 이룬다. 따라서 ㉠은 Cl-이고, ㉡은 Na+이다.\nㄴ. ㉡은 Na+이고, ㉡이 전극 B 쪽으로 이동하므로 전극 B는 (-)극이다.\nㄷ. 염화 나트륨은 이온 결합 물질로 고체 상태에서는 전기 전도성이 없으나, 수용액 상태에서는 이온이 이동할 수 있으므로 전기 전도성이 있다.",
+      "relatedQaIds": [
+        "u2r-qa-c29-1",
+        "u2r-qa-c29-2",
+        "u2r-qa-c29-3"
+      ],
+      "code": "25594-0158",
+      "wrongExplanation": "ㄱ. ㉠은 아르곤(Ar)과 같은 전자 배치를 이루므로 Cl-이다.",
+      "boxItems": [
+        "ㄱ. ㉠은 Na⁺이다.",
+        "ㄴ. 전극 B는 (-)극이다.",
+        "ㄷ. 염화 나트륨은 수용액 상태에서 전기 전도성이 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "figure": "figures/u2r_p083_q29.png",
+      "figureCaption": "고체 염화 나트륨 구조와 수용액 이온 이동"
+    },
+    {
+      "id": "u2r-prob-c30",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "number": "30",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "이온 결합과 공유 결합 모형 비교",
+      "stem": "그림은 화합물 AB와 C2D를 화학 결합 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~D는 임의의 원소 기호이다.)",
+      "answer": "①",
+      "correctExplanation": "A는 3주기 1족 원소인 나트륨(Na), B는 2주기 17족 원소인 플루오린(F)이고, AB는 NaF이다. C는 1주기 1족 원소인 수소(H), D는 2주기 16족 원소인 산소(O)이고, C2D는 H2O이다.\nㄱ. B(F)는 원자 번호가 9이고, D(O)는 원자 번호가 8이다. 따라서 원자 번호는 B>D이다.",
+      "relatedQaIds": [
+        "u2r-qa-c30-1",
+        "u2r-qa-c30-2",
+        "u2r-qa-c30-3",
+        "u2r-qa-c30-4"
+      ],
+      "code": "25594-0159",
+      "wrongExplanation": "ㄴ. A(Na)와 C(H)는 모두 1족 원소이지만, A는 알칼리 금속이고 C는 비금속 원소이므로 A만 물과 반응하여 수소 기체를 발생한다.\nㄷ. DB2는 OF2이고, D(O)는 네온의 전자 배치를 이루기 위해 2개의 B(F)와 각각 전자쌍 1개씩을 공유하여 결합한다. 따라서 DB2에서 공유 전자쌍 수는 2이다.",
+      "boxItems": [
+        "ㄱ. 원자 번호는 B > D이다.",
+        "ㄴ. A와 C는 모두 물과 반응하여 수소 기체를 발생한다.",
+        "ㄷ. DB₂에서 공유 전자쌍 수는 4이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c31",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "number": "31",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "전자 이동과 화합물 화학식 추론",
+      "stem": "그림 (가)는 원자 A와 B가 각각 이온이 되었을 때의 전자 배치를, (나)는 화합물 AC2의 화학 결합을 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~C는 임의의 원소 기호이다.)",
+      "answer": "⑤",
+      "correctExplanation": "(나)에서 A는 2주기 16족 원소인 산소(O)이고, C는 2주기 17족 원소인 플루오린(F)이다. 따라서 (가)에서 A는 2개의 전자를 얻어 네온(Ne)과 같은 전자 배치를 이루고, B는 3개의 전자를 잃어 네온(Ne)과 같은 전자 배치를 이루므로 B는 3주기 13족 원소인 알루미늄(Al)이다.\nㄴ. 원자가 전자 수는 A(O)와 B(Al)가 각각 6, 3이므로 A가 B의 2배이다.\nㄷ. B(Al)는 금속, C(F)는 비금속이므로 B와 C는 이온 결합을 하며 B3+과 C-이 1 : 3으로 결합하여 안정한 화합물을 형성한다.",
+      "relatedQaIds": [
+        "u2r-qa-c31-1",
+        "u2r-qa-c31-2",
+        "u2r-qa-c31-3",
+        "u2r-qa-c31-4"
+      ],
+      "code": "25594-0160",
+      "wrongExplanation": "ㄱ. A(O)는 2주기 16족 원소이므로 x=2이다.",
+      "boxItems": [
+        "ㄱ. x=1이다.",
+        "ㄴ. 원자가 전자 수는 A가 B의 2배이다.",
+        "ㄷ. B와 C는 1 : 3으로 결합하여 안정한 화합물을 형성한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-c32",
+      "page": 83,
+      "section": "u2_csat_81_83",
+      "number": "32",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "규산염 사면체의 구조와 결합",
+      "stem": "그림은 규산염 사면체의 구조를 나타낸 것이다. A와 B는 각각 O와 Si 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "규산염 사면체에서 A는 Si, B는 O이다.\nㄱ. 원자가 전자 수는 A(Si)와 B(O)가 각각 4, 6이므로 B>A이다.\nㄷ. 규산염 사면체는 전하가 -4인 음이온이므로 금속 양이온과 결합하여 이온 결합을 형성할 수 있다.",
+      "relatedQaIds": [
+        "u2r-qa-c32-1",
+        "u2r-qa-c32-2",
+        "u2r-qa-c32-3"
+      ],
+      "code": "25594-0161",
+      "wrongExplanation": "ㄴ. 결합 (가)는 비금속 원소인 O와 Si의 화학 결합이므로 공유 결합이다.",
+      "boxItems": [
+        "ㄱ. 원자가 전자 수는 B > A이다.",
+        "ㄴ. 결합 (가)는 이온 결합이다.",
+        "ㄷ. 규산염 사면체는 금속 양이온과 화학 결합을 할 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "figure": "figures/u2r_p083_q32.png",
+      "figureCaption": "규산염 사면체 구조"
+    },
+    {
+      "id": "u2r-prob-inq1",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "number": "탐구 1",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "DNA의 구조적 특징과 규칙성 탐구",
+      "stem": "DNA 이중나선구조 모형에서 반복적으로 나타나는 단위체는 무엇인지 쓰시오.",
+      "answer": "뉴클레오타이드",
+      "correctExplanation": "DNA는 인산, 당, 염기로 구성된 뉴클레오타이드가 반복적으로 결합하여 형성되는 폴리뉴클레오타이드이다.",
+      "relatedQaIds": [
+        "u2r-qa-inq1-1"
+      ],
+      "figure": "figures/u2r_p092_dna_model.png",
+      "figureCaption": "뉴클레오타이드 모형과 DNA 이중나선 모형"
+    },
+    {
+      "id": "u2r-prob-inq2",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "number": "탐구 2",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "DNA의 구조적 특징과 규칙성 탐구",
+      "stem": "DNA의 단위체를 이루는 성분은 무엇인지 쓰시오.",
+      "answer": "인산, 당(디옥시라이보스), 염기",
+      "correctExplanation": "DNA와 RNA는 모두 단위체인 뉴클레오타이드가 결합된 구조이다. DNA를 구성하는 뉴클레오타이드는 인산, 당(디옥시라이보스), 염기(A, G, C, T)로 구성되고, RNA를 구성하는 뉴클레오타이드는 인산, 당(라이보스), 염기(A, G, C, U)로 구성된다.",
+      "relatedQaIds": [
+        "u2r-qa-inq2-1"
+      ]
+    },
+    {
+      "id": "u2r-prob-inq3",
+      "page": 92,
+      "section": "u2_nature_84_102",
+      "number": "탐구 3",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "DNA의 구조적 특징과 규칙성 탐구",
+      "stem": "DNA를 이루고 있는 2가닥이 서로 결합된 부분에서 어떤 규칙성이 관찰되는지 서술하시오.",
+      "answer": "아데닌(A) 염기는 타이민(T) 염기와, 사이토신(C) 염기는 구아닌(G) 염기와 상보결합을 한다.",
+      "correctExplanation": "DNA는 RNA와 달리 2개의 폴리뉴클레오타이드 가닥을 구성하는 뉴클레오타이드의 염기 사이에 수소 결합이 형성되어 이중나선구조를 이룬다. 이때 뉴클레오타이드를 구성하는 아데닌(A) 염기는 타이민(T) 염기와, 구아닌(G) 염기는 사이토신(C) 염기와 짝을 이뤄 상보적으로 결합한다.",
+      "relatedQaIds": [
+        "u2r-qa-inq3-1"
+      ]
+    },
+    {
+      "id": "u2r-prob-b01",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "number": "내신 01",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "생명체 구성 원소",
+      "stem": "그림은 사람을 구성하는 원소의 구성비를 나타낸 것이다. ㉠과 ㉡은 각각 탄소와 산소 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. 생명체를 구성하는 유기물인 탄소 화합물의 중심 원소는 탄소(㉠)이다.\nㄴ. 규산염 광물은 Si-O 사면체가 다양하게 배열되어 형성되므로 산소(㉡)는 규소와 함께 규산염 광물을 구성하는 원소에 포함된다.",
+      "relatedQaIds": [
+        "u2r-qa-b01-1",
+        "u2r-qa-b01-2",
+        "u2r-qa-b01-3"
+      ],
+      "code": "25594-0162",
+      "wrongExplanation": "ㄷ. 원자가 전자 수는 탄소(㉠) 원자가 4, 산소(㉡) 원자가 6이다.",
+      "boxItems": [
+        "ㄱ. ㉠은 탄소 화합물의 중심 원소이다.",
+        "ㄴ. ㉡은 규산염 광물을 구성하는 원소에 포함된다.",
+        "ㄷ. ㉠과 ㉡의 원자가 전자 수는 모두 4이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b02",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "number": "내신 02",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "규산염 사면체",
+      "stem": "그림은 Si-O 사면체의 구조를 나타낸 것이다. ㉠과 ㉡은 각각 규소(Si)와 산소(O) 중 하나이다. 이에 대한 설명으로 옳지 않은 것은?",
+      "answer": "②",
+      "correctExplanation": "② 규소(㉡)는 핵산의 구성 성분에 포함되지 않는다. 핵산의 구성 성분은 C, H, O, N, P 등이다.",
+      "relatedQaIds": [
+        "u2r-qa-b02-1",
+        "u2r-qa-b02-2",
+        "u2r-qa-b02-3"
+      ],
+      "code": "25594-0163",
+      "wrongExplanation": "① ㉠은 산소이다.\n③ 규소(㉡) 원자의 원자가 전자 수는 4이다.\n④ Si-O 사면체는 1개의 규소(㉡) 원자에 4개의 산소(㉠) 원자가 결합한 구조이다.\n⑤ Si-O 사면체는 규산염 광물의 단위체이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "㉠은 산소이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "㉡은 핵산의 구성 성분이다.",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "㉡의 원자가 전자 수는 4이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "1개의 ㉡에 4개의 ㉠이 결합한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "Si-O 사면체는 규산염 광물의 단위체이다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b03",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "number": "내신 03",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "단백질의 종류 결정 요소",
+      "stem": "그림은 단백질의 종류를 결정하는 요소에 대한 학생 A~C의 발표를 나타낸 것이다.\n• 학생 A: 구성 아미노산의 수는 단백질의 종류를 결정하는 요소입니다.\n• 학생 B: 구성 아미노산의 종류는 단백질의 종류를 결정하는 요소입니다.\n• 학생 C: 구성 아미노산의 배열 순서는 단백질의 종류를 결정하는 요소입니다.\n제시한 내용이 옳은 학생만을 모두 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "A, B, C. 단위체가 아미노산인 단백질은 펩타이드결합으로 연결된 아미노산의 수, 아미노산의 종류, 아미노산 배열 순서에 따라 입체 구조가 달라질 수 있다. 입체 구조가 다른 단백질은 서로 다른 기능을 수행하는 서로 다른 종류의 단백질이다.",
+      "relatedQaIds": [
+        "u2r-qa-b03-1"
+      ],
+      "code": "25594-0164",
+      "choices": [
+        {
+          "label": "①",
+          "text": "A",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "A, C",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "B, C",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "A, B, C",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b04",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "number": "내신 04",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "핵산의 단위체",
+      "stem": "그림은 DNA와 단백질 중 하나의 단위체 X를 나타낸 것이다. ㉠과 ㉡은 각각 인산과 당 중 하나이다. 이에 대한 설명으로 옳지 않은 것은?",
+      "answer": "③",
+      "correctExplanation": "③ X는 핵산의 단위체인 뉴클레오타이드이다.",
+      "relatedQaIds": [
+        "u2r-qa-b04-1",
+        "u2r-qa-b04-2",
+        "u2r-qa-b04-3"
+      ],
+      "code": "25594-0165",
+      "wrongExplanation": "① 뉴클레오타이드는 당(㉡)에 인산(㉠)과 염기가 각각 결합한 구조이다.\n② 핵산의 단위체인 X는 뉴클레오타이드이다.\n④ DNA를 구성하는 뉴클레오타이드의 당(㉡)은 디옥시라이보스이고, RNA를 구성하는 뉴클레오타이드의 당은 라이보스이다.\n⑤ X는 탄소(C)를 중심으로 여러 원소가 결합한 탄소 화합물에 해당한다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "㉠은 인산이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "X는 뉴클레오타이드이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "X는 단백질의 단위체이다.",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "디옥시라이보스는 ㉡에 해당한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "X의 구성 원소에 탄소(C)가 포함된다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b05",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "number": "내신 05",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "펩타이드결합",
+      "stem": "그림은 생명체를 구성하는 어떤 물질에서 2개의 단위체가 결합하는 과정을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. 두 단위체 사이에 형성된 결합이 펩타이드결합이므로 그림은 단백질의 단위체인 아미노산이 결합하는 과정을 나타낸 것이다. 따라서 ⓐ는 아미노산이다.\nㄴ. 펩타이드결합이 형성되는 과정에서 물이 방출된다.",
+      "relatedQaIds": [
+        "u2r-qa-b05-1",
+        "u2r-qa-b05-2",
+        "u2r-qa-b05-3"
+      ],
+      "code": "25594-0166",
+      "wrongExplanation": "ㄷ. 인산, 당, 염기가 1:1:1로 결합한 단위체는 뉴클레오타이드이다.",
+      "boxItems": [
+        "ㄱ. ⓐ는 아미노산이다.",
+        "ㄴ. 과정 (가)에서 물이 방출된다.",
+        "ㄷ. ⓐ에서는 인산, 당, 염기가 1:1:1로 결합되어 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b06",
+      "page": 93,
+      "section": "u2_nature_84_102",
+      "number": "내신 06",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "규산염 광물의 결합 구조",
+      "stem": "그림은 규소와 산소로 이루어진 어떤 광물의 결합 구조를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "ㄷ. 규소와 산소로 이루어진 Si-O 사면체 사이에 산소를 공유하여 규산염 광물이 형성된다. Si-O 사면체에 다른 원소가 결합하기도 한다.",
+      "relatedQaIds": [
+        "u2r-qa-b06-1",
+        "u2r-qa-b06-2",
+        "u2r-qa-b06-3"
+      ],
+      "code": "25594-0167",
+      "wrongExplanation": "ㄱ. 단사슬 구조이다.\nㄴ. 감람석은 Si-O 사면체가 독립형 구조로 존재하는 규산염 광물이다. 단사슬 구조인 규산염 광물에는 휘석이 있다.",
+      "boxItems": [
+        "ㄱ. 복사슬 구조이다.",
+        "ㄴ. 감람석에서 관찰되는 구조이다.",
+        "ㄷ. Si-O 사면체 사이에 산소를 공유한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b07",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "number": "내신 07",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "부도체의 성질과 활용",
+      "stem": "부도체에 대한 설명으로 옳은 것을 모두 고르면? (2개)",
+      "answer": "①, ③",
+      "correctExplanation": "①, ③ 부도체(절연체)는 전기 저항과 비저항이 매우 큰 물질이며, 전기가 잘 통하지 않아 전류의 흐름을 차단해야 하는 곳에 사용된다.",
+      "relatedQaIds": [
+        "u2r-qa-b07-1",
+        "u2r-qa-b07-2"
+      ],
+      "code": "25594-0168",
+      "wrongExplanation": "② 교류를 직류로 바꾸는 데 사용하는 전기 소자는 다이오드이며, 주로 반도체로 제작한다.\n④ 전류가 흐르면 빛을 내는 성질을 가진 발광 다이오드는 주로 반도체로 제작한다.\n⑤ 빛을 받으면 전류가 흐르는 태양 전지나 광센서는 반도체로 제작한다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "전기 저항이 매우 큰 물질이다.",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "교류를 직류로 바꾸는 데 사용된다.",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "전류의 흐름을 차단해야 하는 곳에 사용된다.",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "전류가 흐르면 빛을 내는 성질을 가지고 있다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "빛을 받으면 전류가 흐르는 성질을 가지고 있다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b08",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "number": "내신 08",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "전류와 자유 전자",
+      "stem": "전류에 대한 설명으로 옳은 것은?",
+      "answer": "②",
+      "correctExplanation": "② 자유 전자의 이동 방향과 전류의 방향은 서로 반대이다. 음(-)전하를 띤 전자는 전자기 이론이 정립된 이후에 발견되었기 때문에 이러한 관계가 있다.",
+      "relatedQaIds": [
+        "u2r-qa-b08-1",
+        "u2r-qa-b08-2"
+      ],
+      "code": "25594-0169",
+      "wrongExplanation": "① 도체는 전류가 잘 흐르는 물질이다.\n③ 전류가 흐르지 않을 때 자유 전자는 선호하는 방향이 없이 무작위적으로 움직인다.\n④ 저항에 걸리는 전압이 같을 때 저항의 저항값이 클수록 저항에 흐르는 전류의 세기가 작다.\n⑤ 저항의 저항값이 같을 때 저항에 걸리는 전압의 크기가 클수록 저항에 흐르는 전류의 세기가 크다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "도체에는 전류가 흐르지 않는다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "자유 전자의 이동 방향과 전류의 방향은 반대이다.",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "전류가 흐르지 않을 때 자유 전자는 일정한 방향으로 이동한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "저항에 걸리는 전압이 같을 때 저항의 저항값이 클수록 저항에 흐르는 전류의 세기가 크다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "저항의 저항값이 같을 때 저항에 걸리는 전압의 크기가 클수록 저항에 흐르는 전류의 세기가 작다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b09",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "number": "내신 09",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "순수한 반도체와 도핑",
+      "stem": "순수한 반도체에 대한 설명으로 옳은 것을 모두 고르면? (2개)",
+      "answer": "②, ③",
+      "correctExplanation": "② 순수한 반도체는 주로 원자가 전자가 4개인 규소(Si)나 저마늄(Ge)이다.\n③ 순수한 반도체에 13족이나 15족 원소를 추가해 전기 전도도를 높이는 과정을 도핑이라고 한다.",
+      "relatedQaIds": [
+        "u2r-qa-b09-1",
+        "u2r-qa-b09-2"
+      ],
+      "code": "25594-0170",
+      "wrongExplanation": "① 순수한 반도체에는 전류가 잘 흐르지 않는다.\n④ 순수한 반도체에 불순물을 첨가하면 전기 전도도가 증가한다.\n⑤ 첨가하는 불순물의 종류에 따라 p형 반도체와 n형 반도체로 구분할 수 있다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "불순물 반도체보다 전류가 잘 흐른다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "순수한 반도체는 주로 원자가 전자가 4개인 물질이다.",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "순수한 반도체에 불순물을 첨가하는 과정을 도핑이라고 한다.",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "순수한 반도체에 불순물을 첨가하면 전기 전도도가 감소한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "순수한 반도체에 첨가하는 불순물의 종류에 따라 a형 반도체와 b형 반도체로 구분할 수 있다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b10",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "number": "내신 10",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "반도체의 활용",
+      "stem": "반도체의 활용에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. 열이 적게 발생하는 반도체는 스마트 기기에 이용하기 적합하다.\nㄴ. 데이터 처리 기능이 있는 반도체는 데이터를 저장하는 메모리 반도체나 데이터를 연산하는 시스템 반도체에 적합하다.\nㄷ. 전류가 흐르면 빛을 내는 성질은 전기 에너지를 빛에너지로 전환하므로 조명 장치에 적합하다.",
+      "relatedQaIds": [
+        "u2r-qa-b10-1",
+        "u2r-qa-b10-2",
+        "u2r-qa-b10-3"
+      ],
+      "code": "25594-0171",
+      "boxItems": [
+        "ㄱ. 열이 적게 발생하는 반도체는 스마트 기기에 이용하기 적합하다.",
+        "ㄴ. 데이터 처리 기능이 있는 반도체로 메모리 반도체를 만들 수 있다.",
+        "ㄷ. 전류가 흐르면 빛을 내는 성질을 이용하여 조명 장치를 만들 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b11",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "number": "내신 11",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "발광 다이오드(LED)",
+      "stem": "발광 다이오드(LED)에 대한 설명으로 옳은 것은?",
+      "answer": "②",
+      "correctExplanation": "② 발광 다이오드는 전기 신호를 받아서 빛을 내는 특성이 있으므로 영상 표시 장치에 사용하기 적합하다.",
+      "relatedQaIds": [
+        "u2r-qa-b11-1",
+        "u2r-qa-b11-2"
+      ],
+      "code": "25594-0172",
+      "wrongExplanation": "① 발광 다이오드는 반도체 소자이다.\n③ 증폭 작용이나 스위치 작용을 하는 반도체 소자는 트랜지스터이다.\n④ 고체와 액체의 성질을 모두 가지는 물질은 액정(Liquid Crystal)이다.\n⑤ 특정 온도 이하에서 전기 저항이 0이 되는 물질은 초전도체이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "부도체이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "영상 표시 장치에 사용된다.",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "증폭 작용이나 스위치 작용을 한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "고체와 액체의 성질을 모두 가지는 물질이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "특정 온도 이하에서 전기 저항이 0이 되는 물질이다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-b12",
+      "page": 94,
+      "section": "u2_nature_84_102",
+      "number": "내신 12",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "트랜지스터",
+      "stem": "트랜지스터에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "ㄴ. 트랜지스터는 증폭 작용이나 스위치 작용을 한다.",
+      "relatedQaIds": [
+        "u2r-qa-b12-1",
+        "u2r-qa-b12-2",
+        "u2r-qa-b12-3"
+      ],
+      "code": "25594-0173",
+      "wrongExplanation": "ㄱ. 트랜지스터는 대표적인 반도체 소자이다.\nㄷ. 전류가 흐르면 빛을 방출하는 반도체 소자는 발광 다이오드이다.",
+      "boxItems": [
+        "ㄱ. 부도체이다.",
+        "ㄴ. 전기 신호를 증폭한다.",
+        "ㄷ. 전류가 흐르면 빛을 방출한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a01",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "number": "실력 01",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "규산염 광물의 결합 구조",
+      "stem": "그림 A~C는 규산염 사면체의 결합 구조를 나타낸 것이다. A~C는 각각 단사슬 구조, 독립형 구조, 복사슬 구조 중 하나이다. A~C와 같은 구조를 갖는 규산염 광물의 예를 옳게 짝 지은 것은?",
+      "answer": "①",
+      "correctExplanation": "① A는 독립형 구조(감람석), B는 단사슬 구조(휘석), C는 복사슬 구조(각섬석)이다.",
+      "relatedQaIds": [
+        "u2r-qa-a01-1"
+      ],
+      "code": "25594-0174",
+      "wrongExplanation": "판상 구조는 흑운모, 망상 구조는 석영과 장석이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "A: 감람석, B: 휘석, C: 각섬석",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "A: 감람석, B: 각섬석, C: 흑운모",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "A: 휘석, B: 각섬석, C: 감람석",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "A: 휘석, B: 흑운모, C: 각섬석",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "A: 각섬석, B: 흑운모, C: 감람석",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a02",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "number": "실력 02",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "규산염 광물의 공유 산소 수",
+      "stem": "그림은 규산염 광물의 2가지 구조를, A와 B는 각각 산소(O) 원자와 규소(Si) 원자 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "①",
+      "correctExplanation": "ㄱ. A는 산소(O) 원자, B는 규소(Si) 원자이다. 산소(O)는 단백질의 구성 원소에 포함된다.",
+      "relatedQaIds": [
+        "u2r-qa-a02-1",
+        "u2r-qa-a02-2",
+        "u2r-qa-a02-3"
+      ],
+      "code": "25594-0175",
+      "wrongExplanation": "ㄴ. (가)는 복사슬 구조, (나)는 판상 구조이다. 휘석은 단사슬 구조를 갖는다. 판상 구조(나)를 갖는 규산염 광물에는 흑운모가 있다.\nㄷ. 독립형 구조는 Si-O(규산염) 사면체 사이에 공유하는 산소가 없고, 망상 구조로 갈수록 공유하는 산소 수가 많아지므로 Si-O 사면체 1개당 공유되는 산소의 수는 (나)에서가 (가)에서보다 많다.",
+      "boxItems": [
+        "ㄱ. A는 단백질의 구성 원소이다.",
+        "ㄴ. 휘석은 (나)와 같은 구조를 가진다.",
+        "ㄷ. 규산염 사면체 1개당 공유되는 산소의 수는 (가)에서가 (나)에서보다 많다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "figure": "figures/u2r_p095_q02.png",
+      "figureCaption": "(가) 복사슬 구조와 (나) 판상 구조"
+    },
+    {
+      "id": "u2r-prob-a03",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "number": "실력 03",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "인체 구성 물질과 탄소",
+      "stem": "그림 (가)는 인체를 구성하는 물질의 비율을, (나)는 탄소 원자의 전자 배치를 나타낸 것이다. ㉠과 ㉡은 각각 핵산과 단백질 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "④",
+      "correctExplanation": "ㄴ. 단백질(㉠)과 핵산(㉡)은 모두 탄소 화합물에 해당하므로 탄소(C)는 단백질(㉠)과 핵산(㉡)의 구성 원소에 공통적으로 포함된다.\nㄷ. 단백질(㉠)은 단위체인 아미노산이 펩타이드결합으로 연결된 구조이다.",
+      "relatedQaIds": [
+        "u2r-qa-a03-1",
+        "u2r-qa-a03-2",
+        "u2r-qa-a03-3"
+      ],
+      "code": "25594-0176",
+      "wrongExplanation": "ㄱ. 탄소 원자의 원자가 전자 수는 4이므로 최대 4개의 공유 결합이 형성될 수 있다.",
+      "boxItems": [
+        "ㄱ. 탄소 원자는 최대 2개의 공유 결합을 이룰 수 있다.",
+        "ㄴ. ㉠과 ㉡의 구성 원소에는 공통적으로 탄소(C)가 포함된다.",
+        "ㄷ. ㉠의 단위체는 아미노산이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a04",
+      "page": 95,
+      "section": "u2_nature_84_102",
+      "number": "실력 04",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "흑운모와 석영의 구조 차이",
+      "stem": "다음은 흑운모와 석영에 대한 자료이다.\n• 충격을 주면 흑운모는 판 모양으로 쪼개지고, 석영은 깨지는 특성을 나타낸다. 기본 단위체는 Si-O 사면체로 동일하다.\n흑운모와 석영이 동일한 단위체로 구성되지만 서로 다른 특성을 나타내는 까닭을 흑운모와 석영에서 나타나는 구조적 특징을 바탕으로 서술하시오.",
+      "answer": "흑운모와 석영은 동일한 단위체인 Si-O 사면체로 구성되지만 흑운모는 판상 구조를, 석영은 망상 구조를 이루고 있어 서로 다른 특성을 나타낸다.",
+      "correctExplanation": "암석의 대부분을 차지하는 규산염 광물은 단위체인 Si-O 사면체의 결합 방식에 따라 독립형, 단사슬, 복사슬, 판상, 망상 구조 등 다양한 구조를 나타내며 구조마다 특성이 다르다.",
+      "relatedQaIds": [
+        "u2r-qa-a04-1"
+      ],
+      "code": "25594-0177"
+    },
+    {
+      "id": "u2r-prob-a05",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "number": "실력 05",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "핵산과 단백질의 단위체 비교",
+      "stem": "그림 (가)와 (나)는 핵산과 단백질의 단위체를 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. 인산, 당, 염기로 구성된 (가)는 핵산의 단위체인 뉴클레오타이드이다.\nㄴ. (나)는 아미노산이다. 여러 종류의 아미노산(나) 사이에 펩타이드결합이 형성되어 단백질이 만들어진다.",
+      "relatedQaIds": [
+        "u2r-qa-a05-1",
+        "u2r-qa-a05-2",
+        "u2r-qa-a05-3"
+      ],
+      "code": "25594-0178",
+      "wrongExplanation": "ㄷ. 생명체 내 단위체의 종류는 뉴클레오타이드(가)가 8가지, 아미노산(나)이 약 20여 가지이다.",
+      "boxItems": [
+        "ㄱ. (가)는 뉴클레오타이드이다.",
+        "ㄴ. (나)가 펩타이드결합으로 연결되어 단백질이 만들어진다.",
+        "ㄷ. 생명체 내 단위체의 종류는 (가)가 (나)보다 많다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a06",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "number": "실력 06",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "DNA, RNA, 단백질 비교",
+      "stem": "표는 생명체를 구성하는 물질 A~C에서 2가지 특징의 유무를 나타낸 것이다. A~C는 DNA, RNA, 단백질을 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "ㄴ. 특징 '유라실(U) 염기를 갖는다.'를 갖는 B는 RNA이고, RNA(B)는 단일 가닥 구조이다.",
+      "relatedQaIds": [
+        "u2r-qa-a06-1",
+        "u2r-qa-a06-2",
+        "u2r-qa-a06-3"
+      ],
+      "code": "25594-0179",
+      "wrongExplanation": "ㄱ. 특징 '효소의 성분이다.'를 갖는 A는 단백질이고, 단백질(A)의 단위체는 아미노산이다.\nㄷ. C는 DNA이고, DNA는 특징 '유라실(U) 염기를 갖는다.'를 갖지 않으므로 ⓐ는 '×'이다.",
+      "boxItems": [
+        "ㄱ. A의 단위체는 뉴클레오타이드이다.",
+        "ㄴ. B는 단일 가닥 구조이다.",
+        "ㄷ. ⓐ는 '○'이다."
+      ],
+      "tableHtml": "<table><thead><tr><th>구분</th><th>효소의 성분이다.</th><th>유라실(U) 염기를 갖는다.</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>×</td></tr><tr><td>B</td><td>?</td><td>○</td></tr><tr><td>C</td><td>?</td><td>ⓐ</td></tr></tbody></table>",
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a07",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "number": "실력 07",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "DNA의 구조와 상보결합",
+      "stem": "그림은 DNA의 구조 일부를 나타낸 것이다. ㉠~㉣은 각각 당, 인산, 염기 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. ㉠은 인산이다.\nㄴ. ㉡은 DNA의 단위체인 뉴클레오타이드의 당인 디옥시라이보스이다.",
+      "relatedQaIds": [
+        "u2r-qa-a07-1",
+        "u2r-qa-a07-2",
+        "u2r-qa-a07-3"
+      ],
+      "code": "25594-0180",
+      "wrongExplanation": "ㄷ. ㉢은 아데닌(A) 염기와 상보적 결합을 하는 타이민(T) 염기이고, ㉣은 사이토신(C) 염기와 상보적 결합을 하는 구아닌(G) 염기이다. 타이민(T) 염기는 RNA에 없다.",
+      "boxItems": [
+        "ㄱ. ㉠은 인산이다.",
+        "ㄴ. ㉡은 디옥시라이보스이다.",
+        "ㄷ. ㉢과 ㉣은 모두 RNA에도 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a08",
+      "page": 96,
+      "section": "u2_nature_84_102",
+      "number": "실력 08",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "DNA 염기서열과 유전정보",
+      "stem": "그림은 어떤 DNA에서 한 가닥의 염기서열(AGGCTACGTAG)만을 나타낸 것이다.\n(1) 그림의 빈 칸에 들어갈 염기서열을 왼쪽부터 차례대로 쓰시오.\n(2) 단위체가 결합한 DNA가 다양한 유전정보를 저장할 수 있는 원리를 위 그림을 참고하여 설명하시오.",
+      "answer": "(1) TCCGATGCATC\n(2) 염기의 종류가 다른 뉴클레오타이드가 다양한 순서대로 결합하여 염기서열이 다른 DNA가 만들어질 수 있으므로 DNA마다 염기서열에 따라 다양한 유전정보를 저장할 수 있다.",
+      "correctExplanation": "DNA에서 A는 T와, C는 G와 각각 상보적으로 결합하고 있다. 4종류의 뉴클레오타이드 배열 순서에 따라 염기서열이 달라지고 서로 다른 유전정보를 저장한다.",
+      "relatedQaIds": [
+        "u2r-qa-a08-1",
+        "u2r-qa-a08-2"
+      ],
+      "code": "25594-0181"
+    },
+    {
+      "id": "u2r-prob-a09",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "number": "실력 09",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "도체·반도체·부도체 활용",
+      "stem": "도체, 반도체, 부도체를 활용한 예를 옳게 짝 지은 것은?",
+      "answer": "③",
+      "correctExplanation": "③ 도체는 전류가 잘 흘러야 하므로 피뢰침에 적합하고, 부도체는 전류의 흐름을 차단해야 하므로 전선의 피복이나 절연 장갑에 적합하다. 반도체는 다양한 성질이 있으며 다이오드는 대표적인 반도체 소자이다.",
+      "relatedQaIds": [
+        "u2r-qa-a09-1"
+      ],
+      "code": "25594-0182",
+      "choices": [
+        {
+          "label": "①",
+          "text": "도체: 전선의 피복, 반도체: 피뢰침, 부도체: 절연 장갑",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "도체: 전선의 피복, 반도체: 절연 장갑, 부도체: 피뢰침",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "도체: 피뢰침, 반도체: 다이오드, 부도체: 절연 장갑",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "도체: 피뢰침, 반도체: 절연 장갑, 부도체: 전선의 피복",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "도체: 절연 장갑, 반도체: 다이오드, 부도체: 피뢰침",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a10",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "number": "실력 10",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "부도체의 특성과 활용",
+      "stem": "부도체의 특성과 활용에 대한 설명으로 옳은 것은?",
+      "answer": "①",
+      "correctExplanation": "① 전선 외피는 전류를 잘 차단해야 하므로 부도체가 사용된다.",
+      "relatedQaIds": [
+        "u2r-qa-a10-1",
+        "u2r-qa-a10-2"
+      ],
+      "code": "25594-0183",
+      "wrongExplanation": "② 부도체는 도체보다 전기 전도도가 작다.\n③ 정전기 방지 패드는 잔류 전류를 잘 흘려 주어야 하므로 도체가 사용된다.\n④ 상온에서 자유 전자가 매우 많은 물질은 도체이다.\n⑤ 순수한 반도체인 규소(Si)에 소량의 다른 원소를 첨가하여 불순물 반도체를 만든다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "전선 외피에 사용된다.",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "전기 전도도가 도체보다 크다.",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "정전기 방지 패드에 사용된다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "상온에서 자유 전자가 매우 많다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "규소(Si)에 소량의 다른 원소를 첨가하여 만든다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a11",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "number": "실력 11",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "도체·반도체·부도체 구분 기준",
+      "stem": "그림은 생성형 인공지능(AI)을 이용해 학생이 도체, 반도체, 부도체의 구분을 조사한 내용이다. AI가 세 물질을 나눈 기준으로 옳은 것은?",
+      "answer": "⑤",
+      "correctExplanation": "⑤ 전류가 잘 흐르는 정도는 전기 전도도로 표현되며, 자유 전자가 많을수록 전기 전도도가 크다.",
+      "relatedQaIds": [
+        "u2r-qa-a11-1"
+      ],
+      "code": "25594-0184",
+      "choices": [
+        {
+          "label": "①",
+          "text": "온도",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "압력",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "부피",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "색깔",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "자유 전자의 수",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a12",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "number": "실력 12",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "발광 다이오드(LED)의 구조와 소재",
+      "stem": "그림은 외피, 발광부, 전극으로 구성된 발광 다이오드(LED)의 구조를 나타낸 것이다. 외피, 발광부, 전극의 소재를 옳게 짝 지은 것은?",
+      "answer": "④",
+      "correctExplanation": "④ 외피는 내부 소자를 잘 보호해야 하고, 외부 전기 자극을 차단해야 하므로 부도체가 적합하다. 발광 다이오드의 발광부는 반도체로 제작하며, 전극은 전류가 잘 흘러야 하므로 도체가 적합하다.",
+      "relatedQaIds": [
+        "u2r-qa-a12-1"
+      ],
+      "code": "25594-0185",
+      "choices": [
+        {
+          "label": "①",
+          "text": "외피: 도체, 발광부: 반도체, 전극: 부도체",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "외피: 도체, 발광부: 부도체, 전극: 반도체",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "외피: 반도체, 발광부: 도체, 전극: 부도체",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "외피: 부도체, 발광부: 반도체, 전극: 도체",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "외피: 부도체, 발광부: 도체, 전극: 반도체",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a13",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "number": "실력 13",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "구리 도선과 전선 피복의 자유 전자 수",
+      "stem": "그림은 구리 도선과 전선 피복을 나타낸 것이다. 같은 부피의 구리 도선과 전선 피복의 자유 전자 수를 비교하고, 그렇게 생각한 까닭을 서술하시오.",
+      "answer": "구리 도선은 전류가 잘 흐르는 도체이고, 전선 피복은 전류가 잘 흐르지 않는 부도체이므로 같은 부피에서 자유 전자의 수는 구리 도선에서가 전선 피복에서보다 더 많다.",
+      "correctExplanation": "도체와 부도체의 전기 전도도는 같은 부피 안에 들어 있는 자유 전자의 수에 따라 결정된다.",
+      "relatedQaIds": [
+        "u2r-qa-a13-1"
+      ],
+      "code": "25594-0186"
+    },
+    {
+      "id": "u2r-prob-a14",
+      "page": 97,
+      "section": "u2_nature_84_102",
+      "number": "실력 14",
+      "isImportant": false,
+      "isDescriptive": true,
+      "subtopic": "터치스크린의 강화 유리",
+      "stem": "그림은 터치스크린의 구조와 소재(강화 유리(부도체), 필름 접착재(부도체), 투명 전극(반도체), 유리(부도체), 투명 전극(반도체), 보호 필름(부도체))를 나타낸 것이다. 가장 바깥쪽을 부도체인 강화 유리로 만드는 까닭을 서술하시오.",
+      "answer": "강화 유리는 투명도가 높아 터치스크린이나 디스플레이의 보호막으로 적절하고, 입력 신호를 정확히 감지하기 위해 전류가 잘 흐르지 않는 부도체를 이용하는 것이 적절하다.",
+      "correctExplanation": "도체, 부도체, 반도체는 그 목적과 용도에 따라 다양한 분야에서 사용되며, 강화 유리는 보호 기능과 전류 차단 기능을 동시에 수행한다.",
+      "relatedQaIds": [
+        "u2r-qa-a14-1"
+      ],
+      "code": "25594-0187"
+    },
+    {
+      "id": "u2r-prob-a15",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "number": "실력 15",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "p형 반도체의 원자가 전자 배열",
+      "stem": "그림은 어떤 반도체의 원자가 전자 배열을 나타낸 것이다. 이에 대한 설명으로 옳은 것은?",
+      "answer": "⑤",
+      "correctExplanation": "⑤ p형 반도체는 주로 양공이 전류를 흐르게 한다.",
+      "relatedQaIds": [
+        "u2r-qa-a15-1",
+        "u2r-qa-a15-2"
+      ],
+      "code": "25594-0188",
+      "wrongExplanation": "① 불순물이 추가되어 있으므로 불순물 반도체이다.\n② 이 반도체는 양공을 통해 전기 전도성을 좋게 만든 p형 반도체이다.\n③ 규소(Si)는 원자가 전자가 4개인 원소이다.\n④ 갈륨(Ga)은 원자가 전자가 3개인 원소이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "순수한 반도체이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "이 반도체는 n형 반도체이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "규소(Si)의 원자가 전자는 3개이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "갈륨(Ga)의 원자가 전자는 5개이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "이 반도체는 주로 양공이 전류를 흐르게 한다.",
+          "isCorrect": true
+        }
+      ],
+      "figure": "figures/u2r_p098_q15.png",
+      "figureCaption": "Si에 Ga을 도핑한 p형 반도체 배열"
+    },
+    {
+      "id": "u2r-prob-a16",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "number": "실력 16",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "휴대용 라디오의 안테나와 트랜지스터",
+      "stem": "그림은 금속 안테나와 트랜지스터가 포함된 휴대용 라디오의 내부 구조를 나타낸 것이다. 이에 대한 설명으로 옳지 않은 것은?",
+      "answer": "②",
+      "correctExplanation": "② 전류가 흐를 때 빛을 내는 반도체 소자는 발광 다이오드이다.",
+      "relatedQaIds": [
+        "u2r-qa-a16-1",
+        "u2r-qa-a16-2"
+      ],
+      "code": "25594-0189",
+      "wrongExplanation": "①, ⑤ 안테나는 주로 금속으로 제작되며, 금속은 도체이다. 도체는 자유 전자가 매우 많다.\n③ 트랜지스터는 전기 신호를 증폭하거나 제어하는 기능이 있다.\n④ 트랜지스터는 대표적인 반도체 소자이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "안테나는 도체이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "안테나는 전류가 흐를 때 빛을 낸다.",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "트랜지스터는 전기 신호를 증폭한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "트랜지스터의 재료로 반도체가 이용된다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "안테나는 자유 전자가 많은 소재로 이루어져 있다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a17",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "number": "실력 17",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "태양 전지의 특징",
+      "stem": "그림은 전기 자동차의 배터리를 충전하기 위한 태양 전지를 나타낸 것이다. 태양 전지의 특징으로 옳은 것은?",
+      "answer": "②",
+      "correctExplanation": "② 태양 전지는 빛을 받으면 전류가 흐르는 성질이 있는 반도체를 이용해 제작한다.",
+      "relatedQaIds": [
+        "u2r-qa-a17-1",
+        "u2r-qa-a17-2"
+      ],
+      "code": "25594-0190",
+      "wrongExplanation": "①, ⑤ 전기 전도성이 나쁜 부도체는 전류의 흐름을 차단하는 데 주로 사용된다.\n③ 약한 신호를 크게 증폭하는 반도체 소자는 트랜지스터이다.\n④ 전류가 흐르면 빛을 방출하는 반도체 소자는 발광 다이오드이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "부도체이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "반도체를 이용해 제작한다.",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "약한 신호를 크게 증폭한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "전류가 흐르면 빛을 방출한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "부도체보다 전기 전도성이 나쁘다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a18",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "number": "실력 18",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "다이오드의 정류 작용",
+      "stem": "그림은 교류를 직류로 바꾸는 장치인 휴대 전화 충전기를 나타낸 것이다. 교류를 직류로 바꾸는 전기 소자에 대한 설명으로 옳은 것은?",
+      "answer": "①",
+      "correctExplanation": "① 교류를 직류로 바꾸는 전기 소자는 다이오드이다. 다이오드는 반도체를 이용해 만든다.",
+      "relatedQaIds": [
+        "u2r-qa-a18-1",
+        "u2r-qa-a18-2"
+      ],
+      "code": "25594-0191",
+      "wrongExplanation": "② 다이오드는 반도체 소자이다.\n③ 전기 전도도가 매우 낮은 물질은 부도체이다.\n④ 특정 온도 이하에서 전기 저항이 0이 되는 물질은 초전도체이다.\n⑤ 세기가 작은 전류로 세기가 큰 자기장을 만들어 내는 성질은 초전도체의 특징이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "다이오드이다.",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "부도체에 해당한다.",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "전기 전도도가 매우 낮다.",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "특정 온도 이하에서 전기 저항이 0이다.",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "세기가 작은 전류로 세기가 큰 자기장을 만들어 낼 수 있다.",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a19",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "number": "실력 19",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "트랜지스터의 성질",
+      "stem": "다음은 어떤 반도체에 대한 설명이다.\n• 컴퓨터, 스마트폰, 태블릿, 노트북 등의 전자 기기에서 중요한 부품이다.\n• 다양한 입력 신호를 제어하고 출력하는 역할을 한다.\n이 반도체에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "④",
+      "correctExplanation": "ㄴ. 다양한 입력 신호를 제어하고 출력하는 역할을 하는 트랜지스터는 증폭 작용과 스위치 작용을 한다.\nㄷ. 트랜지스터는 불순물 반도체를 접합해 제작할 수 있다.",
+      "relatedQaIds": [
+        "u2r-qa-a19-1",
+        "u2r-qa-a19-2",
+        "u2r-qa-a19-3"
+      ],
+      "code": "25594-0192",
+      "wrongExplanation": "ㄱ. 빛을 받으면 전류를 흐르게 하는 반도체 소자는 태양 전지이다.",
+      "boxItems": [
+        "ㄱ. 빛을 받으면 전류를 흐르게 한다.",
+        "ㄴ. 스위치 작용과 증폭 작용을 한다.",
+        "ㄷ. 불순물 반도체를 이용해 제작할 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-a20",
+      "page": 98,
+      "section": "u2_nature_84_102",
+      "number": "실력 20",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "반도체 활용 사례 구분",
+      "stem": "반도체의 전기적 성질을 이용하는 사례만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. 데이터를 저장·연산하는 반도체의 전기적 특성은 컴퓨터의 중앙 처리 장치에 적합하다.\nㄴ. 태양 전지는 빛을 받았을 때 전류가 흐르는 반도체의 특징을 이용한다.",
+      "relatedQaIds": [
+        "u2r-qa-a20-1",
+        "u2r-qa-a20-2",
+        "u2r-qa-a20-3"
+      ],
+      "code": "25594-0193",
+      "wrongExplanation": "ㄷ. 자기 부상 열차는 초전도체나 자석의 특징을 이용한다.",
+      "boxItems": [
+        "ㄱ. 중앙 처리 장치",
+        "ㄴ. 태양 전지",
+        "ㄷ. 자기 부상 열차"
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s01",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "number": "수능 01",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "지각과 생명체 구성 물질",
+      "stem": "그림은 지각과 생명체를 구성하는 물질에 대한 학생 A~C의 발표를 나타낸 것이다.\n• 학생 A: 지각의 구성 원소 중 가장 비율이 높은 것은 규소입니다.\n• 학생 B: 단백질의 단위체는 아미노산입니다.\n• 학생 C: 지각의 광물 중 대부분은 Si-O 사면체를 기본 골격으로 하여 구조를 이룹니다.\n제시한 내용이 옳은 학생만을 있는 대로 고른 것은?",
+      "answer": "④",
+      "correctExplanation": "B. 단백질의 단위체는 아미노산이고, 펩타이드결합에 의해 복잡한 구조를 이룬다.\nC. 지각의 광물 중 대부분은 Si-O 사면체를 기본 골격으로 하여 구조를 이룬다.",
+      "relatedQaIds": [
+        "u2r-qa-s01-1",
+        "u2r-qa-s01-2",
+        "u2r-qa-s01-3"
+      ],
+      "code": "25594-0194",
+      "wrongExplanation": "A. 지각의 구성 원소 중 가장 비율이 높은 것은 산소이다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "A",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "A, C",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "B, C",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "A, B, C",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s02",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "number": "수능 02",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "Si-O 사면체와 전자 배치",
+      "stem": "그림 (가)는 Si-O 사면체의 구조를, (나)는 ㉠과 ㉡ 중 한 원자의 전자 배치를 모형으로 나타낸 것이다. ㉠과 ㉡은 각각 산소(O)와 규소(Si) 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. Si-O 사면체에서 규소(㉡)와 산소(㉠)는 공유 결합으로 연결되어 있다.\nㄷ. 산소(㉠)는 생명체를 구성하는 탄소 화합물의 구성 성분에 포함된다.",
+      "relatedQaIds": [
+        "u2r-qa-s02-1",
+        "u2r-qa-s02-2",
+        "u2r-qa-s02-3"
+      ],
+      "code": "25594-0195",
+      "wrongExplanation": "ㄴ. (나)는 원자가 전자의 수가 6인 산소(㉠)이다.",
+      "boxItems": [
+        "ㄱ. (가)에서 ㉠과 ㉡은 공유 결합으로 연결되어 있다.",
+        "ㄴ. (나)는 ㉡의 전자 배치이다.",
+        "ㄷ. ㉠은 생명체를 구성하는 탄소 화합물의 구성 성분이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s03",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "number": "수능 03",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "단사슬과 복사슬 구조",
+      "stem": "그림은 서로 다른 규산염 광물의 결합 구조 (가)와 (나)를, 표는 규산염 광물 X의 특징(Si-O 사면체가 산소 2개를 공유하고, 단사슬 구조를 이룬다.)을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. Si-O 사면체가 산소 2개를 공유하여 연결된 것은 단사슬 구조인 (가)이다.\nㄴ. 휘석은 단사슬 구조를 가지므로 X에 해당한다.",
+      "relatedQaIds": [
+        "u2r-qa-s03-1",
+        "u2r-qa-s03-2",
+        "u2r-qa-s03-3"
+      ],
+      "code": "25594-0196",
+      "wrongExplanation": "ㄷ. (나)는 복사슬 구조이다.",
+      "boxItems": [
+        "ㄱ. X는 (가)의 구조를 갖는다.",
+        "ㄴ. 휘석은 X에 해당한다.",
+        "ㄷ. (나)는 망상 구조이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s04",
+      "page": 99,
+      "section": "u2_nature_84_102",
+      "number": "수능 04",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "폴리펩타이드 화학 구조",
+      "stem": "그림은 생명체를 구성하는 물질 X의 일부(...-N-C(R1)-CO-NH-C(R2)-CO-NH-C(R3)-CO-...)를 나타낸 것이다. X는 RNA와 단백질 중 하나이고, ⓐ는 X의 단위체 사이에 형성된 결합(-CO-NH-)이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "ㄷ. 펩타이드결합(ⓐ)이 형성되는 과정에서 물이 방출된다.",
+      "relatedQaIds": [
+        "u2r-qa-s04-1",
+        "u2r-qa-s04-2",
+        "u2r-qa-s04-3"
+      ],
+      "code": "25594-0197",
+      "wrongExplanation": "ㄱ. 펩타이드결합(ⓐ)이 있는 X는 단백질이다.\nㄴ. 단백질(X)에서 탄소는 사슬 모양으로 골격을 형성하고 있다.",
+      "boxItems": [
+        "ㄱ. X는 RNA이다.",
+        "ㄴ. X에서 탄소는 고리 모양의 골격을 이룬다.",
+        "ㄷ. ⓐ의 형성 과정에서 물이 방출된다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s05",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "number": "수능 05",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "단백질의 다양성과 기능",
+      "stem": "다음은 생명체를 구성하는 3가지 단백질에 대한 자료이다.\n• 액틴은 근육의 수축 과정에 관여한다.\n• ㉠케라틴은 머리카락, 손톱 등을 구성한다.\n• ㉡헤모글로빈은 조직세포로 산소를 운반한다.\n이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "③",
+      "correctExplanation": "ㄱ. 단백질의 단위체는 아미노산이다.\nㄴ. 케라틴(㉠)을 구성하는 단위체인 아미노산은 공유 결합인 펩타이드결합으로 연결된다.",
+      "relatedQaIds": [
+        "u2r-qa-s05-1",
+        "u2r-qa-s05-2",
+        "u2r-qa-s05-3"
+      ],
+      "code": "25594-0198",
+      "wrongExplanation": "ㄷ. 케라틴(㉠)과 헤모글로빈(㉡)은 서로 기능이 다른 단백질이므로 입체 구조가 다르며, 단위체의 배열 순서도 서로 다르다.",
+      "boxItems": [
+        "ㄱ. 액틴의 단위체는 아미노산이다.",
+        "ㄴ. ㉠에서 단위체는 펩타이드결합으로 연결된다.",
+        "ㄷ. ㉠과 ㉡의 단위체는 배열 순서가 서로 같다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s06",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "number": "수능 06",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "핵산의 종류와 구조",
+      "stem": "다음은 핵산에 대한 탐구 보고서의 일부이다.\n• 핵산은 단위체인 ㉠이 연결되어 형성되며, 핵산의 종류에는 DNA와 RNA가 있다.\n• ㉡은 두 가닥의 사슬이 꼬인 이중나선구조이고, ㉢은 단일 가닥 구조이다.\n이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "①",
+      "correctExplanation": "ㄱ. 핵산의 단위체인 ㉠은 뉴클레오타이드이고, 뉴클레오타이드는 인산, 당, 염기가 1:1:1로 결합한 구조이다.",
+      "relatedQaIds": [
+        "u2r-qa-s06-1",
+        "u2r-qa-s06-2",
+        "u2r-qa-s06-3"
+      ],
+      "code": "25594-0199",
+      "wrongExplanation": "ㄴ. 두 가닥의 사슬이 꼬인 이중나선구조를 갖는 ㉡은 DNA이다.\nㄷ. RNA(㉢)를 구성하는 염기 중에는 타이민(T) 염기는 없고, 유라실(U) 염기가 있다.",
+      "boxItems": [
+        "ㄱ. ㉠의 성분에 당이 포함된다.",
+        "ㄴ. ㉡은 RNA이다.",
+        "ㄷ. ㉢은 타이민(T) 염기를 갖는다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s07",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "number": "수능 07",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "핵산과 단백질 비교",
+      "stem": "다음은 생명체를 구성하는 물질 A와 B에 대한 자료이다. A와 B는 각각 단백질과 핵산 중 하나이다.\n• A는 유전정보를 저장하고 전달한다.\n• B는 효소, 항체, 호르몬의 성분이다.\n이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. 유전정보를 저장하고 전달하는 생명체 구성 물질인 A는 핵산이고, 핵산(A)의 단위체는 뉴클레오타이드이다.\nㄴ. 단백질(B)의 단위체인 아미노산은 펩타이드결합으로 연결된다.\nㄷ. 핵산(A)과 단백질(B)은 모두 탄소를 기본 골격으로 하여 형성된 탄소 화합물에 해당한다.",
+      "relatedQaIds": [
+        "u2r-qa-s07-1",
+        "u2r-qa-s07-2",
+        "u2r-qa-s07-3"
+      ],
+      "code": "25594-0200",
+      "boxItems": [
+        "ㄱ. A의 단위체는 뉴클레오타이드이다.",
+        "ㄴ. B의 단위체는 펩타이드결합으로 연결된다.",
+        "ㄷ. A와 B는 모두 탄소 화합물에 해당한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s08",
+      "page": 100,
+      "section": "u2_nature_84_102",
+      "number": "수능 08",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "탄소 화합물과 규산염 광물 비교",
+      "stem": "그림은 탄소 원자의 결합 구조와 규산염 사면체의 결합 구조에 대한 자료 일부를, 표는 이 자료에 대한 세 학생의 발표 내용을 나타낸 것이다.\n• 학생 A: 원자가 전자의 수는 탄소 원자가 규소 원자보다 많습니다.\n• 학생 B: (가)에서 탄소와 탄소는 공유 결합으로 연결됩니다.\n• 학생 C: 흑운모는 (나)의 구조를 갖는 광물에 해당합니다.\n제시한 내용이 옳은 학생만을 있는 대로 고른 것은?",
+      "answer": "④",
+      "correctExplanation": "B. 탄소 원자의 결합 구조에서 탄소와 탄소는 공유 결합으로 연결된다.\nC. (나)는 Si-O 사면체가 판상으로 배열된 구조로 흑운모는 판상 구조(나)를 갖는다.",
+      "relatedQaIds": [
+        "u2r-qa-s08-1",
+        "u2r-qa-s08-2",
+        "u2r-qa-s08-3"
+      ],
+      "code": "25594-0201",
+      "wrongExplanation": "A. 규소 원자와 탄소 원자는 원자가 전자의 수가 4로 서로 같다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "A",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "B",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "A, C",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "B, C",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "A, B, C",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s09",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "number": "수능 09",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "도체·반도체·부도체 분류",
+      "stem": "그림은 구리, 나무, 규소를 분류하는 과정을 나타낸 것이다. (상온에서 전기 전도성이 좋다: 예→(가), 아니요 → 불순물을 첨가하여 전기 소자를 만드는 데 이용한다: 예→(나), 아니요→(다)). (가), (나), (다)로 옳은 것은?",
+      "answer": "①",
+      "correctExplanation": "① 상온에서 전기 전도성이 좋은 (가)는 도체이고, 불순물을 첨가해 전기 소자를 만드는 (나)는 반도체이며, (다)는 부도체이다. 도체, 반도체, 부도체에 해당하는 물질은 각각 구리, 규소, 나무이다.",
+      "relatedQaIds": [
+        "u2r-qa-s09-1"
+      ],
+      "code": "25594-0202",
+      "choices": [
+        {
+          "label": "①",
+          "text": "(가) 구리, (나) 규소, (다) 나무",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "(가) 구리, (나) 나무, (다) 규소",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "(가) 나무, (나) 구리, (다) 규소",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "(가) 규소, (나) 구리, (다) 나무",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "(가) 규소, (나) 나무, (다) 구리",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s10",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "number": "수능 10",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "교통 카드의 구조와 소재",
+      "stem": "그림은 IC 칩, 금속 도선, 플라스틱 외피로 이루어진 교통 카드의 구조를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. IC 칩은 메모리 반도체이다.\nㄴ. 금속 도선은 도체이므로 금속 도선에는 자유 전자가 많다.\nㄷ. 플라스틱 외피는 외부의 전류를 차단해야 하므로 부도체를 사용해 제작한다.",
+      "relatedQaIds": [
+        "u2r-qa-s10-1",
+        "u2r-qa-s10-2",
+        "u2r-qa-s10-3"
+      ],
+      "code": "25594-0203",
+      "boxItems": [
+        "ㄱ. IC 칩은 반도체를 이용해 제작한다.",
+        "ㄴ. 금속 도선에는 자유 전자가 많다.",
+        "ㄷ. 플라스틱 외피는 부도체이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s11",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "number": "수능 11",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "전류 측정 실험과 도체·부도체",
+      "stem": "다음은 물체의 분류에 대한 실험이다. 회로에 클립, 지우개, 나무 막대를 각각 연결해 본 결과, 전류가 흐르는 물체는 클립, 전류가 흐르지 않는 물체는 지우개, 나무 막대였다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "④",
+      "correctExplanation": "ㄴ. 클립은 지우개보다 전류가 잘 흐르므로 지우개보다 자유 전자가 많다.\nㄷ. 지우개와 나무 도막은 전류가 흐르지 않으므로 부도체이다.",
+      "relatedQaIds": [
+        "u2r-qa-s11-1",
+        "u2r-qa-s11-2",
+        "u2r-qa-s11-3"
+      ],
+      "code": "25594-0204",
+      "wrongExplanation": "ㄱ. 클립은 나무 막대보다 전류가 잘 흐르므로 나무 막대보다 전기 전도도가 크다.",
+      "boxItems": [
+        "ㄱ. 클립은 나무 막대보다 전기 전도도가 작다.",
+        "ㄴ. 클립은 지우개보다 자유 전자가 많다.",
+        "ㄷ. 지우개와 나무 도막은 부도체이다."
+      ],
+      "tableHtml": "<table><thead><tr><th>전류가 흐르는 물체</th><th>전류가 흐르지 않는 물체</th></tr></thead><tbody><tr><td>클립</td><td>지우개, 나무 막대</td></tr></tbody></table>",
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s12",
+      "page": 101,
+      "section": "u2_nature_84_102",
+      "number": "수능 12",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "n형 반도체 도핑 분석",
+      "stem": "그림은 규소(Si)에 불순물 a를 도핑한 반도체 A를 구성하는 원소와 원자가 전자의 배열(남는 전자 1개 표시)을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "ㄴ. a의 원자가 전자는 5개이며, A는 n형 반도체이다.",
+      "relatedQaIds": [
+        "u2r-qa-s12-1",
+        "u2r-qa-s12-2",
+        "u2r-qa-s12-3"
+      ],
+      "code": "25594-0205",
+      "wrongExplanation": "ㄱ. 원자가 전자가 4개인 규소에 a를 도핑하였을 때 과잉 전자가 생겼으므로, a는 원자가 전자가 5개인 원소이다.\nㄷ. A는 불순물을 도핑하여 자유 전자가 더 많아졌으므로 주로 전자가 전류를 흐르게 한다.",
+      "boxItems": [
+        "ㄱ. a의 원자가 전자는 3개이다.",
+        "ㄴ. A는 n형 반도체이다.",
+        "ㄷ. A는 주로 양공이 전류를 흐르게 한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s13",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "number": "수능 13",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "무선 마우스의 부품 소재",
+      "stem": "그림은 무선 마우스를 이루는 부품에 대한 학생들의 대화를 나타낸 것이다.\n• 학생 A: USB 수신기에서 장치에 삽입되는 부분은 부도체야.\n• 학생 B: 마우스 휠은 전류가 잘 흐르는 소재로 제작해.\n• 학생 C: 발광 다이오드는 반도체로 제작해.\n제시한 내용이 옳은 학생만을 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "C. 발광 다이오드는 대표적인 반도체 소자이다.",
+      "relatedQaIds": [
+        "u2r-qa-s13-1",
+        "u2r-qa-s13-2",
+        "u2r-qa-s13-3"
+      ],
+      "code": "25594-0206",
+      "wrongExplanation": "A. USB 수신기를 장치에 삽입하여 장치로부터 전기 신호를 받아들이기 위해서는 삽입되는 부분에 도체를 사용해야 한다.\nB. 마우스 휠은 외부 전류를 차단해야 하므로 부도체로 제작하는 것이 적합하다.",
+      "choices": [
+        {
+          "label": "①",
+          "text": "A",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "C",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "A, B",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "B, C",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "A, B, C",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s14",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "number": "수능 14",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "전기 전도도 실험 자료 해석",
+      "stem": "다음은 물질의 전기 전도도에 대한 실험이다. 서로 다른 물질 A, B, C(도체, 부도체, 반도체 중 하나)의 저항을 측정해 전기 전도도를 구한 결과가 표와 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "②",
+      "correctExplanation": "ㄴ. B는 전기 전도도가 A와 C의 중간 정도이므로 반도체이다.",
+      "relatedQaIds": [
+        "u2r-qa-s14-1",
+        "u2r-qa-s14-2",
+        "u2r-qa-s14-3"
+      ],
+      "code": "25594-0207",
+      "wrongExplanation": "ㄱ. A는 전기 전도도가 매우 크므로 도체이다. 도체는 상온에서 전기가 잘 통한다.\nㄷ. C는 전기 전도도가 매우 작으므로 부도체이다. 피뢰침은 낙뢰를 대신 맞아 전류를 지면으로 흘려 주어야 하기 때문에 도체로 만들어야 한다.",
+      "boxItems": [
+        "ㄱ. A는 상온에서 전기가 잘 통하지 않는다.",
+        "ㄴ. B는 반도체이다.",
+        "ㄷ. C는 피뢰침에 이용할 수 있다."
+      ],
+      "tableHtml": "<table><thead><tr><th>물질</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>전기 전도도(1/Ω·m)</td><td>6.0×10⁷</td><td>2.2</td><td>4.3×10⁻⁸</td></tr></tbody></table>",
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "id": "u2r-prob-s15",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "number": "수능 15",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "p형과 n형 반도체 및 다이오드",
+      "stem": "그림은 저마늄(Ge)에 각각 인듐(In), 비소(As)를 도핑한 반도체 X, Y를 나타낸 것이다. X, Y는 각각 p형 반도체와 n형 반도체 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. X는 주로 양공이 전류를 흐르게 하는 p형 반도체이다.\nㄴ. 원자가 전자가 4개인 저마늄(Ge)에 비소(As)를 도핑했을 때 과잉 전자가 생겼으므로 비소의 원자가 전자는 5개이다.\nㄷ. X는 p형 반도체, Y는 n형 반도체이므로 X와 Y를 접합해 다이오드를 제작할 수 있다.",
+      "relatedQaIds": [
+        "u2r-qa-s15-1",
+        "u2r-qa-s15-2",
+        "u2r-qa-s15-3"
+      ],
+      "code": "25594-0208",
+      "boxItems": [
+        "ㄱ. X는 p형 반도체이다.",
+        "ㄴ. 비소(As)의 원자가 전자 수는 5개이다.",
+        "ㄷ. X와 Y를 이용해 다이오드를 제작할 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ],
+      "figure": "figures/u2r_p102_q15.png",
+      "figureCaption": "Ge에 In, As를 도핑한 반도체 X, Y"
+    },
+    {
+      "id": "u2r-prob-s16",
+      "page": 102,
+      "section": "u2_nature_84_102",
+      "number": "수능 16",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "스마트 기기의 반도체 소자",
+      "stem": "다음은 스마트 기기에 들어가는 전기 소자에 대한 설명이다.\n\"휴대 전화와 연결하여 사용할 수 있는 스마트 밴드에는 다양한 전기 소자가 들어 있다. 스마트 밴드의 영상 표시 장치는 ㉠전류가 흐르면 빛을 내는 반도체의 성질을 이용해 제작한다. 스마트 밴드는 휴대성이 높아야 하므로 전기 소자의 전력 소비는 [ ㉡ ]하고, 전기 소자에서 [ ㉢ ]이/가 많이 발생하면 안 된다.\"\n이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. 전류가 흐르면 빛을 내는 대표적인 반도체 소자는 발광 다이오드이다.\nㄴ, ㄷ. 휴대가 가능한 전자 기기는 주로 배터리를 이용해 작동하기 때문에 소비 전력이 적고, 발열량이 적을수록 유리하다.",
+      "relatedQaIds": [
+        "u2r-qa-s16-1",
+        "u2r-qa-s16-2"
+      ],
+      "code": "25594-0209",
+      "boxItems": [
+        "ㄱ. ㉠의 예로 발광 다이오드가 있다.",
+        "ㄴ. '적어야'는 ㉡으로 적절하다.",
+        "ㄷ. '열'은 ㉢으로 적절하다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}

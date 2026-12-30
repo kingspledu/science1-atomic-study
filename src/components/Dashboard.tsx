@@ -1,10 +1,11 @@
 import React from 'react';
-import { SECTION_META } from '../types/study';
+import { SECTION_META, SECTION_ORDER, UNIT_META } from '../types/study';
 import type {
   AtomicQA,
   ProblemItem,
   SectionId,
   StudyProgress,
+  UnitId,
 } from '../types/study';
 import {
   AlertCircle,
@@ -26,13 +27,7 @@ interface DashboardProps {
   onOpenReview: (tab: 'wrong_qa' | 'weak_qa' | 'retry_qa' | 'wrong_prob' | 'weak_prob') => void;
 }
 
-const SECTION_ORDER: SectionId[] = [
-  'concept_50_62',
-  'inquiry_63',
-  'basic_64_67',
-  'advanced_68_75',
-  'csat_76_80',
-];
+// SECTION_ORDER imported from ../types/study
 
 export const Dashboard: React.FC<DashboardProps> = ({
   qas,
@@ -62,14 +57,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div className="space-y-2">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-medium backdrop-blur-sm">
               <Sparkles className="w-3.5 h-3.5" />
-              EBS 개념완성 통합과학1 · Ⅱ-1. 원소의 생성과 규칙성 (50~80쪽)
+              EBS 개념완성 통합과학1 · 전 범위 완전판 (8~184쪽)
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
               최소단위 Q&A · 선지 완전해체 마스터
             </h1>
             <p className="text-sm sm:text-base text-blue-100 max-w-2xl">
-              50~80쪽 본문 문장, THE 알기, 개념 체크, 탐구 활동, 그리고 74개 문항의 모든 보기·선지·정답과 해설을
-              <strong> 총 {totalQAs}개의 최소단위 Q&A</strong>로 분해했습니다.
+              Ⅰ. 과학의 기초부터 Ⅲ. 시스템과 상호작용까지 모든 본문 문장, THE 알기, 개념 체크, 탐구 활동, 그리고{' '}
+              <strong>{problems.length}개 문항의 모든 보기·선지·정답과 해설</strong>을{' '}
+              <strong>총 {totalQAs}개의 최소단위 Q&A</strong>로 분해했습니다.
             </p>
           </div>
           <div className="flex flex-wrap gap-2.5 shrink-0">
@@ -199,77 +195,90 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </div>
 
-      {/* Section Breakdown */}
-      <div>
-        <h2 className="text-base font-bold text-slate-800 mb-3">구간별 학습 현황 (50~80쪽)</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {SECTION_ORDER.map((secId) => {
-            const meta = SECTION_META[secId];
-            const secQAs = qas.filter((q) => q.section === secId);
-            const secProbs = problems.filter((p) => p.section === secId);
-            const secMastered = secQAs.filter((q) => progress.qaStatus[q.id] === 'mastered').length;
-            const secWeak = secQAs.filter((q) =>
-              ['weak', 'wrong', 'retry'].includes(progress.qaStatus[q.id] || 'none')
-            ).length;
-            const pct = secQAs.length ? Math.round((secMastered / secQAs.length) * 100) : 0;
+      {/* Section Breakdown by Unit */}
+      <div className="space-y-6">
+        {(['unit1', 'unit2', 'unit3'] as UnitId[]).map((uId) => {
+          const uMeta = UNIT_META[uId];
+          const unitSections = SECTION_ORDER.filter((s) => SECTION_META[s].unit === uId);
+          return (
+            <div key={uId}>
+              <h2 className="text-base font-bold text-slate-800 mb-3 flex items-center gap-2">
+                <span className={`rounded-lg border px-2.5 py-0.5 text-xs font-bold ${uMeta.color}`}>
+                  {uMeta.pages}
+                </span>
+                <span>{uMeta.title}</span>
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {unitSections.map((secId) => {
+                  const meta = SECTION_META[secId];
+                  const secQAs = qas.filter((q) => q.section === secId);
+                  const secProbs = problems.filter((p) => p.section === secId);
+                  const secMastered = secQAs.filter((q) => progress.qaStatus[q.id] === 'mastered').length;
+                  const secWeak = secQAs.filter((q) =>
+                    ['weak', 'wrong', 'retry'].includes(progress.qaStatus[q.id] || 'none')
+                  ).length;
+                  const pct = secQAs.length ? Math.round((secMastered / secQAs.length) * 100) : 0;
 
-            return (
-              <div
-                key={secId}
-                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:shadow-md transition"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-2">
-                    <span
-                      className={`inline-flex items-center rounded-lg border px-2.5 py-0.5 text-xs font-semibold ${meta.badgeColor}`}
-                    >
-                      {meta.pages}
-                    </span>
-                    <span className="text-xs font-medium text-slate-500">
-                      Q&A {secQAs.length}개 {secProbs.length > 0 && `· 문제 ${secProbs.length}개`}
-                    </span>
-                  </div>
-                  <h3 className="text-base font-bold text-slate-900">{meta.title}</h3>
-                  <p className="mt-1 text-xs text-slate-500 leading-relaxed">{meta.description}</p>
-                </div>
-
-                <div className="mt-4 pt-4 border-t border-slate-100">
-                  <div className="flex items-center justify-between text-xs mb-1.5">
-                    <span className="text-slate-600">
-                      마스터 <strong className="text-emerald-600">{secMastered}</strong> / {secQAs.length}
-                      {secWeak > 0 && (
-                        <span className="ml-2 text-rose-600 font-medium">취약 {secWeak}</span>
-                      )}
-                    </span>
-                    <span className="font-semibold text-slate-700">{pct}%</span>
-                  </div>
-                  <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden mb-3">
+                  return (
                     <div
-                      className="h-full bg-indigo-500 rounded-full transition-all duration-300"
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
-                  <div className="flex gap-2">
-                    <button
-                      onClick={() => onStartSectionQA(secId)}
-                      className="flex-1 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
+                      key={secId}
+                      className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:shadow-md transition"
                     >
-                      Q&A 학습
-                    </button>
-                    {secProbs.length > 0 && (
-                      <button
-                        onClick={() => onStartSectionProblems(secId)}
-                        className="flex-1 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition cursor-pointer"
-                      >
-                        원문 문제 ({secProbs.length})
-                      </button>
-                    )}
-                  </div>
-                </div>
+                      <div>
+                        <div className="flex items-center justify-between gap-2 mb-2">
+                          <span
+                            className={`inline-flex items-center rounded-lg border px-2.5 py-0.5 text-xs font-semibold ${meta.badgeColor}`}
+                          >
+                            {meta.pages}
+                          </span>
+                          <span className="text-xs font-medium text-slate-500">
+                            Q&A {secQAs.length}개 {secProbs.length > 0 && `· 문제 ${secProbs.length}개`}
+                          </span>
+                        </div>
+                        <h3 className="text-base font-bold text-slate-900">{meta.title}</h3>
+                        <p className="mt-1 text-xs text-slate-500 leading-relaxed">{meta.description}</p>
+                      </div>
+
+                      <div className="mt-4 pt-4 border-t border-slate-100">
+                        <div className="flex items-center justify-between text-xs mb-1.5">
+                          <span className="text-slate-600">
+                            마스터 <strong className="text-emerald-600">{secMastered}</strong> / {secQAs.length}
+                            {secWeak > 0 && (
+                              <span className="ml-2 text-rose-600 font-medium">취약 {secWeak}</span>
+                            )}
+                          </span>
+                          <span className="font-semibold text-slate-700">{pct}%</span>
+                        </div>
+                        <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden mb-3">
+                          <div
+                            className="h-full bg-indigo-500 rounded-full transition-all duration-300"
+                            style={{ width: `${pct}%` }}
+                          />
+                        </div>
+                        <div className="flex gap-2">
+                          <button
+                            onClick={() => onStartSectionQA(secId)}
+                            className="flex-1 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
+                          >
+                            Q&A 학습
+                          </button>
+                          {secProbs.length > 0 && (
+                            <button
+                              onClick={() => onStartSectionProblems(secId)}
+                              className="flex-1 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition cursor-pointer"
+                            >
+                              원문 문제 ({secProbs.length})
+                            </button>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
-            );
-          })}
-        </div>
+            </div>
+          );
+        })}
       </div>
     </div>
   );
