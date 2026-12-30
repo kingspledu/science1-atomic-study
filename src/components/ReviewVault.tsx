@@ -39,6 +39,7 @@ export const ReviewVault: React.FC<ReviewVaultProps> = ({
   onJumpToProblem,
 }) => {
   const [activeTab, setActiveTab] = useState<ReviewTab>(initialTab);
+  const [showAllAnswers, setShowAllAnswers] = useState<boolean>(true);
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
 
   const wrongQAs = qas.filter((q) => progress.qaStatus[q.id] === 'wrong');
@@ -75,15 +76,29 @@ export const ReviewVault: React.FC<ReviewVaultProps> = ({
           </p>
         </div>
 
-        {totalWeakQAs > 0 && (
-          <button
-            onClick={() => onStartWeakQACards('weak_all')}
-            className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-rose-700 transition shrink-0 cursor-pointer"
-          >
-            <Play className="w-4 h-4 fill-white" />
-            취약 개념 {totalWeakQAs}개 카드 복습 시작
-          </button>
-        )}
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          {isQaTab && (
+            <button
+              onClick={() => {
+                setShowAllAnswers((prev) => !prev);
+                setRevealed({});
+              }}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-white hover:bg-slate-800 transition cursor-pointer"
+            >
+              {showAllAnswers ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+              {showAllAnswers ? '정답 통째로 가리기' : '정답 통째로 보이기'}
+            </button>
+          )}
+          {totalWeakQAs > 0 && (
+            <button
+              onClick={() => onStartWeakQACards('weak_all')}
+              className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-xs sm:text-sm font-bold text-white shadow-sm hover:bg-rose-700 transition cursor-pointer"
+            >
+              <Play className="w-4 h-4 fill-white" />
+              취약 개념 {totalWeakQAs}개 모아보기
+            </button>
+          )}
+        </div>
       </div>
 
       {/* Tabs */}
@@ -119,7 +134,7 @@ export const ReviewVault: React.FC<ReviewVaultProps> = ({
             </div>
           ) : (
             currentQAList.map((qa) => {
-              const isOpen = !!revealed[qa.id];
+              const isOpen = showAllAnswers || !!revealed[qa.id];
               return (
                 <div
                   key={qa.id}

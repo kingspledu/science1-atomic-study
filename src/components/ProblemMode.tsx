@@ -53,11 +53,19 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
   onClearFocusedProblem,
 }) => {
   const [sectionFilter, setSectionFilter] = useState<SectionId | 'all'>(initialSection);
+  const [pageFilter, setPageFilter] = useState<string>('all');
   const [flagFilter, setFlagFilter] = useState<'all' | 'wrong' | 'weak' | 'important' | 'descriptive'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedChoice, setSelectedChoice] = useState<Record<string, string>>({});
-  const [showSolution, setShowSolution] = useState<Record<string, boolean>>({});
+  // 기본: 정답·해설 전체 보이기
+  const [showAllSolutions, setShowAllSolutions] = useState<boolean>(true);
+  const [localSolutionToggle, setLocalSolutionToggle] = useState<Record<string, boolean>>({});
   const [showRelatedQAs, setShowRelatedQAs] = useState<Record<string, boolean>>({});
+
+  const availableProblemPages = useMemo(
+    () => Array.from(new Set(problems.map((p) => p.page))).sort((a, b) => a - b),
+    [problems]
+  );
 
   useEffect(() => {
     setSectionFilter(initialSection);
@@ -66,9 +74,10 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
   useEffect(() => {
     if (focusedProblemId) {
       setSectionFilter('all');
+      setPageFilter('all');
       setFlagFilter('all');
       setSearchQuery('');
-      setShowSolution((prev) => ({ ...prev, [focusedProblemId]: true }));
+      setShowAllSolutions(true);
       setShowRelatedQAs((prev) => ({ ...prev, [focusedProblemId]: true }));
       setTimeout(() => {
         const el = document.getElementById(`prob-${focusedProblemId}`);
@@ -87,6 +96,7 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
     const qLower = searchQuery.trim().toLowerCase();
     return problems.filter((p) => {
       if (sectionFilter !== 'all' && p.section !== sectionFilter) return false;
+      if (pageFilter !== 'all' && p.page !== Number(pageFilter)) return false;
       if (flagFilter === 'wrong' && !progress.problemWrong[p.id]) return false;
       if (flagFilter === 'weak' && !progress.problemWeak[p.id]) return false;
       if (flagFilter === 'important' && !p.isImportant) return false;
@@ -97,7 +107,7 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
       }
       return true;
     });
-  }, [problems, sectionFilter, flagFilter, searchQuery, progress.problemWrong, progress.problemWeak]);
+  }, [problems, sectionFilter, pageFilter, flagFilter, searchQuery, progress.problemWrong, progress.problemWeak]);
 
   const resolveImg = (fig?: string) => {
     if (!fig) return '';
@@ -109,7 +119,22 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
       {/* Filter Bar */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
         <div className="flex flex-wrap items-center gap-2">
-          <div className="relative flex-1 min-w-[200px]">
+          <button
+            onClick={() => {
+              setShowAllSolutions((prev) => !prev);
+              setLocalSolutionToggle({});
+            }}
+            className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
+              showAllSolutions
+                ? 'bg-indigo-600 text-white hover:bg-indigo-700'
+                : 'bg-slate-800 text-white hover:bg-slate-900'
+            }`}
+          >
+            {showAllSolutions ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+            {showAllSolutions ? '정답·해설 통째로 가리기' : '정답·해설 통째로 보이기'}
+          </button>
+
+          <div className="relative flex-1 min-w-[180px]">
             <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
@@ -118,10 +143,23 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
                 setSearchQuery(e.target.value);
                 if (focusedProblemId) onClearFocusedProblem();
               }}
-              placeholder="문제 번호, 문항코드, 키워드 검색..."
+              placeholder="문제 번호, 페이지, 키워드 검색..."
               className="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-sm focus:bg-white focus:border-indigo-400 focus:outline-none"
             />
           </div>
+
+          <select
+            value={pageFilter}
+            onChange={(e) => setPageFilter(e.target.value)}
+            className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700"
+          >
+            <option value="all">전체 페이지 (63~80쪽)</option>
+            {availableProblemPages.map((p) => (
+              <option key={p} value={String(p)}>
+                p.{p}
+              </option>
+            ))}
+          </select>
 
           <select
             value={sectionFilter}
@@ -160,7 +198,10 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
         {filteredProblems.map((prob) => {
           const isWrong = !!progress.problemWrong[prob.id];
           const isWeak = !!progress.problemWeak[prob.id];
-          const isSolOpen = !!showSolution[prob.id];
+          const isSolOpen =
+            localSolutionToggle[prob.id] !== undefined
+              ? localSolutionToggle[prob.id]
+              : showAllSolutions;
           const isQAsOpen = !!showRelatedQAs[prob.id];
           const picked = selectedChoice[prob.id];
           const relatedQAs = prob.relatedQaIds
@@ -315,7 +356,10 @@ export const ProblemMode: React.FC<ProblemModeProps> = ({
                 <div className="flex flex-wrap items-center gap-2 pt-2">
                   <button
                     onClick={() =>
-                      setShowSolution((prev) => ({ ...prev, [prob.id]: !prev[prob.id] }))
+                      setLocalSolutionToggle((prev) => ({
+                        ...prev,
+                        [prob.id]: !isSolOpen,
+                      }))
                     }
                     className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
                   >
