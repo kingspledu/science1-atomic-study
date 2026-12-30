@@ -1,0 +1,2397 @@
+{
+  "problems": [
+    {
+      "id": "csat-01",
+      "page": 76,
+      "section": "csat_76_80",
+      "number": "01",
+      "code": "25594-0130",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "스펙트럼",
+      "stem": "그림은 서로 다른 스펙트럼 (가), (나), (다)가 나타나는 원리를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. (가)에서는 선 스펙트럼이 나타난다.",
+        "ㄴ. 태양을 분광기로 관찰하면 (가)의 바탕에 (다)의 스펙트럼선이 나타난다.",
+        "ㄷ. 동일한 원소의 (나)와 (다)를 관찰할 때 스펙트럼에 나타나는 선의 파장은 같다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "②",
+      "correctExplanation": "ㄷ. (나)에서는 광원에서 방출된 빛이 저온의 기체를 통과했으므로 흡수선이, (다)에서는 고온의 기체에서 방출된 방출선이 나타난다. 동일한 원소이므로 흡수선과 방출선이 나타나는 파장은 같다.",
+      "wrongExplanation": "ㄱ. (가)에서는 고온의 광원에서 방출된 빛을 관찰했으므로 연속 스펙트럼이 나타난다.\nㄴ. 태양을 분광기로 관찰하면 연속 스펙트럼인 (가)의 바탕에 흡수선인 (나)의 스펙트럼선이 나타난다.",
+      "figure": "figures/p076_01.png",
+      "figureCaption": "스펙트럼 (가) 연속, (나) 흡수, (다) 방출이 나타나는 원리",
+      "relatedQaIds": [
+        "qa-csat-01-1",
+        "qa-csat-01-2",
+        "qa-csat-01-3",
+        "qa-csat-01-4"
+      ]
+    },
+    {
+      "id": "csat-02",
+      "page": 76,
+      "section": "csat_76_80",
+      "number": "02",
+      "code": "25594-0131",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "스펙트럼",
+      "stem": "그림 (가)는 수소, 헬륨, 산소의 스펙트럼을, (나)는 별 A의 스펙트럼을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. (가)의 스펙트럼은 모두 흡수 스펙트럼이다.",
+        "ㄴ. 수소의 흡수선과 방출선의 파장은 같다.",
+        "ㄷ. (가)와 (나)를 통해 별 A에 수소 기체가 존재함을 알 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. 동일한 원소의 흡수선과 방출선의 파장은 같다.\nㄷ. (나)에서 A의 연속 스펙트럼에 (가)의 수소의 방출선과 같은 파장에서 흡수선이 나타나고 있다. 따라서 (가)와 (나)를 통해 별 A에 수소가 존재함을 알 수 있다.",
+      "wrongExplanation": "ㄱ. (가)의 스펙트럼은 모두 검은색 바탕에 밝은 색의 선이 나타나 있으므로 방출 스펙트럼이다.",
+      "figure": "figures/p076_02.png",
+      "figureCaption": "(가) 수소·헬륨·산소의 방출 스펙트럼과 (나) 별 A의 흡수 스펙트럼",
+      "relatedQaIds": [
+        "qa-csat-02-1",
+        "qa-csat-02-2",
+        "qa-csat-02-3",
+        "qa-csat-02-4"
+      ]
+    },
+    {
+      "id": "csat-03",
+      "page": 76,
+      "section": "csat_76_80",
+      "number": "03",
+      "code": "25594-0132",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "기본 입자와 원자의 구조",
+      "stem": "입자에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 쿼크는 기본 입자 중 하나이다.",
+        "ㄴ. 원자핵은 전기적으로 중성이다.",
+        "ㄷ. 원자는 원자핵과 전자로 구성된다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "③",
+      "correctExplanation": "ㄱ. 쿼크는 기본 입자이며, 더 이상 쪼갤 수 없는 물질의 기본 입자 중 하나이다.\nㄷ. 원자는 원자핵과 전자로 구성된다.",
+      "wrongExplanation": "ㄴ. 원자핵은 양성자와 중성자로 이루어져 있으므로 (+) 전하를 띤다.",
+      "relatedQaIds": [
+        "qa-csat-03-1",
+        "qa-csat-03-2",
+        "qa-csat-03-3"
+      ]
+    },
+    {
+      "id": "csat-04",
+      "page": 76,
+      "section": "csat_76_80",
+      "number": "04",
+      "code": "25594-0133",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "빅뱅 우주론과 초기 우주 진화",
+      "stem": "그림은 빅뱅 이후 초기 우주의 진화 과정을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. A는 기본 입자에 속한다.",
+        "ㄴ. 수소와 헬륨의 질량비가 약 3 : 1이 된 시기는 (다)이다.",
+        "ㄷ. (가) → (나) → (다) → (라)로 가면서 우주의 온도는 점차 낮아졌다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": true
+        }
+      ],
+      "answer": "⑤",
+      "correctExplanation": "ㄱ. A는 전자이며 기본 입자에 속한다.\nㄴ. 수소와 헬륨의 질량비가 약 3 : 1로 결정된 시기는 헬륨 원자핵이 생성된 시기인 (다)이다.\nㄷ. 빅뱅 후 시간이 지남에 따라 우주는 (가) → (나) → (다) → (라)로 가면서 팽창하며 온도는 점차 낮아졌다.",
+      "figure": "figures/p076_04.png",
+      "figureCaption": "빅뱅 이후 초기 우주의 진화 과정 (가)~(라)",
+      "relatedQaIds": [
+        "qa-csat-04-1",
+        "qa-csat-04-2",
+        "qa-csat-04-3",
+        "qa-csat-04-4"
+      ]
+    },
+    {
+      "id": "csat-05",
+      "page": 77,
+      "section": "csat_76_80",
+      "number": "05",
+      "code": "25594-0134",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "초기 우주에서의 원자 생성",
+      "stem": "그림은 초기 우주에서 헬륨 원자가 생성되는 과정을 나타낸 것이다. ㉠, ㉡, ㉢은 각각 원자핵, 쿼크, 전자 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. ㉠과 ㉡은 거의 비슷한 시기에 생성되었다.",
+        "ㄴ. ㉠은 전자이다.",
+        "ㄷ. ㉢이 생성된 후 우주의 질량이 크게 증가하였다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "③",
+      "correctExplanation": "ㄱ. ㉠은 전자, ㉡은 쿼크이며, ㉠과 ㉡은 모두 빅뱅 직후 거의 비슷한 시기에 생성되었다.\nㄴ. ㉠과 원자핵인 ㉢이 모여 원자를 생성하였으므로 ㉠은 전자이다.",
+      "wrongExplanation": "ㄷ. ㉢은 원자핵이며, 원자핵은 기존의 양성자와 중성자가 모여서 생성된 것이므로 원자핵 형성 전후로 우주의 질량은 크게 변하지 않았다.",
+      "figure": "figures/p077_05.png",
+      "figureCaption": "초기 우주에서 헬륨 원자가 생성되는 과정 (㉠ 전자, ㉡ 쿼크, ㉢ 원자핵)",
+      "relatedQaIds": [
+        "qa-csat-05-1",
+        "qa-csat-05-2",
+        "qa-csat-05-3",
+        "qa-csat-05-4"
+      ]
+    },
+    {
+      "id": "csat-06",
+      "page": 77,
+      "section": "csat_76_80",
+      "number": "06",
+      "code": "25594-0135",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "헬륨 원자핵 생성과 질량비",
+      "stem": "그림은 우주 초기에 양성자와 중성자로부터 헬륨 원자핵이 생성되는 과정을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 기본 입자가 생성되기 이전의 과정에 해당한다.",
+        "ㄴ. 헬륨 원자핵은 양성자 2개와 중성자 2개가 결합하여 생성된다.",
+        "ㄷ. 이 과정을 통해 수소와 헬륨의 질량비가 약 3 : 1이 되었다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. 헬륨 원자핵은 양성자 2개와 중성자 2개가 결합하여 생성된다.\nㄷ. 우주 초기에 양성자와 중성자의 개수비는 약 7 : 1이었으며, 양성자 2개와 중성자 2개가 모여 하나의 헬륨 원자핵을 생성하였으므로, 이 과정을 통해 수소와 헬륨의 질량비가 약 3 : 1이 되었다.",
+      "wrongExplanation": "ㄱ. 기본 입자가 모여 양성자와 중성자가 생성되었으므로, 이 과정은 기본 입자가 생성된 이후의 과정에 해당한다.",
+      "figure": "figures/p077_06.png",
+      "figureCaption": "우주 초기 양성자 14개와 중성자 2개(7:1)로부터 헬륨 원자핵이 생성되는 과정",
+      "relatedQaIds": [
+        "qa-csat-06-1",
+        "qa-csat-06-2",
+        "qa-csat-06-3",
+        "qa-csat-06-4"
+      ]
+    },
+    {
+      "id": "csat-07",
+      "page": 77,
+      "section": "csat_76_80",
+      "number": "07",
+      "code": "25594-0136",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "초기 우주 생성 입자 비교",
+      "stem": "그림 (가)~(다)는 빅뱅 이후 초기 우주에서 생성된 입자를 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. (가)는 (다)보다 먼저 생성되었다.",
+        "ㄴ. (가)와 (나)는 모두 (+) 전하를 띤다.",
+        "ㄷ. 생성될 당시 우주의 온도는 (나)가 (다)보다 높았다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "①",
+      "correctExplanation": "ㄱ. (가)는 양성자이며, (다)는 헬륨 원자핵이다. 따라서 (가)는 (다)보다 먼저 생성되었다.",
+      "wrongExplanation": "ㄴ. (가)는 양성자이므로 (+) 전하를 띠지만, (나)는 양성자 하나와 전자 하나가 결합하여 만들어진 중성 원자이므로 전기적으로 중성을 띤다.\nㄷ. 헬륨 원자핵인 (다)가 먼저 생성되고, 이후에 우주의 온도가 낮아져 원자핵과 전자가 결합하여 중성 원자인 (나)가 생성되었으므로 생성될 당시 우주의 온도는 (나)가 (다)보다 낮았다.",
+      "figure": "figures/p077_07.png",
+      "figureCaption": "초기 우주에서 생성된 입자 모형: (가) 양성자, (나) 수소 원자, (다) 헬륨 원자핵",
+      "relatedQaIds": [
+        "qa-csat-07-1",
+        "qa-csat-07-2",
+        "qa-csat-07-3",
+        "qa-csat-07-4"
+      ]
+    },
+    {
+      "id": "csat-08",
+      "page": 77,
+      "section": "csat_76_80",
+      "number": "08",
+      "code": "25594-0137",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "중성 원자 생성과 우주 배경 복사",
+      "stem": "그림은 빅뱅 후 어느 시기에 일어난 변화를 나타낸 것이다. 이 시기에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 빅뱅 후 약 3분이 지났을 때이다.",
+        "ㄴ. 중성 원자가 생성되었다.",
+        "ㄷ. 이 시기에 우주 배경 복사가 방출되었다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. 이 시기에 수소 원자핵과 헬륨 원자핵이 전자와 결합하여 중성 원자가 생성되었다.\nㄷ. 이 시기에 중성 원자가 생성되었고, 이로 인해 빛이 자유롭게 진행할 수 있게 되면서 우주 배경 복사가 방출되었다.",
+      "wrongExplanation": "ㄱ. 중성 원자는 빅뱅 후 약 38만 년이 지나 우주의 온도가 약 3000 K이 되었을 때 생성되었다.",
+      "figure": "figures/p077_08.png",
+      "figureCaption": "빅뱅 후 약 38만 년(약 3000 K)에 중성 원자 생성과 빛의 방출(우주 배경 복사)",
+      "relatedQaIds": [
+        "qa-csat-08-1",
+        "qa-csat-08-2",
+        "qa-csat-08-3",
+        "qa-csat-08-4"
+      ]
+    },
+    {
+      "id": "csat-09",
+      "page": 78,
+      "section": "csat_76_80",
+      "number": "09",
+      "code": "25594-0138",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "초신성 폭발과 무거운 원소 생성",
+      "stem": "그림은 어느 초신성의 모습을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 초신성 폭발 전 이 별의 질량은 태양보다 작았다.",
+        "ㄴ. 초신성 폭발 과정에서 철보다 무거운 원소가 생성된다.",
+        "ㄷ. 초신성 폭발 과정에서 우주 공간으로 퍼져나가는 물질들은 새로운 별의 재료로 이용될 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. 철보다 무거운 원소는 초신성 폭발 과정에서 생성된다.\nㄷ. 초신성 폭발 과정에서 우주 공간으로 퍼져나가는 물질들은 새로운 성운을 형성하고, 성운에서 새로운 별이 탄생하므로 이러한 물질은 새로운 별의 재료로 이용될 수 있다.",
+      "wrongExplanation": "ㄱ. 진화 과정에서 초신성 폭발 과정을 거치는 별은 질량이 태양보다 매우 큰 별이다. 따라서 초신성 폭발 전 이 별의 질량은 태양보다 컸다.",
+      "figure": "figures/p078_09.png",
+      "figureCaption": "초신성 폭발 잔해의 모습",
+      "relatedQaIds": [
+        "qa-csat-09-1",
+        "qa-csat-09-2",
+        "qa-csat-09-3"
+      ]
+    },
+    {
+      "id": "csat-10",
+      "page": 78,
+      "section": "csat_76_80",
+      "number": "10",
+      "code": "25594-0139",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "질량이 큰 별의 내부 구조",
+      "stem": "그림은 어느 별의 내부 구조를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 중심부의 철은 핵융합 반응으로 생성되었다.",
+        "ㄴ. 별의 질량은 태양보다 작다.",
+        "ㄷ. 중심으로 갈수록 온도가 높다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "③",
+      "correctExplanation": "ㄱ. 중심부의 철은 별 내부의 핵융합 반응으로 생성되었다.\nㄷ. 온도가 높을수록 더 무거운 원소가 핵융합 반응으로 만들어질 수 있다. 별의 중심으로 갈수록 더 무거운 원소가 존재하므로 별의 중심으로 갈수록 온도가 높다.",
+      "wrongExplanation": "ㄴ. 중심부에 핵융합 반응으로 만들어진 철이 존재하므로 이 별의 질량은 태양보다 매우 크다.",
+      "figure": "figures/p078_10.png",
+      "figureCaption": "질량이 태양보다 매우 큰 별의 층상 내부 구조 (H → He → C,O → O,Ne,Mg → Si,S → Fe)",
+      "relatedQaIds": [
+        "qa-csat-10-1",
+        "qa-csat-10-2",
+        "qa-csat-10-3",
+        "qa-csat-10-4"
+      ]
+    },
+    {
+      "id": "csat-11",
+      "page": 78,
+      "section": "csat_76_80",
+      "number": "11",
+      "code": "25594-0140",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "별의 진화와 핵융합 반응",
+      "stem": "그림 (가)와 (나)는 어느 별의 진화 과정에서 일어나는 핵융합 반응을 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 현재 태양은 (가)와 같은 내부 구조를 갖는다.",
+        "ㄴ. 중심부의 온도는 (가)가 (나)보다 높다.",
+        "ㄷ. 별은 (가)에서 (나)로 진화한다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "②",
+      "correctExplanation": "ㄴ. (가)에는 중심부에 탄소핵이 존재하고, (나)에는 헬륨핵이 존재하므로 중심부의 온도는 (가)가 (나)보다 높다.",
+      "wrongExplanation": "ㄱ. 현재 태양은 중심부에서 수소 핵융합 반응이 일어나면서 헬륨이 만들어지고 있으므로 아직 탄소핵이 존재하지 않는다. 따라서 태양은 (가)와 같은 내부 구조를 갖지 않는다.\nㄷ. 헬륨핵이 중력 수축하면서 온도가 올라가면 헬륨 핵융합 반응으로 탄소가 생성된다. 따라서 별은 (나)에서 (가)로 진화한다.",
+      "figure": "figures/p078_11.png",
+      "figureCaption": "별의 진화 과정 중 핵융합 반응: (가) 중심부 헬륨 핵융합(탄소핵), (나) 중심부 수소 핵융합(헬륨핵)",
+      "relatedQaIds": [
+        "qa-csat-11-1",
+        "qa-csat-11-2",
+        "qa-csat-11-3",
+        "qa-csat-11-4"
+      ]
+    },
+    {
+      "id": "csat-12",
+      "page": 78,
+      "section": "csat_76_80",
+      "number": "12",
+      "code": "25594-0141",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "성간 물질과 별의 탄생",
+      "stem": "다음은 성간 물질이 모여 별로 진화하는 과정에 대해 학생들이 나눈 대화이다. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?",
+      "boxItems": [
+        "학생 A: 성간 물질은 밀도가 작은 곳을 중심으로 모여들면서 성운의 수축이 일어나.",
+        "학생 B: 성간 물질은 대부분 수소와 헬륨으로 이루어져 있어.",
+        "학생 C: 원시별에서는 핵융합 반응이 일어나면서 새로운 원소가 생성돼."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "A",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "B",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "A, C",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "B, C",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "A, B, C",
+          "isCorrect": false
+        }
+      ],
+      "answer": "②",
+      "correctExplanation": "B. 성간 물질은 대부분 우주 초기에 생성된 수소와 헬륨으로 이루어져 있다.",
+      "wrongExplanation": "A. 성간 물질은 밀도가 커서 중력이 큰 곳을 중심으로 모여들면서 수축이 일어난다.\nC. 원시별에서는 중력 수축으로 인해 중심부의 온도가 점차 높아지지만, 수소 핵융합 반응이 일어나는 온도까지는 도달하지 못하기 때문에 핵융합 반응으로 새로운 원소가 생성되지 않는다.",
+      "relatedQaIds": [
+        "qa-csat-12-1",
+        "qa-csat-12-2",
+        "qa-csat-12-3"
+      ]
+    },
+    {
+      "id": "csat-13",
+      "page": 79,
+      "section": "csat_76_80",
+      "number": "13",
+      "code": "25594-0142",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "원시 지구의 형성(맨틀과 핵의 분리)",
+      "stem": "그림은 원시 지구의 형성 과정 중 어느 시기의 모습을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 지구의 크기는 이 시기가 현재보다 크다.",
+        "ㄴ. 지구 표면의 온도는 이 시기 이후 계속 높아진다.",
+        "ㄷ. 미행성체의 충돌은 이 시기 이전이 이후보다 잦았다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "②",
+      "correctExplanation": "ㄷ. 이 시기는 미행성체의 충돌로 발생한 열 때문에 지표면의 온도가 가장 높았던 마그마 바다 시기 이후에 핵과 맨틀이 분리된 시기이다. 이 시기 이후 미행성체의 충돌이 줄어들면서 지표면의 온도가 낮아져 원시 지각과 원시 바다가 형성되었다. 따라서 미행성체의 충돌은 이 시기 이전이 이후보다 잦았다.",
+      "wrongExplanation": "ㄱ. 지구의 크기는 이 시기가 현재보다 작다.\nㄴ. 미행성체의 충돌이 줄어들면서 지표면의 온도는 이 시기 이후 점차 낮아진다.",
+      "figure": "figures/p079_13.png",
+      "figureCaption": "원시 지구 형성 과정 중 맨틀과 핵의 분리 시기",
+      "relatedQaIds": [
+        "qa-csat-13-1",
+        "qa-csat-13-2",
+        "qa-csat-13-3",
+        "qa-csat-13-4"
+      ]
+    },
+    {
+      "id": "csat-14",
+      "page": 79,
+      "section": "csat_76_80",
+      "number": "14",
+      "code": "25594-0143",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "태양계의 형성 과정",
+      "stem": "다음은 태양계 형성 과정을 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 태양계의 형성 순서는 (가)-(라)-(나)-(다)이다.",
+        "ㄴ. (가)에서 성운이 수축하면 중심부 온도가 낮아진다.",
+        "ㄷ. (나)의 원시 태양에서 수소 핵융합 반응이 일어난다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": true
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "①",
+      "correctExplanation": "ㄱ. 태양계 성운의 중력 수축이 일어나면서 원반이 형성되었고, 원반의 중심부에는 원시 태양이, 원반에는 미행성체가 형성되었다. 이후 미행성체의 충돌로 원시 행성이 형성되었다. 따라서 태양계의 형성 순서는 (가)-(라)-(나)-(다)이다.",
+      "wrongExplanation": "ㄴ. (가)에서 성운이 수축하면 중력 수축으로 인해 중심부 온도가 높아진다.\nㄷ. (나)의 원시 태양은 중력 수축으로 중심부 온도가 높아지지만, 아직 수소 핵융합 반응이 일어나는 약 1000만 K에 이르지 못했으므로 수소 핵융합 반응이 일어나지 않는다.",
+      "figure": "figures/p079_14.png",
+      "figureCaption": "태양계 형성 과정: (가) 성운의 중력 수축, (나) 원시 태양과 미행성체 형성, (다) 원시 행성 형성, (라) 성운 회전에 의한 원반 형성",
+      "relatedQaIds": [
+        "qa-csat-14-1",
+        "qa-csat-14-2",
+        "qa-csat-14-3"
+      ]
+    },
+    {
+      "id": "csat-15",
+      "page": 79,
+      "section": "csat_76_80",
+      "number": "15",
+      "code": "25594-0144",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "원시 지구의 진화 과정",
+      "stem": "그림은 원시 지구의 진화 과정을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. A 과정에서 원시 지구 표면의 온도는 점차 낮아졌다.",
+        "ㄴ. B 과정에서 지구 중심부의 밀도는 높아졌다.",
+        "ㄷ. C 과정 이후 지구에 최초의 생명체가 출현하였다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. B 과정에서 금속으로 이루어진 핵이 형성되었으므로 지구 중심부의 밀도는 높아졌다.\nㄷ. C 과정 이후 지구에 원시 바다가 형성되면서 최초의 생명체가 출현할 수 있게 되었다.",
+      "wrongExplanation": "ㄱ. A 과정 이후 마그마 바다가 형성되었으므로, A 과정에서 원시 지구 표면의 온도는 점차 높아졌다.",
+      "figure": "figures/p079_15.png",
+      "figureCaption": "원시 지구의 진화 과정: 원시 지구 →(A) 마그마 바다 →(B) 맨틀과 핵의 분리 →(C) 원시 지각과 바다 형성",
+      "relatedQaIds": [
+        "qa-csat-15-1",
+        "qa-csat-15-2",
+        "qa-csat-15-3"
+      ]
+    },
+    {
+      "id": "csat-16",
+      "page": 79,
+      "section": "csat_76_80",
+      "number": "16",
+      "code": "25594-0145",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "우주와 지구를 구성하는 원소",
+      "stem": "그림 (가)와 (나)는 각각 지구와 우주를 구성하는 주요 원소의 질량비를 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "ㄱ. 우주를 구성하는 주요 원소의 질량비를 나타낸 것은 (가)이다.",
+        "ㄴ. (가)의 ㉠은 대부분 우주 초기에 만들어졌다.",
+        "ㄷ. (나)의 ㉡은 대부분 초신성 폭발 과정에서 만들어졌다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "③",
+      "correctExplanation": "ㄱ. (가)는 2가지 원소로 주로 이루어져 있으며 헬륨이 24 %를 차지하므로 우주를 구성하는 주요 원소의 질량비이다.\nㄴ. (가)의 ㉠은 수소이며, 수소는 대부분 우주 초기에 만들어졌다.",
+      "wrongExplanation": "ㄷ. (나)는 지구를 구성하는 주요 원소의 질량비이며, ㉡은 지구에서 두 번째로 많은 원소인 산소이다. 산소는 대부분 별의 내부에서 핵융합 반응으로 만들어진다.",
+      "figure": "figures/p079_16.png",
+      "figureCaption": "(가) 우주를 구성하는 주요 원소 질량비(㉠ 수소 74%, 헬륨 24%), (나) 지구를 구성하는 주요 원소 질량비(철 35%, ㉡ 산소 30%, 규소 15%, 마그네슘 13%)",
+      "relatedQaIds": [
+        "qa-csat-16-1",
+        "qa-csat-16-2",
+        "qa-csat-16-3",
+        "qa-csat-16-4"
+      ]
+    },
+    {
+      "id": "csat-17",
+      "page": 80,
+      "section": "csat_76_80",
+      "number": "17",
+      "code": "25594-0146",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "주기율표와 화학 결합",
+      "stem": "그림은 주기율표의 일부를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~G는 임의의 원소 기호이다.)",
+      "boxItems": [
+        "ㄱ. A, B, F는 모두 물과 반응하여 수소 기체를 발생한다.",
+        "ㄴ. 화합물 FD에서 각 입자는 모두 E와 같은 전자 배치를 이룬다.",
+        "ㄷ. CG₄에서 공유 전자쌍 수는 4이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. 화합물 FD(NaF)는 금속 원소와 비금속 원소가 결합한 이온 결합 물질이고, FD에서 각 입자는 모두 2주기 18족 원소인 E(Ne)와 같은 전자 배치를 이룬다.\nㄷ. C(C)는 원자가 전자 수가 4이고, G(Cl)는 원자가 전자 수가 7이므로 CG₄(CCl₄)에서 공유 전자쌍 수는 4이다.",
+      "wrongExplanation": "ㄱ. 알칼리 금속인 B(Li)와 F(Na)는 물과 반응하여 수소 기체를 발생한다. A는 1주기 1족 원소인 수소(H)이므로 알칼리 금속의 성질을 나타내지 않는다.",
+      "figure": "figures/p080_17.png",
+      "figureCaption": "주기율표의 일부: A(H), B(Li), C(C), D(F), E(Ne), F(Na), G(Cl)",
+      "relatedQaIds": [
+        "qa-csat-17-1",
+        "qa-csat-17-2",
+        "qa-csat-17-3",
+        "qa-csat-17-4"
+      ]
+    },
+    {
+      "id": "csat-18",
+      "page": 80,
+      "section": "csat_76_80",
+      "number": "18",
+      "code": "25594-0147",
+      "isImportant": true,
+      "isDescriptive": false,
+      "subtopic": "주기율표와 지각·생존 물질",
+      "stem": "그림은 주기율표의 일부를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A~E는 임의의 원소 기호이다.)",
+      "boxItems": [
+        "ㄱ. 지각을 구성하는 광물은 A-B 사면체를 기본 골격으로 하여 이루어진다.",
+        "ㄴ. C와 E는 원자가 전자 수가 같다.",
+        "ㄷ. DE는 인류의 생존에 중요한 이온 결합 물질이다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "④",
+      "correctExplanation": "ㄴ. C(F)와 E(Cl)는 17족 원소이므로 원자가 전자 수가 7로 같다.\nㄷ. DE는 NaCl으로 인류의 생존에 중요한 이온 결합 물질이다.",
+      "wrongExplanation": "ㄱ. A는 탄소(C)이고, B는 산소(O)이다. 지각을 구성하는 광물은 Si-O의 사면체를 기본 골격으로 하여 이루어진다.",
+      "figure": "figures/p080_18.png",
+      "figureCaption": "주기율표의 일부: A(C), B(O), C(F), D(Na), E(Cl)",
+      "relatedQaIds": [
+        "qa-csat-18-1",
+        "qa-csat-18-2",
+        "qa-csat-18-3",
+        "qa-csat-18-4"
+      ]
+    },
+    {
+      "id": "csat-19",
+      "page": 80,
+      "section": "csat_76_80",
+      "number": "19",
+      "code": "25594-0148",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "알칼리 금속의 성질 실험",
+      "stem": "다음은 알칼리 금속인 리튬과 나트륨의 성질을 알아보기 위한 실험이다. (가)~(다)에서 확인하고자 했던 알칼리 금속의 성질에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "boxItems": [
+        "[실험 과정]\n(가) 리튬과 나트륨을 각각 칼로 자르고 단면의 변화를 관찰한다.\n(나) 물이 들어 있는 2개의 수조에 쌀알 크기의 리튬과 나트륨 조각을 각각 넣어 반응을 관찰한다.\n(다) (나)에서 반응이 끝난 후 수조에 페놀프탈레인 용액을 각각 떨어뜨려 색 변화를 확인한다.",
+        "ㄱ. (가)에서는 공기 중의 산소와의 반응을 확인할 수 있다.",
+        "ㄴ. (나)에서는 물과의 반응 결과 발생하는 기체의 종류를 확인할 수 있다.",
+        "ㄷ. (다)에서는 물과 반응한 후 수용액이 염기성인지를 확인할 수 있다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄴ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄷ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "③",
+      "correctExplanation": "ㄱ. (가)에서는 알칼리 금속과 공기 중의 산소의 반응을 확인할 수 있다. 알칼리 금속은 산소와 빠르게 반응하므로 단면의 광택이 사라진다.\nㄷ. (다)에서는 페놀프탈레인 용액으로 수용액의 액성이 염기성임을 확인할 수 있다.",
+      "wrongExplanation": "ㄴ. (나)에서는 알칼리 금속과 물의 반응 결과 기체가 발생한 것을 확인할 수는 있지만, 발생한 기체의 종류를 확인할 수는 없다. 기체의 종류를 확인하기 위해서는 기체의 성질을 확인하는 실험을 해야 한다.",
+      "relatedQaIds": [
+        "qa-csat-19-1",
+        "qa-csat-19-2",
+        "qa-csat-19-3",
+        "qa-csat-19-4"
+      ]
+    },
+    {
+      "id": "csat-20",
+      "page": 80,
+      "section": "csat_76_80",
+      "number": "20",
+      "code": "25594-0149",
+      "isImportant": false,
+      "isDescriptive": false,
+      "subtopic": "원자의 전자 배치와 이온",
+      "stem": "그림은 원자 W~Z의 전자 배치를 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, W~Z는 임의의 원소 기호이다.)",
+      "boxItems": [
+        "ㄱ. W~Z 중 금속 원소는 2가지이다.",
+        "ㄴ. 원자가 전자 수는 Z > W이다.",
+        "ㄷ. X⁺과 Z⁻의 전자 배치는 같다."
+      ],
+      "choices": [
+        {
+          "label": "①",
+          "text": "ㄱ",
+          "isCorrect": false
+        },
+        {
+          "label": "②",
+          "text": "ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "③",
+          "text": "ㄱ, ㄴ",
+          "isCorrect": true
+        },
+        {
+          "label": "④",
+          "text": "ㄴ, ㄷ",
+          "isCorrect": false
+        },
+        {
+          "label": "⑤",
+          "text": "ㄱ, ㄴ, ㄷ",
+          "isCorrect": false
+        }
+      ],
+      "answer": "③",
+      "correctExplanation": "W~Z는 각각 2주기 16족 원소인 산소(O), 3주기 1족 원소인 나트륨(Na), 3주기 2족 원소인 마그네슘(Mg), 3주기 17족 원소인 염소(Cl)임을 알 수 있다.\nㄱ. W~Z 중 금속 원소는 1족 원소인 X(Na)와 2족 원소인 Y(Mg) 2가지이다.\nㄴ. 원자가 전자 수는 W(O)가 6, Z(Cl)가 7이므로 Z > W이다.",
+      "wrongExplanation": "ㄷ. X⁺(Na⁺)의 전자 배치는 2주기 18족 원소인 네온(Ne)과 같고, Z⁻(Cl⁻)의 전자 배치는 3주기 18족 원소인 아르곤(Ar)과 같다.",
+      "figure": "figures/p080_20.png",
+      "figureCaption": "원자 W~Z의 전자 배치 모형: W(O, 2-6), X(Na, 2-8-1), Y(Mg, 2-8-2), Z(Cl, 2-8-7)",
+      "relatedQaIds": [
+        "qa-csat-20-1",
+        "qa-csat-20-2",
+        "qa-csat-20-3",
+        "qa-csat-20-4"
+      ]
+    }
+  ],
+  "qas": [
+    {
+      "id": "qa-csat-01-1",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.76 수능 유형 01번 · 스펙트럼 발생 원리 구분",
+      "question": "고온의 광원 빛을 직접 분광기(프리즘)로 관찰한 (가), 저온 기체를 통과시켜 관찰한 (나), 고온 기체에서 나온 빛을 관찰한 (다)는 각각 어떤 스펙트럼인가?",
+      "answer": "(가) 연속 스펙트럼, (나) 흡수 스펙트럼, (다) 방출 스펙트럼이다.",
+      "explanation": "고온의 광원에서 나온 빛은 연속 스펙트럼, 그 빛이 저온 기체를 통과하면 특정 파장이 흡수되어 흡수 스펙트럼(흡수선), 고온 기체 자체가 내는 빛은 방출 스펙트럼(방출선)이 나타난다.",
+      "figure": "figures/p076_01.png",
+      "problemId": "csat-01",
+      "tags": [
+        "스펙트럼",
+        "연속 스펙트럼",
+        "흡수 스펙트럼",
+        "방출 스펙트럼"
+      ]
+    },
+    {
+      "id": "qa-csat-01-2",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.76 수능 유형 01번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 고온의 광원에서 방출된 빛을 프리즘에 바로 통과시킨 (가)에서는 선 스펙트럼이 나타난다.",
+      "answer": "X (거짓) — (가)에서는 연속 스펙트럼이 나타난다.",
+      "explanation": "고온의 광원에서 방출된 빛을 직접 관찰하면 모든 파장의 빛이 연속적으로 나타나는 연속 스펙트럼이 관찰된다. 선 스펙트럼은 (나)와 (다)에서 나타난다.",
+      "figure": "figures/p076_01.png",
+      "problemId": "csat-01",
+      "tags": [
+        "스펙트럼",
+        "연속 스펙트럼",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-01-3",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.76 수능 유형 01번 · 보기 ㄴ(오답)",
+      "question": "[O/X] 태양을 분광기로 관찰하면 연속 스펙트럼인 (가)의 바탕에 방출선인 (다)의 스펙트럼선이 나타난다.",
+      "answer": "X (거짓) — (가)의 바탕에 흡수선인 (나)의 스펙트럼선이 나타난다.",
+      "explanation": "태양 내부(고온 광원)에서 나온 연속 빛이 상대적으로 온도가 낮은 태양 대기를 통과하면서 특정 파장의 빛이 흡수되므로, 연속 스펙트럼 바탕에 검은 흡수선인 (나)의 스펙트럼이 나타난다.",
+      "figure": "figures/p076_01.png",
+      "problemId": "csat-01",
+      "tags": [
+        "태양 스펙트럼",
+        "흡수 스펙트럼",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-01-4",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 01번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 동일한 원소의 흡수 스펙트럼 (나)와 방출 스펙트럼 (다)를 관찰할 때 스펙트럼에 나타나는 선의 파장은 같다.",
+      "answer": "O (참) — 같은 원소는 흡수선과 방출선의 파장(위치)이 일치한다.",
+      "explanation": "(나)에서는 저온 기체가 흡수한 파장에 흡수선이, (다)에서는 고온 기체가 방출한 파장에 방출선이 나타나며, 동일한 원소이므로 흡수선과 방출선의 파장은 정확히 같다.",
+      "figure": "figures/p076_01.png",
+      "problemId": "csat-01",
+      "tags": [
+        "흡수선",
+        "방출선",
+        "스펙트럼 파장"
+      ]
+    },
+    {
+      "id": "qa-csat-02-1",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.76 수능 유형 02번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 검은색 바탕에 밝은 색의 선이 나타난 수소·헬륨·산소의 스펙트럼 (가)는 모두 흡수 스펙트럼이다.",
+      "answer": "X (거짓) — 모두 방출 스펙트럼이다.",
+      "explanation": "(가)의 스펙트럼은 검은색 바탕에 특정 파장의 밝은 색 선이 나타나 있으므로 방출 스펙트럼이다. 연속 스펙트럼 바탕에 검은 선이 나타난 (나)가 흡수 스펙트럼이다.",
+      "figure": "figures/p076_02.png",
+      "problemId": "csat-02",
+      "tags": [
+        "방출 스펙트럼",
+        "흡수 스펙트럼",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-02-2",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 02번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 수소의 흡수선과 방출선의 파장은 같다.",
+      "answer": "O (참) — 동일한 원소의 흡수선과 방출선의 파장은 같다.",
+      "explanation": "원소마다 고유한 에너지 준위를 가지므로, 같은 원소인 수소가 흡수하는 빛의 파장과 방출하는 빛의 파장은 항상 같다.",
+      "figure": "figures/p076_02.png",
+      "problemId": "csat-02",
+      "tags": [
+        "수소 스펙트럼",
+        "흡수선",
+        "방출선"
+      ]
+    },
+    {
+      "id": "qa-csat-02-3",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 02번 · 보기 ㄷ(정답)",
+      "question": "원소별 방출 스펙트럼 (가)와 별 A의 흡수 스펙트럼 (나)를 비교할 때, 별 A에 수소 기체가 존재한다고 판단하는 근거는 무엇인가?",
+      "answer": "별 A의 흡수 스펙트럼에 수소의 모든 방출선과 동일한 파장 위치의 검은 흡수선이 나타나기 때문이다.",
+      "explanation": "(나)에서 별 A의 연속 스펙트럼에 (가)의 수소 방출선과 같은 파장에서 흡수선이 모두 일치하여 나타나므로 별 A에 수소가 존재함을 알 수 있다.",
+      "figure": "figures/p076_02.png",
+      "problemId": "csat-02",
+      "tags": [
+        "별의 구성 원소",
+        "스펙트럼 분석"
+      ]
+    },
+    {
+      "id": "qa-csat-02-4",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "스펙트럼",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.76 수능 유형 02번 · 스펙트럼 비교 핵심 원리",
+      "question": "별의 흡수 스펙트럼을 원소의 방출 스펙트럼과 대조하여 별에 특정 원소가 있는지 판별할 때 충족해야 하는 조건은?",
+      "answer": "해당 원소의 방출선 파장 위치가 별의 흡수 스펙트럼 속 검은 흡수선 위치와 빠짐없이 일치해야 한다.",
+      "explanation": "동일 원소의 방출선과 흡수선 파장이 같다는 성질을 이용해, 별의 흡수선 패턴 속에 특정 원소의 선 스펙트럼 전체가 포함되어 있는지 확인한다.",
+      "figure": "figures/p076_02.png",
+      "problemId": "csat-02",
+      "tags": [
+        "스펙트럼 분석",
+        "별의 구성 원소"
+      ]
+    },
+    {
+      "id": "qa-csat-03-1",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "기본 입자와 원자의 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 03번 · 보기 ㄱ(정답)",
+      "question": "[O/X] 쿼크는 기본 입자 중 하나이다.",
+      "answer": "O (참) — 쿼크는 더 이상 쪼갤 수 없는 물질의 기본 입자 중 하나이다.",
+      "explanation": "빅뱅 직후 생성된 기본 입자에는 쿼크(위 쿼크, 아래 쿼크 등)와 경입자(전자 등)가 있으며, 쿼크는 더 이상 쪼갤 수 없는 기본 입자에 속한다.",
+      "problemId": "csat-03",
+      "tags": [
+        "기본 입자",
+        "쿼크"
+      ]
+    },
+    {
+      "id": "qa-csat-03-2",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "기본 입자와 원자의 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.76 수능 유형 03번 · 보기 ㄴ(오답)",
+      "question": "[O/X] 원자핵은 전기적으로 중성이다.",
+      "answer": "X (거짓) — 원자핵은 (+) 전하를 띤다.",
+      "explanation": "원자핵은 (+) 전하를 띠는 양성자와 전하를 띠지 않는 중성자로 이루어져 있으므로 전체적으로 (+) 전하를 띤다. 전기적으로 중성인 것은 원자핵과 전자가 결합한 '원자'이다.",
+      "problemId": "csat-03",
+      "tags": [
+        "원자핵",
+        "전하",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-03-3",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "기본 입자와 원자의 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 03번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 원자는 원자핵과 전자로 구성된다.",
+      "answer": "O (참) — 원자는 중심의 (+) 전하를 띤 원자핵과 그 주위의 (-) 전하를 띤 전자로 구성된다.",
+      "explanation": "원자는 원자핵(양성자+중성자)과 전자로 구성되며, 양성자 수와 전자 수가 같아 전기적으로 중성이다.",
+      "problemId": "csat-03",
+      "tags": [
+        "원자 구조",
+        "원자핵",
+        "전자"
+      ]
+    },
+    {
+      "id": "qa-csat-04-1",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "빅뱅 우주론과 초기 우주 진화",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 04번 · 보기 ㄱ(정답)",
+      "question": "빅뱅 직후 (가) 시기에 쿼크와 함께 생성된 입자 A는 무엇이며, 기본 입자에 속하는가?",
+      "answer": "A는 전자이며, 기본 입자에 속한다.",
+      "explanation": "빅뱅 직후 우주가 팽창하고 식으면서 가장 먼저 생성된 기본 입자는 쿼크와 전자(A)이다.",
+      "figure": "figures/p076_04.png",
+      "problemId": "csat-04",
+      "tags": [
+        "기본 입자",
+        "전자",
+        "빅뱅 우주론"
+      ]
+    },
+    {
+      "id": "qa-csat-04-2",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "빅뱅 우주론과 초기 우주 진화",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 04번 · 보기 ㄴ(정답)",
+      "question": "초기 우주 진화 과정 (가) 쿼크·전자 생성 → (나) 양성자·중성자 생성 → (다) 헬륨 원자핵 생성 → (라) 중성 원자 생성 중, 수소와 헬륨의 질량비가 약 3 : 1로 결정된 시기는?",
+      "answer": "(다) 헬륨 원자핵 생성 시기(빅뱅 후 약 3분)이다.",
+      "explanation": "양성자 자체가 수소 원자핵이므로, 양성자와 중성자가 결합해 헬륨 원자핵이 만들어진 (다) 시기에 수소 원자핵과 헬륨 원자핵의 질량비가 약 3 : 1로 결정되었다.",
+      "figure": "figures/p076_04.png",
+      "problemId": "csat-04",
+      "tags": [
+        "헬륨 원자핵",
+        "수소와 헬륨의 질량비"
+      ]
+    },
+    {
+      "id": "qa-csat-04-3",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "빅뱅 우주론과 초기 우주 진화",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.76 수능 유형 04번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 빅뱅 이후 (가) → (나) → (다) → (라)로 가면서 우주의 온도는 점차 낮아졌다.",
+      "answer": "O (참) — 우주가 팽창하면서 온도는 점차 낮아졌다.",
+      "explanation": "빅뱅 이후 시간이 지남에 따라 우주는 계속 팽창하였고, 이에 따라 우주의 온도와 밀도는 점차 낮아졌다.",
+      "figure": "figures/p076_04.png",
+      "problemId": "csat-04",
+      "tags": [
+        "우주 팽창",
+        "우주 온도"
+      ]
+    },
+    {
+      "id": "qa-csat-04-4",
+      "page": 76,
+      "section": "csat_76_80",
+      "subtopic": "빅뱅 우주론과 초기 우주 진화",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.76 수능 유형 04번 · 초기 우주 진화 순서 정리",
+      "question": "빅뱅 이후 초기 우주에서 입자가 생성된 순서를 (가)~(라) 단계로 정리하면?",
+      "answer": "(가) 쿼크와 전자 생성 → (나) 양성자와 중성자 생성 → (다) 헬륨 원자핵 생성 → (라) 중성 원자 생성 순이다.",
+      "explanation": "우주의 온도가 낮아짐에 따라 기본 입자(쿼크, 전자) → 양성자·중성자 → 원자핵(헬륨 원자핵) → 중성 원자(수소·헬륨 원자) 순서로 입자가 결합하여 생성되었다.",
+      "figure": "figures/p076_04.png",
+      "problemId": "csat-04",
+      "tags": [
+        "초기 우주 진화",
+        "입자 생성 순서"
+      ]
+    },
+    {
+      "id": "qa-csat-05-1",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주에서의 원자 생성",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.77 수능 유형 05번 · ㉠, ㉡, ㉢ 입자 판별",
+      "question": "초기 우주 헬륨 원자 생성 모식도에서 양성자·중성자를 거쳐 ㉢을 만드는 ㉡과, ㉢과 결합해 헬륨 원자를 이루는 ㉠은 각각 무엇인가?",
+      "answer": "㉠은 전자, ㉡은 쿼크, ㉢은 원자핵(헬륨 원자핵)이다.",
+      "explanation": "쿼크(㉡)가 결합해 양성자와 중성자를 만들고, 양성자와 중성자가 결합해 헬륨 원자핵(㉢)을 만든다. 이후 원자핵(㉢)과 전자(㉠)가 결합하여 헬륨 원자가 생성된다.",
+      "figure": "figures/p077_05.png",
+      "problemId": "csat-05",
+      "tags": [
+        "헬륨 원자 생성",
+        "쿼크",
+        "전자",
+        "원자핵"
+      ]
+    },
+    {
+      "id": "qa-csat-05-2",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주에서의 원자 생성",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 05번 · 보기 ㄱ(정답)",
+      "question": "[O/X] ㉠(전자)과 ㉡(쿼크)은 거의 비슷한 시기에 생성되었다.",
+      "answer": "O (참) — 전자와 쿼크는 모두 빅뱅 직후 거의 비슷한 시기에 생성된 기본 입자이다.",
+      "explanation": "㉠(전자)과 ㉡(쿼크)은 모두 물질을 이루는 기본 입자로, 빅뱅 직후 거의 비슷한 시기에 생성되었다.",
+      "figure": "figures/p077_05.png",
+      "problemId": "csat-05",
+      "tags": [
+        "기본 입자",
+        "생성 시기"
+      ]
+    },
+    {
+      "id": "qa-csat-05-3",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주에서의 원자 생성",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 05번 · 보기 ㄴ(정답)",
+      "question": "[O/X] ㉠과 원자핵인 ㉢이 모여 헬륨 원자를 생성하였으므로 ㉠은 전자이다.",
+      "answer": "O (참) — 원자는 원자핵과 전자의 결합으로 생성된다.",
+      "explanation": "양성자·중성자 단계를 거치지 않고 바로 원자핵(㉢)과 결합해 원자를 구성하는 ㉠은 전자이다.",
+      "figure": "figures/p077_05.png",
+      "problemId": "csat-05",
+      "tags": [
+        "전자",
+        "원자 생성"
+      ]
+    },
+    {
+      "id": "qa-csat-05-4",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주에서의 원자 생성",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.77 수능 유형 05번 · 보기 ㄷ(오답)",
+      "question": "[O/X] ㉢(원자핵)이 생성된 후 우주의 질량이 크게 증가하였다.",
+      "answer": "X (거짓) — 원자핵 형성 전후로 우주의 총 질량은 크게 변하지 않았다.",
+      "explanation": "원자핵(㉢)은 새로운 물질이 생겨난 것이 아니라 기존의 양성자와 중성자가 모여서 생성된 것이므로, 빅뱅 우주론에서 우주 전체의 질량은 일정하게 유지된다(크게 증가하지 않았다).",
+      "figure": "figures/p077_05.png",
+      "problemId": "csat-05",
+      "tags": [
+        "우주의 질량",
+        "빅뱅 우주론",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-06-1",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "헬륨 원자핵 생성과 질량비",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.77 수능 유형 06번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 양성자와 중성자로부터 헬륨 원자핵이 생성되는 과정은 기본 입자가 생성되기 이전의 과정에 해당한다.",
+      "answer": "X (거짓) — 기본 입자가 생성된 이후의 과정이다.",
+      "explanation": "기본 입자(쿼크)가 먼저 생성된 뒤 쿼크들이 모여 양성자와 중성자가 만들어졌고, 그 이후에 양성자와 중성자가 결합해 헬륨 원자핵이 생성되었다.",
+      "figure": "figures/p077_06.png",
+      "problemId": "csat-06",
+      "tags": [
+        "기본 입자",
+        "헬륨 원자핵",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-06-2",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "헬륨 원자핵 생성과 질량비",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 06번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 헬륨 원자핵은 양성자 2개와 중성자 2개가 결합하여 생성된다.",
+      "answer": "O (참) — 헬륨 원자핵은 양성자 2개 + 중성자 2개로 구성된다.",
+      "explanation": "그림에서 양성자 2개와 중성자 2개가 하나로 결합하여 헬륨 원자핵(He) 1개를 형성함을 확인할 수 있다.",
+      "figure": "figures/p077_06.png",
+      "problemId": "csat-06",
+      "tags": [
+        "헬륨 원자핵",
+        "양성자",
+        "중성자"
+      ]
+    },
+    {
+      "id": "qa-csat-06-3",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "헬륨 원자핵 생성과 질량비",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 06번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 우주 초기 양성자와 중성자의 개수비가 약 7 : 1일 때 헬륨 원자핵이 생성되면서 수소와 헬륨의 질량비가 약 3 : 1이 되었다.",
+      "answer": "O (참) — 수소 원자핵 12개와 헬륨 원자핵 1개가 되어 질량비가 12 : 4 = 3 : 1이 된다.",
+      "explanation": "양성자 14개와 중성자 2개(7 : 1) 중 양성자 2개와 중성자 2개가 헬륨 원자핵 1개(질량 4)를 만들고, 남은 양성자 12개가 수소 원자핵 12개(질량 12)가 되어 질량비는 12 : 4 = 3 : 1이 된다.",
+      "figure": "figures/p077_06.png",
+      "problemId": "csat-06",
+      "tags": [
+        "수소와 헬륨의 질량비",
+        "7:1",
+        "3:1"
+      ]
+    },
+    {
+      "id": "qa-csat-06-4",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "헬륨 원자핵 생성과 질량비",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.77 수능 유형 06번 · 개수비와 질량비 구분",
+      "question": "우주 초기 헬륨 원자핵 생성 직후, 수소 원자핵(양성자)과 헬륨 원자핵의 '개수비'와 '질량비'는 각각 얼마인가?",
+      "answer": "개수비는 약 12 : 1, 질량비는 약 3 : 1이다.",
+      "explanation": "양성자:중성자 = 14:2(7:1)에서 헬륨 원자핵 1개(양성자 2+중성자 2)가 만들어지면, 남은 수소 원자핵은 12개, 헬륨 원자핵은 1개이므로 개수비는 12:1이다. 헬륨 원자핵 1개의 질량이 수소 원자핵의 약 4배이므로 질량비는 (12×1) : (1×4) = 3 : 1이다.",
+      "figure": "figures/p077_06.png",
+      "problemId": "csat-06",
+      "tags": [
+        "개수비 12:1",
+        "질량비 3:1",
+        "해설 핵심"
+      ]
+    },
+    {
+      "id": "qa-csat-07-1",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주 생성 입자 비교",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.77 수능 유형 07번 · 입자 모형 (가)~(다) 판별",
+      "question": "초기 우주 입자 모형 (가), (나), (다)는 각각 어떤 입자인가?",
+      "answer": "(가) 양성자(수소 원자핵), (나) 수소 원자, (다) 헬륨 원자핵이다.",
+      "explanation": "(가)는 (+) 전하 입자 1개이므로 양성자, (나)는 양성자 1개 주위에 전자 1개가 결합한 중성 수소 원자, (다)는 양성자 2개와 중성자 2개가 결합한 헬륨 원자핵이다.",
+      "figure": "figures/p077_07.png",
+      "problemId": "csat-07",
+      "tags": [
+        "양성자",
+        "수소 원자",
+        "헬륨 원자핵"
+      ]
+    },
+    {
+      "id": "qa-csat-07-2",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주 생성 입자 비교",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 07번 · 보기 ㄱ(정답)",
+      "question": "[O/X] (가) 양성자는 (다) 헬륨 원자핵보다 먼저 생성되었다.",
+      "answer": "O (참) — 양성자가 먼저 생성된 뒤 결합하여 헬륨 원자핵을 만들었다.",
+      "explanation": "초기 우주 입자 생성 순서는 (가) 양성자 → (다) 헬륨 원자핵(빅뱅 후 약 3분) → (나) 수소 원자(빅뱅 후 약 38만 년) 순이다.",
+      "figure": "figures/p077_07.png",
+      "problemId": "csat-07",
+      "tags": [
+        "입자 생성 순서",
+        "양성자",
+        "헬륨 원자핵"
+      ]
+    },
+    {
+      "id": "qa-csat-07-3",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주 생성 입자 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.77 수능 유형 07번 · 보기 ㄴ(오답)",
+      "question": "[O/X] (가) 양성자와 (나) 수소 원자는 모두 (+) 전하를 띤다.",
+      "answer": "X (거짓) — (가)는 (+) 전하를 띠지만, (나)는 전기적으로 중성이다.",
+      "explanation": "(가)는 양성자이므로 (+) 전하를 띠지만, (나)는 양성자(+) 1개와 전자(-) 1개가 결합하여 만들어진 중성 수소 원자이므로 전기적으로 중성을 띤다.",
+      "figure": "figures/p077_07.png",
+      "problemId": "csat-07",
+      "tags": [
+        "전하",
+        "중성 원자",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-07-4",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "초기 우주 생성 입자 비교",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.77 수능 유형 07번 · 보기 ㄷ(오답)",
+      "question": "[O/X] 생성될 당시 우주의 온도는 (나) 수소 원자가 (다) 헬륨 원자핵보다 높았다.",
+      "answer": "X (거짓) — (나)가 (다)보다 낮았다.",
+      "explanation": "헬륨 원자핵인 (다)가 먼저(빅뱅 후 약 3분) 생성되고, 이후 우주가 더 팽창해 온도가 약 3000 K으로 낮아졌을 때(약 38만 년) 중성 원자인 (나)가 생성되었으므로 생성 당시 우주의 온도는 (나)가 (다)보다 낮았다.",
+      "figure": "figures/p077_07.png",
+      "problemId": "csat-07",
+      "tags": [
+        "우주 온도",
+        "중성 원자 생성",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-08-1",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "중성 원자 생성과 우주 배경 복사",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.77 수능 유형 08번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 양성자·헬륨 원자핵이 전자와 결합해 수소·헬륨 중성 원자가 생성된 시기는 빅뱅 후 약 3분이 지났을 때이다.",
+      "answer": "X (거짓) — 빅뱅 후 약 38만 년이 지나 우주의 온도가 약 3000 K이 되었을 때이다.",
+      "explanation": "빅뱅 후 약 3분은 '헬륨 원자핵'이 생성된 시기이고, 원자핵과 전자가 결합해 '중성 원자'가 생성된 시기는 빅뱅 후 약 38만 년(약 3000 K)이다.",
+      "figure": "figures/p077_08.png",
+      "problemId": "csat-08",
+      "tags": [
+        "빅뱅 후 38만 년",
+        "3000 K",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-08-2",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "중성 원자 생성과 우주 배경 복사",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 08번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 빅뱅 후 약 38만 년 시기에 수소 원자핵과 헬륨 원자핵이 전자와 결합하여 중성 원자가 생성되었다.",
+      "answer": "O (참) — 이 시기에 수소와 헬륨의 중성 원자가 생성되었다.",
+      "explanation": "우주의 온도가 약 3000 K으로 낮아지면서 자유롭게 돌아다니던 전자가 수소·헬륨 원자핵에 붙잡혀 중성 원자가 형성되었다.",
+      "figure": "figures/p077_08.png",
+      "problemId": "csat-08",
+      "tags": [
+        "중성 원자",
+        "수소 원자",
+        "헬륨 원자"
+      ]
+    },
+    {
+      "id": "qa-csat-08-3",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "중성 원자 생성과 우주 배경 복사",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.77 수능 유형 08번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 중성 원자가 생성된 시기에 우주 배경 복사가 방출되었다.",
+      "answer": "O (참) — 중성 원자 생성으로 빛이 자유롭게 진행할 수 있게 되면서 우주 배경 복사가 방출되었다.",
+      "explanation": "이전에는 자유 전자에 부딪혀 흩어지던 빛이, 전자가 원자핵에 결합해 중성 원자가 되면서 방해받지 않고 우주 공간으로 퍼져 나가게 되었고, 이 빛이 우주 배경 복사이다.",
+      "figure": "figures/p077_08.png",
+      "problemId": "csat-08",
+      "tags": [
+        "우주 배경 복사",
+        "투명한 우주"
+      ]
+    },
+    {
+      "id": "qa-csat-08-4",
+      "page": 77,
+      "section": "csat_76_80",
+      "subtopic": "중성 원자 생성과 우주 배경 복사",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.77 수능 유형 08번 · 불투명한 우주 vs 투명한 우주",
+      "question": "빅뱅 후 약 38만 년 전후로 우주가 '불투명한 우주'에서 '투명한 우주'로 바뀐 이유는 무엇인가?",
+      "answer": "빛을 산란시키던 자유 전자가 원자핵과 결합하여 중성 원자를 이루면서 빛이 자유롭게 직진할 수 있게 되었기 때문이다.",
+      "explanation": "중성 원자 생성 이전에는 빛이 자유 전자와 충돌해 나아가지 못했으나(불투명), 중성 원자 생성 이후 빛이 물질과 분리되어 사방으로 퍼져 나가면서(투명) 우주 배경 복사가 방출되었다.",
+      "figure": "figures/p077_08.png",
+      "problemId": "csat-08",
+      "tags": [
+        "투명한 우주",
+        "우주 배경 복사",
+        "해설 핵심"
+      ]
+    },
+    {
+      "id": "qa-csat-09-1",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "초신성 폭발과 무거운 원소 생성",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.78 수능 유형 09번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 초신성 폭발 전 이 별의 질량은 태양보다 작았다.",
+      "answer": "X (거짓) — 태양보다 매우 컸다.",
+      "explanation": "진화 마지막 단계에서 초신성 폭발을 거치는 별은 질량이 태양보다 매우 큰 별(약 10배 이상)이다. 태양 정도 질량의 별은 행성상 성운과 백색 왜성으로 진화한다.",
+      "figure": "figures/p078_09.png",
+      "problemId": "csat-09",
+      "tags": [
+        "초신성 폭발",
+        "별의 질량",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-09-2",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "초신성 폭발과 무거운 원소 생성",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.78 수능 유형 09번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 초신성 폭발 과정에서 철보다 무거운 원소가 생성된다.",
+      "answer": "O (참) — 금, 우라늄 등 철보다 무거운 원소는 초신성 폭발 과정에서 생성된다.",
+      "explanation": "별 내부의 핵융합 반응으로는 철까지만 생성되며, 철보다 무거운 원소는 초신성 폭발 시 방출되는 막대한 에너지를 통해 생성된다.",
+      "figure": "figures/p078_09.png",
+      "problemId": "csat-09",
+      "tags": [
+        "초신성 폭발",
+        "철보다 무거운 원소"
+      ]
+    },
+    {
+      "id": "qa-csat-09-3",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "초신성 폭발과 무거운 원소 생성",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.78 수능 유형 09번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 초신성 폭발 과정에서 우주 공간으로 퍼져나가는 물질들은 새로운 별의 재료로 이용될 수 있다.",
+      "answer": "O (참) — 우주 공간으로 방출된 물질은 새로운 성운을 형성하여 새로운 별과 행성의 재료가 된다.",
+      "explanation": "초신성 폭발로 방출된 다양한 무거운 원소들은 성간 물질과 섞여 새로운 성운을 이루고, 이 성운에서 태양계와 같은 새로운 별과 행성이 탄생한다.",
+      "figure": "figures/p078_09.png",
+      "problemId": "csat-09",
+      "tags": [
+        "성운",
+        "새로운 별의 재료",
+        "물질 순환"
+      ]
+    },
+    {
+      "id": "qa-csat-10-1",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "질량이 큰 별의 내부 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.78 수능 유형 10번 · 보기 ㄱ(정답)",
+      "question": "[O/X] 질량이 매우 큰 별의 중심부에 존재하는 철(Fe)은 별 내부의 핵융합 반응으로 생성되었다.",
+      "answer": "O (참) — 철은 별 내부 핵융합 반응으로 생성될 수 있는 가장 무거운 원소이다.",
+      "explanation": "질량이 태양보다 매우 큰 별에서는 수소 → 헬륨 → 탄소·산소 → 규소 등의 연속적인 핵융합 반응을 거쳐 최종적으로 중심부에 철(Fe)이 생성된다.",
+      "figure": "figures/p078_10.png",
+      "problemId": "csat-10",
+      "tags": [
+        "철 핵융합",
+        "별의 내부 구조"
+      ]
+    },
+    {
+      "id": "qa-csat-10-2",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "질량이 큰 별의 내부 구조",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.78 수능 유형 10번 · 보기 ㄴ(오답)",
+      "question": "[O/X] 중심부에 철(Fe)이 생성된 별의 질량은 태양보다 작다.",
+      "answer": "X (거짓) — 이 별의 질량은 태양보다 매우 크다.",
+      "explanation": "태양과 질량이 비슷한 별은 중심부에 탄소(또는 산소)까지만 생성된다. 중심부에 핵융합 반응으로 철까지 만들어진 별은 질량이 태양보다 매우 큰 별(초거성)이다.",
+      "figure": "figures/p078_10.png",
+      "problemId": "csat-10",
+      "tags": [
+        "별의 질량",
+        "초거성",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-10-3",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "질량이 큰 별의 내부 구조",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.78 수능 유형 10번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 별의 내부 구조에서 중심으로 갈수록 온도가 높다.",
+      "answer": "O (참) — 중심으로 갈수록 온도가 높아 더 무거운 원소의 핵융합 반응이 일어난다.",
+      "explanation": "더 무거운 원소가 핵융합 반응을 일으키려면 더 높은 온도가 필요하다. 별의 중심으로 갈수록 H → He → C,O → O,Ne,Mg → Si,S → Fe 순으로 무거운 원소가 존재하므로 중심으로 갈수록 온도가 높다.",
+      "figure": "figures/p078_10.png",
+      "problemId": "csat-10",
+      "tags": [
+        "별 내부 온도",
+        "핵융합 조건"
+      ]
+    },
+    {
+      "id": "qa-csat-10-4",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "질량이 큰 별의 내부 구조",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.78 수능 유형 10번 · 철 이후 핵융합이 멈추는 이유",
+      "question": "질량이 매우 큰 별의 내부에서 핵융합 반응으로 철(Fe)까지만 생성되고 그보다 무거운 원소는 만들어지지 않는 단계 이후 어떤 일이 일어나는가?",
+      "answer": "철은 가장 안정한 원자핵이므로 더 이상 핵융합 반응이 일어나지 않고, 별이 급격히 수축한 뒤 초신성 폭발을 일으킨다.",
+      "explanation": "중심부에 철이 쌓여 핵융합이 멈추면 중력을 버티지 못하고 급격히 수축하다가 초신성 폭발을 일으키며, 이때 철보다 무거운 원소들이 생성된다.",
+      "figure": "figures/p078_10.png",
+      "problemId": "csat-10",
+      "tags": [
+        "철",
+        "초신성 폭발",
+        "해설 핵심"
+      ]
+    },
+    {
+      "id": "qa-csat-11-1",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "별의 진화와 핵융합 반응",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.78 수능 유형 11번 · (가)와 (나)의 진화 단계 구분",
+      "question": "중심부에서 헬륨 핵융합으로 탄소가 생성되는 (가)와, 중심부에서 수소 핵융합으로 헬륨이 생성되는 (나)는 각각 별의 어떤 진화 단계인가?",
+      "answer": "(나)는 주계열성 단계, (가)는 적색 거성 단계이다.",
+      "explanation": "(나)는 중심부에서 수소 핵융합 반응이 일어나 헬륨이 생성되는 주계열성이고, (가)는 중심부의 헬륨핵이 수축·가열되어 헬륨 핵융합으로 탄소가, 바깥층에서 수소 핵융합이 일어나는 적색 거성 단계이다.",
+      "figure": "figures/p078_11.png",
+      "problemId": "csat-11",
+      "tags": [
+        "주계열성",
+        "적색 거성",
+        "핵융합 반응"
+      ]
+    },
+    {
+      "id": "qa-csat-11-2",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "별의 진화와 핵융합 반응",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.78 수능 유형 11번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 현재 태양은 중심부에 탄소핵이 존재하는 (가)와 같은 내부 구조를 갖는다.",
+      "answer": "X (거짓) — 현재 태양은 주계열성이므로 (나)와 같은 내부 구조를 갖는다.",
+      "explanation": "현재 태양은 중심부에서 수소 핵융합 반응이 일어나 헬륨이 만들어지는 주계열성 단계이므로 아직 탄소핵이 존재하지 않는다.",
+      "figure": "figures/p078_11.png",
+      "problemId": "csat-11",
+      "tags": [
+        "태양",
+        "주계열성",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-11-3",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "별의 진화와 핵융합 반응",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.78 수능 유형 11번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 중심부의 온도는 탄소핵이 존재하는 (가)가 헬륨핵이 존재하는 (나)보다 높다.",
+      "answer": "O (참) — 헬륨 핵융합은 수소 핵융합보다 더 높은 온도에서 일어나므로 중심부 온도는 (가) > (나)이다.",
+      "explanation": "(가)는 중심부에서 헬륨 핵융합 반응이 일어나 탄소핵이 형성된 상태이고, (나)는 수소 핵융합 반응이 일어나는 상태이므로 중심부 온도는 (가)가 (나)보다 높다.",
+      "figure": "figures/p078_11.png",
+      "problemId": "csat-11",
+      "tags": [
+        "중심부 온도",
+        "헬륨 핵융합",
+        "수소 핵융합"
+      ]
+    },
+    {
+      "id": "qa-csat-11-4",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "별의 진화와 핵융합 반응",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.78 수능 유형 11번 · 보기 ㄷ(오답)",
+      "question": "[O/X] 별은 (가)에서 (나)로 진화한다.",
+      "answer": "X (거짓) — 별은 (나)에서 (가)로 진화한다.",
+      "explanation": "(나) 단계에서 중심부의 수소가 모두 헬륨으로 바뀐 뒤 헬륨핵이 중력 수축하면서 온도가 약 1억 K 이상으로 올라가면 헬륨 핵융합 반응으로 탄소가 생성되는 (가) 단계로 진화한다.",
+      "figure": "figures/p078_11.png",
+      "problemId": "csat-11",
+      "tags": [
+        "별의 진화 순서",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-12-1",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "성간 물질과 별의 탄생",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.78 수능 유형 12번 · 학생 A(오답)",
+      "question": "[O/X] 성간 물질은 밀도가 작은 곳을 중심으로 모여들면서 성운의 수축이 일어난다.",
+      "answer": "X (거짓) — 밀도가 크고 온도가 낮은 곳(중력이 큰 곳)을 중심으로 모여들면서 수축한다.",
+      "explanation": "성간 물질은 밀도가 커서 중력이 크게 작용하는 곳을 중심으로 모여들면서 중력 수축이 일어난다.",
+      "problemId": "csat-12",
+      "tags": [
+        "성운 수축",
+        "성간 물질",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-12-2",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "성간 물질과 별의 탄생",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.78 수능 유형 12번 · 학생 B(정답)",
+      "question": "[O/X] 성간 물질은 대부분 수소와 헬륨으로 이루어져 있다.",
+      "answer": "O (참) — 성간 물질의 대부분은 우주 초기에 생성된 수소와 헬륨이다.",
+      "explanation": "우주 공간의 성간 물질은 대부분 빅뱅 초기에 생성된 수소와 헬륨 기체로 이루어져 있으며, 소량의 우주 먼지(무거운 원소)를 포함한다.",
+      "problemId": "csat-12",
+      "tags": [
+        "성간 물질",
+        "수소와 헬륨"
+      ]
+    },
+    {
+      "id": "qa-csat-12-3",
+      "page": 78,
+      "section": "csat_76_80",
+      "subtopic": "성간 물질과 별의 탄생",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.78 수능 유형 12번 · 학생 C(오답)",
+      "question": "[O/X] 원시별에서는 핵융합 반응이 일어나면서 새로운 원소가 생성된다.",
+      "answer": "X (거짓) — 원시별에서는 아직 수소 핵융합 반응이 일어나지 않는다.",
+      "explanation": "원시별은 중력 수축으로 중심부 온도가 점차 높아지는 단계이지만, 아직 수소 핵융합 반응이 시작되는 약 1000만 K에 도달하지 못했으므로 핵융합 반응으로 새로운 원소가 생성되지 않는다.",
+      "problemId": "csat-12",
+      "tags": [
+        "원시별",
+        "수소 핵융합",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-13-1",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 형성(맨틀과 핵의 분리)",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.79 수능 유형 13번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 원시 지구 형성 과정 중 맨틀과 핵이 분리되던 시기의 지구 크기는 현재보다 크다.",
+      "answer": "X (거짓) — 이 시기의 지구 크기는 현재보다 작다.",
+      "explanation": "맨틀과 핵이 분리되던 시기 이후에도 남은 미행성체들의 충돌과 결합이 이어졌으므로, 지구의 크기는 이 시기가 현재보다 작았다.",
+      "figure": "figures/p079_13.png",
+      "problemId": "csat-13",
+      "tags": [
+        "원시 지구",
+        "지구 크기",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-13-2",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 형성(맨틀과 핵의 분리)",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.79 수능 유형 13번 · 보기 ㄴ(오답)",
+      "question": "[O/X] 지구 표면의 온도는 맨틀과 핵이 분리된 시기 이후 계속 높아진다.",
+      "answer": "X (거짓) — 미행성체 충돌이 줄어들면서 지표면의 온도는 점차 낮아진다.",
+      "explanation": "마그마 바다 시기에 지표면 온도가 최고에 달했고, 맨틀과 핵이 분리된 시기 이후에는 미행성체 충돌이 줄어들면서 지표면이 식어 원시 지각과 원시 바다가 형성되었다.",
+      "figure": "figures/p079_13.png",
+      "problemId": "csat-13",
+      "tags": [
+        "원시 지구 온도",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-13-3",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 형성(맨틀과 핵의 분리)",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.79 수능 유형 13번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 미행성체의 충돌은 맨틀과 핵이 분리된 시기 이전이 이후보다 잦았다.",
+      "answer": "O (참) — 마그마 바다를 만든 시기 이전의 충돌이 이후보다 훨씬 잦았다.",
+      "explanation": "미행성체 충돌 열로 지표면이 녹아 마그마 바다가 된 뒤 맨틀과 핵이 분리되었으며, 그 이후에는 미행성체 충돌 횟수가 감소하여 지구가 식었다.",
+      "figure": "figures/p079_13.png",
+      "problemId": "csat-13",
+      "tags": [
+        "미행성체 충돌",
+        "마그마 바다"
+      ]
+    },
+    {
+      "id": "qa-csat-13-4",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 형성(맨틀과 핵의 분리)",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.79 수능 유형 13번 · 맨틀과 핵의 분리 원리",
+      "question": "마그마 바다 상태에서 원시 지구의 맨틀과 핵이 분리된 원리는 무엇인가?",
+      "answer": "밀도 차이에 의해 무거운 금속 성분(철, 니켈)은 중심으로 가라앉아 핵을 형성하고, 가벼운 규산염 물질은 떠올라 맨틀을 형성하였다.",
+      "explanation": "지구 전체가 녹아 유동성이 있는 마그마 바다 상태에서 물질의 밀도 차에 따른 층상 구조 분리가 일어났다.",
+      "figure": "figures/p079_13.png",
+      "problemId": "csat-13",
+      "tags": [
+        "맨틀과 핵의 분리",
+        "밀도 차",
+        "해설 핵심"
+      ]
+    },
+    {
+      "id": "qa-csat-14-1",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "태양계의 형성 과정",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.79 수능 유형 14번 · 보기 ㄱ(정답)",
+      "question": "태양계 형성 과정 (가) 성운의 중력 수축, (나) 원시 태양과 미행성체 형성, (다) 원시 행성 형성, (라) 성운 회전에 의한 원반 형성을 시간 순으로 나열하면?",
+      "answer": "(가) → (라) → (나) → (다) 순이다.",
+      "explanation": "태양계 성운이 중력 수축(가)하면서 회전 속도가 빨라져 납작한 원반을 형성(라)하고, 중심부에 원시 태양과 원반에 미행성체가 형성(나)된 뒤 미행성체들이 충돌·결합하여 원시 행성이 형성(다)되었다.",
+      "figure": "figures/p079_14.png",
+      "problemId": "csat-14",
+      "tags": [
+        "태양계 형성 순서",
+        "성운설"
+      ]
+    },
+    {
+      "id": "qa-csat-14-2",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "태양계의 형성 과정",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.79 수능 유형 14번 · 보기 ㄴ(오답)",
+      "question": "[O/X] (가) 단계에서 성운이 수축하면 중심부 온도가 낮아진다.",
+      "answer": "X (거짓) — 중력 수축으로 인해 중심부 온도가 높아진다.",
+      "explanation": "성운이 중력 수축하면 중력 위치 에너지가 열에너지로 전환되므로 중심부의 온도와 밀도가 점차 높아진다.",
+      "figure": "figures/p079_14.png",
+      "problemId": "csat-14",
+      "tags": [
+        "중력 수축",
+        "중심부 온도",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-14-3",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "태양계의 형성 과정",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.79 수능 유형 14번 · 보기 ㄷ(오답)",
+      "question": "[O/X] (나) 단계의 원시 태양에서 수소 핵융합 반응이 일어난다.",
+      "answer": "X (거짓) — 원시 태양은 아직 약 1000만 K에 이르지 못해 수소 핵융합 반응이 일어나지 않는다.",
+      "explanation": "원시 태양은 중력 수축으로 중심부 온도가 상승 중이지만, 수소 핵융합 반응이 시작되는 약 1000만 K에 도달해야 주계열성인 태양이 된다.",
+      "figure": "figures/p079_14.png",
+      "problemId": "csat-14",
+      "tags": [
+        "원시 태양",
+        "수소 핵융합",
+        "1000만 K",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-15-1",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 진화 과정",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.79 수능 유형 15번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 원시 지구에서 마그마 바다가 형성되는 A 과정에서 원시 지구 표면의 온도는 점차 낮아졌다.",
+      "answer": "X (거짓) — A 과정에서 원시 지구 표면의 온도는 점차 높아졌다.",
+      "explanation": "미행성체의 빈번한 충돌 열과 온실 효과 등으로 원시 지구 표면의 온도가 매우 높아져 암석이 녹은 마그마 바다가 형성되었다.",
+      "figure": "figures/p079_15.png",
+      "problemId": "csat-15",
+      "tags": [
+        "마그마 바다",
+        "원시 지구 진화",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-15-2",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 진화 과정",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.79 수능 유형 15번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 마그마 바다에서 맨틀과 핵이 분리되는 B 과정에서 지구 중심부의 밀도는 높아졌다.",
+      "answer": "O (참) — 밀도가 큰 금속 성분(철, 니켈)이 중심으로 가라앉아 핵을 형성했으므로 중심부 밀도가 높아졌다.",
+      "explanation": "B 과정에서 무거운 금속 성분이 지구 중심으로 침강해 핵을 이루고 가벼운 규산염 물질이 위로 떠올라 맨틀을 이루었으므로 지구 중심부의 밀도는 이전보다 높아졌다.",
+      "figure": "figures/p079_15.png",
+      "problemId": "csat-15",
+      "tags": [
+        "맨틀과 핵의 분리",
+        "중심부 밀도"
+      ]
+    },
+    {
+      "id": "qa-csat-15-3",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "원시 지구의 진화 과정",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.79 수능 유형 15번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 원시 지각과 원시 바다가 형성되는 C 과정 이후 지구에 최초의 생명체가 출현하였다.",
+      "answer": "O (참) — 원시 바다가 형성된 이후 바다 속에서 최초의 생명체가 출현하였다.",
+      "explanation": "미행성체 충돌이 줄어 지표면이 식으며 원시 지각이 형성되고, 대기 중 수증기가 비로 내려 원시 바다를 이룬 뒤 원시 바다에서 최초의 생명체가 탄생하였다.",
+      "figure": "figures/p079_15.png",
+      "problemId": "csat-15",
+      "tags": [
+        "원시 바다",
+        "최초의 생명체"
+      ]
+    },
+    {
+      "id": "qa-csat-16-1",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "우주와 지구를 구성하는 원소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.79 수능 유형 16번 · 보기 ㄱ(정답)",
+      "question": "원소 질량비 그래프 (가)(㉠ 74%, 헬륨 24%)와 (나)(철 35%, ㉡ 30%, 규소 15%, 마그네슘 13%) 중 우주를 구성하는 주요 원소의 질량비는 어느 것인가?",
+      "answer": "(가)가 우주, (나)가 지구를 구성하는 주요 원소의 질량비이다.",
+      "explanation": "(가)는 수소(74%)와 헬륨(24%) 2가지 원소가 약 98%를 차지하므로 우주 전체의 원소 질량비이고, (나)는 철·산소·규소·마그네슘이 주성분이므로 지구의 원소 질량비이다.",
+      "figure": "figures/p079_16.png",
+      "problemId": "csat-16",
+      "tags": [
+        "우주 구성 원소",
+        "지구 구성 원소"
+      ]
+    },
+    {
+      "id": "qa-csat-16-2",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "우주와 지구를 구성하는 원소",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.79 수능 유형 16번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 우주를 구성하는 원소 중 74%를 차지하는 ㉠은 대부분 우주 초기에 만들어졌다.",
+      "answer": "O (참) — ㉠은 수소이며, 대부분 빅뱅 우주 초기에 생성되었다.",
+      "explanation": "우주에서 가장 많은 원소인 수소(㉠, 약 74%)와 헬륨(약 24%)은 대부분 빅뱅 초기 우주에서 생성되었다.",
+      "figure": "figures/p079_16.png",
+      "problemId": "csat-16",
+      "tags": [
+        "수소",
+        "초기 우주 원소"
+      ]
+    },
+    {
+      "id": "qa-csat-16-3",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "우주와 지구를 구성하는 원소",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.79 수능 유형 16번 · 보기 ㄷ(오답)",
+      "question": "[O/X] 지구를 구성하는 원소 중 두 번째로 많은 ㉡(30%)은 대부분 초신성 폭발 과정에서 만들어졌다.",
+      "answer": "X (거짓) — ㉡은 산소(O)이며, 대부분 별의 내부에서 핵융합 반응으로 만들어진다.",
+      "explanation": "지구 전체 질량비 순위는 철(35%) > 산소(30%) > 규소(15%) > 마그네슘(13%) 순이다. 산소는 철보다 가벼운 원소이므로 초신성 폭발이 아니라 별 내부의 핵융합 반응으로 생성된다.",
+      "figure": "figures/p079_16.png",
+      "problemId": "csat-16",
+      "tags": [
+        "산소",
+        "별 내부 핵융합",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-16-4",
+      "page": 79,
+      "section": "csat_76_80",
+      "subtopic": "우주와 지구를 구성하는 원소",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.79 수능 유형 16번 · 지구 전체 vs 지각 원소 질량비",
+      "question": "지구 전체를 구성하는 주요 원소의 질량비 상위 4가지를 많은 순서대로 나열하면?",
+      "answer": "철(Fe, 약 35%) > 산소(O, 약 30%) > 규소(Si, 약 15%) > 마그네슘(Mg, 약 13%) 순이다.",
+      "explanation": "지구 중심핵에 철이 집중되어 있어 지구 전체에서는 철이 1위(35%), 산소가 2위(30%)이다. (참고: 지각에서는 산소 > 규소 순이다.)",
+      "figure": "figures/p079_16.png",
+      "problemId": "csat-16",
+      "tags": [
+        "지구 구성 원소",
+        "철",
+        "산소",
+        "해설 핵심"
+      ]
+    },
+    {
+      "id": "qa-csat-17-1",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.80 수능 유형 17번 · 주기율표 원소 A~G 판별",
+      "question": "주기율표의 위치로 볼 때 임의의 원소 A~G는 각각 어떤 원소인가?",
+      "answer": "A: 수소(H), B: 리튬(Li), C: 탄소(C), D: 플루오린(F), E: 네온(Ne), F: 나트륨(Na), G: 염소(Cl)이다.",
+      "explanation": "1주기 1족 A(H), 2주기 1족 B(Li)·14족 C(C)·17족 D(F)·18족 E(Ne), 3주기 1족 F(Na)·17족 G(Cl)이다.",
+      "figure": "figures/p080_17.png",
+      "problemId": "csat-17",
+      "tags": [
+        "주기율표",
+        "원소 판별"
+      ]
+    },
+    {
+      "id": "qa-csat-17-2",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.80 수능 유형 17번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 주기율표 1족에 위치한 A(H), B(Li), F(Na)는 모두 물과 반응하여 수소 기체를 발생한다.",
+      "answer": "X (거짓) — B(Li)와 F(Na)만 알칼리 금속으로 물과 반응하며, A(수소)는 제외된다.",
+      "explanation": "1족 원소 중 수소를 제외한 리튬(B), 나트륨(F) 등이 알칼리 금속이다. A는 1주기 1족 비금속 원소인 수소(H)이므로 알칼리 금속의 성질을 나타내지 않는다.",
+      "figure": "figures/p080_17.png",
+      "problemId": "csat-17",
+      "tags": [
+        "1족 원소",
+        "알칼리 금속",
+        "수소 예외",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-17-3",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 17번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 화합물 FD(NaF)에서 각 입자는 모두 E(Ne)와 같은 전자 배치를 이룬다.",
+      "answer": "O (참) — Na⁺과 F⁻ 모두 전자 수가 10개로 Ne(E)과 같은 전자 배치를 이룬다.",
+      "explanation": "FD(NaF)는 금속 원소 Na와 비금속 원소 F가 결합한 이온 결합 물질로, Na는 전자 1개를 잃어 Na⁺, F는 전자 1개를 얻어 F⁻이 되며 두 이온 모두 2주기 18족 원소인 E(Ne)와 같은 전자 배치를 이룬다.",
+      "figure": "figures/p080_17.png",
+      "problemId": "csat-17",
+      "tags": [
+        "이온 결합",
+        "옥텟 규칙",
+        "전자 배치"
+      ]
+    },
+    {
+      "id": "qa-csat-17-4",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 화학 결합",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 17번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 화합물 CG₄(CCl₄)에서 공유 전자쌍 수는 4이다.",
+      "answer": "O (참) — 중심 원자 C(원자가 전자 4개)가 4개의 Cl 원자와 각각 단일 결합을 형성해 공유 전자쌍 수는 4이다.",
+      "explanation": "C(탄소)는 원자가 전자 수가 4이고, G(염소)는 원자가 전자 수가 7이므로 C 원자 1개와 Cl 원자 4개가 각각 전자쌍 1개씩을 공유하여 CG₄(CCl₄) 분자를 이루며 공유 전자쌍 수는 총 4이다.",
+      "figure": "figures/p080_17.png",
+      "problemId": "csat-17",
+      "tags": [
+        "공유 결합",
+        "공유 전자쌍 수",
+        "CCl4"
+      ]
+    },
+    {
+      "id": "qa-csat-18-1",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 지각·생존 물질",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.80 수능 유형 18번 · 주기율표 원소 A~E 판별",
+      "question": "주기율표 2·3주기 일부에 표시된 원소 A~E는 각각 어떤 원소인가?",
+      "answer": "A: 탄소(C), B: 산소(O), C: 플루오린(F), D: 나트륨(Na), E: 염소(Cl)이다.",
+      "explanation": "2주기 14족 A(C), 16족 B(O), 17족 C(F), 3주기 1족 D(Na), 17족 E(Cl)이다.",
+      "figure": "figures/p080_18.png",
+      "problemId": "csat-18",
+      "tags": [
+        "주기율표",
+        "원소 판별"
+      ]
+    },
+    {
+      "id": "qa-csat-18-2",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 지각·생존 물질",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.80 수능 유형 18번 · 보기 ㄱ(오답)",
+      "question": "[O/X] 지각을 구성하는 광물은 A(C)-B(O) 사면체를 기본 골격으로 하여 이루어진다.",
+      "answer": "X (거짓) — 규산염 광물은 규소(Si)-산소(O) 사면체를 기본 골격으로 한다.",
+      "explanation": "A는 2주기 14족인 탄소(C)이고 B는 산소(O)이다. 지각을 구성하는 규산염 광물은 3주기 14족인 규소(Si)와 산소(O)가 결합한 Si-O 사면체를 기본 골격으로 이루어진다.",
+      "figure": "figures/p080_18.png",
+      "problemId": "csat-18",
+      "tags": [
+        "규산염 사면체",
+        "탄소 vs 규소",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-18-3",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 지각·생존 물질",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 18번 · 보기 ㄴ(정답)",
+      "question": "[O/X] C(F)와 E(Cl)는 원자가 전자 수가 같다.",
+      "answer": "O (참) — 모두 17족(할로젠) 원소이므로 원자가 전자 수가 7로 같다.",
+      "explanation": "같은 족 원소는 원자가 전자 수가 같다. C(F)와 E(Cl)는 모두 17족 원소이므로 원자가 전자 수가 7로 같다.",
+      "figure": "figures/p080_18.png",
+      "problemId": "csat-18",
+      "tags": [
+        "17족 원소",
+        "할로젠",
+        "원자가 전자 수"
+      ]
+    },
+    {
+      "id": "qa-csat-18-4",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "주기율표와 지각·생존 물질",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 18번 · 보기 ㄷ(정답)",
+      "question": "[O/X] DE(NaCl)는 인류의 생존에 중요한 이온 결합 물질이다.",
+      "answer": "O (참) — DE는 염화 나트륨(NaCl)으로 금속과 비금속의 이온 결합 물질이며 생명 유지에 필수적이다.",
+      "explanation": "D(Na)는 금속 원소, E(Cl)는 비금속 원소로 결합한 DE는 염화 나트륨(NaCl, 소금의 주성분)이며 인류 생존에 중요한 이온 결합 물질이다.",
+      "figure": "figures/p080_18.png",
+      "problemId": "csat-18",
+      "tags": [
+        "염화 나트륨",
+        "이온 결합 물질"
+      ]
+    },
+    {
+      "id": "qa-csat-19-1",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "알칼리 금속의 성질 실험",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 19번 · 보기 ㄱ(정답)",
+      "question": "[O/X] 리튬과 나트륨을 칼로 자르고 단면의 변화를 관찰하는 과정 (가)에서는 공기 중의 산소와의 반응을 확인할 수 있다.",
+      "answer": "O (참) — 알칼리 금속이 공기 중 산소와 빠르게 반응하여 단면의 은백색 광택이 사라지는 것을 확인할 수 있다.",
+      "explanation": "알칼리 금속은 무른 금속이어서 칼로 쉽게 잘리며, 잘린 단면이 공기 중의 산소와 빠르게 반응하여 산화물을 만들므로 광택이 금방 사라진다.",
+      "problemId": "csat-19",
+      "tags": [
+        "알칼리 금속",
+        "산소와 반응",
+        "단면 광택"
+      ]
+    },
+    {
+      "id": "qa-csat-19-2",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "알칼리 금속의 성질 실험",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.80 수능 유형 19번 · 보기 ㄴ(오답)",
+      "question": "[O/X] 물이 들어 있는 수조에 리튬과 나트륨 조각을 넣고 반응을 관찰하는 과정 (나)만으로도 발생하는 기체의 종류를 확인할 수 있다.",
+      "answer": "X (거짓) — 기체가 발생한다는 사실과 반응성 크기는 알 수 있지만, 기체의 종류(수소)는 확인할 수 없다.",
+      "explanation": "(나)에서는 물과 격렬히 반응하여 기체가 발생하는 것과 나트륨이 리튬보다 더 격렬히 반응함을 관찰할 수 있다. 발생한 기체가 수소인지 확인하려면 기체를 모아 성냥불을 대어 보는 등 기체의 성질 확인 실험을 추가로 해야 한다.",
+      "problemId": "csat-19",
+      "tags": [
+        "알칼리 금속 실험",
+        "기체 확인",
+        "오답 교정"
+      ]
+    },
+    {
+      "id": "qa-csat-19-3",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "알칼리 금속의 성질 실험",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 19번 · 보기 ㄷ(정답)",
+      "question": "[O/X] 물과의 반응이 끝난 수조에 페놀프탈레인 용액을 떨어뜨려 색 변화를 확인하는 (다)에서는 수용액이 염기성인지를 확인할 수 있다.",
+      "answer": "O (참) — 페놀프탈레인 용액이 붉게 변하므로 수용액이 염기성임을 확인할 수 있다.",
+      "explanation": "알칼리 금속이 물과 반응하면 수산화 이온(OH⁻)이 생성되어 수용액이 염기성을 띠며, 페놀프탈레인 용액은 염기성 용액에서 붉은색으로 변한다.",
+      "problemId": "csat-19",
+      "tags": [
+        "페놀프탈레인",
+        "염기성",
+        "알칼리 금속"
+      ]
+    },
+    {
+      "id": "qa-csat-19-4",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "알칼리 금속의 성질 실험",
+      "sourceType": "해설 핵심",
+      "sourceLabel": "p.80 수능 유형 19번 · 리튬과 나트륨의 반응성 비교",
+      "question": "알칼리 금속인 리튬(Li)과 나트륨(Na) 중 공기 중 산소 및 물과의 반응성이 더 큰 것은 어느 것이며 그 이유는?",
+      "answer": "나트륨(Na)이 리튬(Li)보다 반응성이 크다(원자 번호가 클수록 전자 1개를 잃기 쉬워짐).",
+      "explanation": "같은 1족 알칼리 금속에서는 원자 번호가 클수록(전자 껍질 수가 많을수록) 원자가 전자를 잃고 양이온이 되기 쉬우므로 Li < Na < K 순으로 반응성이 크다.",
+      "problemId": "csat-19",
+      "tags": [
+        "알칼리 금속 반응성",
+        "리튬",
+        "나트륨",
+        "해설 핵심"
+      ]
+    },
+    {
+      "id": "qa-csat-20-1",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "원자의 전자 배치와 이온",
+      "sourceType": "문제 보기/발문",
+      "sourceLabel": "p.80 수능 유형 20번 · 전자 배치 모형 W~Z 판별",
+      "question": "전자 배치 모형으로 나타낸 원자 W(2-6), X(2-8-1), Y(2-8-2), Z(2-8-7)는 각각 어떤 원소인가?",
+      "answer": "W: 산소(O, 2주기 16족), X: 나트륨(Na, 3주기 1족), Y: 마그네슘(Mg, 3주기 2족), Z: 염소(Cl, 3주기 17족)이다.",
+      "explanation": "전자 껍질 수가 주기, 가장 바깥 껍질의 전자 수가 원자가 전자 수(족의 일의 자리)를 결정한다. W(전자 8개, O), X(11개, Na), Y(12개, Mg), Z(17개, Cl)이다.",
+      "figure": "figures/p080_20.png",
+      "problemId": "csat-20",
+      "tags": [
+        "전자 배치 모형",
+        "주기",
+        "족"
+      ]
+    },
+    {
+      "id": "qa-csat-20-2",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "원자의 전자 배치와 이온",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 20번 · 보기 ㄱ(정답)",
+      "question": "[O/X] W(O), X(Na), Y(Mg), Z(Cl) 중 금속 원소는 2가지이다.",
+      "answer": "O (참) — X(Na)와 Y(Mg) 2가지가 금속 원소이다.",
+      "explanation": "1족 원소인 X(나트륨)와 2족 원소인 Y(마그네슘)는 금속 원소이고, 16족 W(산소)와 17족 Z(염소)는 비금속 원소이다.",
+      "figure": "figures/p080_20.png",
+      "problemId": "csat-20",
+      "tags": [
+        "금속 원소",
+        "비금속 원소"
+      ]
+    },
+    {
+      "id": "qa-csat-20-3",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "원자의 전자 배치와 이온",
+      "sourceType": "옳은 선지",
+      "sourceLabel": "p.80 수능 유형 20번 · 보기 ㄴ(정답)",
+      "question": "[O/X] 원자가 전자 수는 Z(Cl) > W(O)이다.",
+      "answer": "O (참) — Z(Cl)의 원자가 전자 수는 7, W(O)의 원자가 전자 수는 6이므로 Z > W이다.",
+      "explanation": "가장 바깥 전자 껍질에 들어 있는 전자 수(원자가 전자 수)는 W(O)가 6개, Z(Cl)가 7개이므로 Z > W이다.",
+      "figure": "figures/p080_20.png",
+      "problemId": "csat-20",
+      "tags": [
+        "원자가 전자 수",
+        "산소",
+        "염소"
+      ]
+    },
+    {
+      "id": "qa-csat-20-4",
+      "page": 80,
+      "section": "csat_76_80",
+      "subtopic": "원자의 전자 배치와 이온",
+      "sourceType": "틀린 선지",
+      "sourceLabel": "p.80 수능 유형 20번 · 보기 ㄷ(오답)",
+      "question": "[O/X] X⁺(Na⁺)과 Z⁻(Cl⁻)의 전자 배치는 같다.",
+      "answer": "X (거짓) — X⁺은 Ne(전자 10개), Z⁻은 Ar(전자 18개)과 같은 전자 배치를 이뤄 서로 다르다.",
+      "explanation": "X⁺(Na⁺)은 3주기 1족 원소가 전자 1개를 잃어 2주기 18족인 네온(Ne, 2-8)과 같은 전자 배치를 이루고, Z⁻(Cl⁻)은 3주기 17족 원소가 전자 1개를 얻어 3주기 18족인 아르곤(Ar, 2-8-8)과 같은 전자 배치를 이룬다.",
+      "figure": "figures/p080_20.png",
+      "problemId": "csat-20",
+      "tags": [
+        "이온의 전자 배치",
+        "네온",
+        "아르곤",
+        "오답 교정"
+      ]
+    }
+  ]
+}
