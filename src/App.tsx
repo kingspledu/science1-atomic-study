@@ -13,10 +13,12 @@ import { AtomicQAMode } from './components/AtomicQAMode';
 import { ProblemMode } from './components/ProblemMode';
 import { ReviewVault } from './components/ReviewVault';
 import type { ReviewTab } from './components/ReviewVault';
+import { ProjectDocs } from './components/ProjectDocs';
 import {
   AlertCircle,
   Atom,
   BookOpen,
+  BookText,
   Download,
   FileQuestion,
   LayoutDashboard,
@@ -25,7 +27,7 @@ import {
   X,
 } from 'lucide-react';
 
-type MainTab = 'dashboard' | 'qa' | 'problems' | 'review';
+type MainTab = 'dashboard' | 'qa' | 'problems' | 'review' | 'docs';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<MainTab>('qa');
@@ -187,6 +189,17 @@ export function App() {
                 </span>
               )}
             </button>
+            <button
+              onClick={() => setActiveTab('docs')}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+                activeTab === 'docs'
+                  ? 'bg-white text-indigo-700 shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <BookText className="w-3.5 h-3.5" />
+              문서·리소스
+            </button>
           </nav>
 
           {/* Quick Page Search + Backup / Restore Actions */}
@@ -263,7 +276,8 @@ export function App() {
               ['dashboard', '홈', <LayoutDashboard className="w-4 h-4" key="d" />],
               ['qa', 'Q&A', <BookOpen className="w-4 h-4" key="q" />],
               ['problems', '문제', <FileQuestion className="w-4 h-4" key="p" />],
-              ['review', `오답함(${totalWeakCount})`, <AlertCircle className="w-4 h-4" key="r" />],
+              ['review', `오답(${totalWeakCount})`, <AlertCircle className="w-4 h-4" key="r" />],
+              ['docs', '문서', <BookText className="w-4 h-4" key="m" />],
             ] as const
           ).map(([id, label, icon]) => (
             <button
@@ -360,6 +374,8 @@ export function App() {
             }}
           />
         )}
+
+        {activeTab === 'docs' && <ProjectDocs qas={ALL_QAS} problems={ALL_PROBLEMS} />}
       </main>
 
       {/* Footer */}
