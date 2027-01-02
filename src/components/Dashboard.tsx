@@ -23,7 +23,6 @@ interface DashboardProps {
   problems: ProblemItem[];
   progress: StudyProgress;
   onStartSectionQA: (section: SectionId | 'all') => void;
-  onStartSectionProblems: (section: SectionId | 'all') => void;
   onOpenReview: (tab: 'wrong_qa' | 'weak_qa' | 'retry_qa' | 'wrong_prob' | 'weak_prob') => void;
 }
 
@@ -34,7 +33,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
   problems,
   progress,
   onStartSectionQA,
-  onStartSectionProblems,
   onOpenReview,
 }) => {
   const totalQAs = qas.length;
@@ -74,14 +72,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               className="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-indigo-700 shadow-sm hover:bg-indigo-50 transition cursor-pointer"
             >
               <BookOpen className="w-4 h-4" />
-              최소단위 Q&A 시작
-            </button>
-            <button
-              onClick={() => onStartSectionProblems('all')}
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-900/40 border border-white/25 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-900/60 transition cursor-pointer"
-            >
-              <FileQuestion className="w-4 h-4" />
-              원문 문제 풀이 ({problems.length})
+              페이지별 통합 학습 시작
             </button>
           </div>
         </div>
@@ -260,16 +251,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
                             onClick={() => onStartSectionQA(secId)}
                             className="flex-1 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition cursor-pointer"
                           >
-                            Q&A 학습
+                            페이지별 통합 학습 시작
                           </button>
-                          {secProbs.length > 0 && (
-                            <button
-                              onClick={() => onStartSectionProblems(secId)}
-                              className="flex-1 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition cursor-pointer"
-                            >
-                              원문 문제 ({secProbs.length})
-                            </button>
-                          )}
                         </div>
                       </div>
                     </div>

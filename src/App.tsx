@@ -9,8 +9,7 @@ import {
   saveProgress,
 } from './utils/storage';
 import { Dashboard } from './components/Dashboard';
-import { AtomicQAMode } from './components/AtomicQAMode';
-import { ProblemMode } from './components/ProblemMode';
+import { PageStudyMode } from './components/PageStudyMode';
 import { ReviewVault } from './components/ReviewVault';
 import type { ReviewTab } from './components/ReviewVault';
 import { ProjectDocs } from './components/ProjectDocs';
@@ -20,29 +19,27 @@ import {
   BookOpen,
   BookText,
   Download,
-  FileQuestion,
   LayoutDashboard,
   Trash2,
   Upload,
   X,
 } from 'lucide-react';
 
-type MainTab = 'dashboard' | 'qa' | 'problems' | 'review' | 'docs';
+type MainTab = 'dashboard' | 'study' | 'review' | 'docs';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState<MainTab>('qa');
+  const [activeTab, setActiveTab] = useState<MainTab>('study');
   const [progress, setProgress] = useState<StudyProgress>(() => loadProgress());
 
-  const [qaInitialSection, setQaInitialSection] = useState<SectionId | 'all'>('all');
-  const [qaInitialStatus, setQaInitialStatus] = useState<
+  const [studyPage, setStudyPage] = useState<number | 'all'>(8);
+  const [studySection, setStudySection] = useState<SectionId | 'all'>('all');
+  const [studyStatusFilter, setStudyStatusFilter] = useState<
     'all' | 'unstudied' | 'weak_all' | MasteryStatus
   >('all');
-  const [qaInitialPage, setQaInitialPage] = useState<number | 'all'>(8);
-  const [headerPageInput, setHeaderPageInput] = useState('');
-  const [probInitialSection, setProbInitialSection] = useState<SectionId | 'all'>('all');
   const [focusedProblemId, setFocusedProblemId] = useState<string | null>(null);
   const [reviewInitialTab, setReviewInitialTab] = useState<ReviewTab>('wrong_qa');
 
+  const [headerPageInput, setHeaderPageInput] = useState('');
   const [previewImg, setPreviewImg] = useState<{ src: string; caption?: string } | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -108,6 +105,31 @@ export function App() {
     }
   };
 
+  const handleOpenSection = (sec: SectionId | 'all') => {
+    setFocusedProblemId(null);
+    setStudyStatusFilter('all');
+    if (sec === 'all') {
+      setStudySection('all');
+      setStudyPage(8);
+    } else {
+      setStudySection(sec);
+      const firstP = ALL_QAS.find((q) => q.section === sec)?.page ?? 8;
+      setStudyPage(firstP);
+    }
+    setActiveTab('study');
+  };
+
+  const handleJumpToProblem = (pid: string) => {
+    const prob = ALL_PROBLEMS.find((p) => p.id === pid);
+    if (prob) {
+      setStudyPage(prob.page);
+      setStudySection('all');
+      setStudyStatusFilter('all');
+      setFocusedProblemId(pid);
+      setActiveTab('study');
+    }
+  };
+
   const totalWeakCount =
     ALL_QAS.filter((q) => ['weak', 'wrong', 'retry'].includes(progress.qaStatus[q.id] || 'none'))
       .length +
@@ -130,12 +152,12 @@ export function App() {
                 통합과학1 최소단위 Q&A
               </div>
               <div className="text-[11px] text-slate-500 font-medium">
-                EBS 개념완성 통합과학1 전 범위 (8~184쪽)
+                페이지별 교재 순서 통합 학습 (전 범위 8~184쪽)
               </div>
             </div>
           </button>
 
-          {/* Desktop Nav */}
+          {/* Desktop Nav (4 Unified Tabs) */}
           <nav className="hidden md:flex items-center gap-1 bg-slate-100 p-1 rounded-xl">
             <button
               onClick={() => setActiveTab('dashboard')}
@@ -150,28 +172,17 @@ export function App() {
             </button>
             <button
               onClick={() => {
-                setQaInitialStatus('all');
-                setActiveTab('qa');
+                setStudyStatusFilter('all');
+                setActiveTab('study');
               }}
               className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
-                activeTab === 'qa'
+                activeTab === 'study'
                   ? 'bg-white text-indigo-700 shadow-xs'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               <BookOpen className="w-3.5 h-3.5" />
-              페이지별 Q&A ({ALL_QAS.length})
-            </button>
-            <button
-              onClick={() => setActiveTab('problems')}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
-                activeTab === 'problems'
-                  ? 'bg-white text-indigo-700 shadow-xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <FileQuestion className="w-3.5 h-3.5" />
-              원문 문제 ({ALL_PROBLEMS.length})
+              페이지별 학습 ({ALL_QAS.length.toLocaleString()} Q&A · {ALL_PROBLEMS.length}문항)
             </button>
             <button
               onClick={() => setActiveTab('review')}
@@ -202,20 +213,21 @@ export function App() {
             </button>
           </nav>
 
-          {/* Quick Page Search + Backup / Restore Actions */}
+          {/* Quick Page Search + Backup / Restore */}
           <div className="flex items-center gap-1.5">
             <form
               onSubmit={(e) => {
                 e.preventDefault();
                 const num = Number(headerPageInput.trim());
-                if (num >= 8 && num <= 184) {
-                  setQaInitialSection('all');
-                  setQaInitialStatus('all');
-                  setQaInitialPage(num);
-                  setActiveTab('qa');
+                if (num >= 8 && num <= 184 && ![46, 47, 114, 115].includes(num)) {
+                  setStudySection('all');
+                  setStudyStatusFilter('all');
+                  setFocusedProblemId(null);
+                  setStudyPage(num);
+                  setActiveTab('study');
                   setHeaderPageInput('');
                 } else {
-                  alert('8~184 사이의 페이지 번호를 입력해 주세요.');
+                  alert('8~184 사이의 본문 페이지 번호를 입력해 주세요. (단원 표지 46·47·114·115쪽 제외)');
                 }
               }}
               className="hidden sm:flex items-center gap-1 mr-1"
@@ -227,7 +239,7 @@ export function App() {
                 value={headerPageInput}
                 onChange={(e) => setHeaderPageInput(e.target.value)}
                 placeholder="쪽(8~184)"
-                className="w-24 rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5 text-xs font-semibold text-slate-700 focus:bg-white focus:border-indigo-400 focus:outline-none"
+                className="w-22 rounded-lg border border-slate-200 bg-slate-50 px-2 py-1.5 text-xs font-semibold text-slate-700 focus:bg-white focus:border-indigo-400 focus:outline-none"
               />
               <button
                 type="submit"
@@ -242,7 +254,7 @@ export function App() {
               className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
             >
               <Download className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">백업</span>
+              <span className="hidden lg:inline">백업</span>
             </button>
             <button
               onClick={() => fileInputRef.current?.click()}
@@ -250,7 +262,7 @@ export function App() {
               className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
             >
               <Upload className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">복원</span>
+              <span className="hidden lg:inline">복원</span>
             </button>
             <button
               onClick={handleResetProgress}
@@ -274,8 +286,7 @@ export function App() {
           {(
             [
               ['dashboard', '홈', <LayoutDashboard className="w-4 h-4" key="d" />],
-              ['qa', 'Q&A', <BookOpen className="w-4 h-4" key="q" />],
-              ['problems', '문제', <FileQuestion className="w-4 h-4" key="p" />],
+              ['study', '페이지 학습', <BookOpen className="w-4 h-4" key="s" />],
               ['review', `오답(${totalWeakCount})`, <AlertCircle className="w-4 h-4" key="r" />],
               ['docs', '문서', <BookText className="w-4 h-4" key="m" />],
             ] as const
@@ -301,16 +312,7 @@ export function App() {
             qas={ALL_QAS}
             problems={ALL_PROBLEMS}
             progress={progress}
-            onStartSectionQA={(sec) => {
-              setQaInitialSection(sec);
-              setQaInitialStatus('all');
-              setActiveTab('qa');
-            }}
-            onStartSectionProblems={(sec) => {
-              setProbInitialSection(sec);
-              setFocusedProblemId(null);
-              setActiveTab('problems');
-            }}
+            onStartSectionQA={handleOpenSection}
             onOpenReview={(tab) => {
               setReviewInitialTab(tab);
               setActiveTab('review');
@@ -318,37 +320,20 @@ export function App() {
           />
         )}
 
-        {activeTab === 'qa' && (
-          <AtomicQAMode
+        {activeTab === 'study' && (
+          <PageStudyMode
             qas={ALL_QAS}
             problems={ALL_PROBLEMS}
             progress={progress}
-            initialSection={qaInitialSection}
-            initialStatusFilter={qaInitialStatus}
-            initialPage={qaInitialPage}
-            onUpdateStatus={handleUpdateQaStatus}
-            onUpdateNote={handleUpdateQaNote}
-            onToggleProblemWrong={handleToggleProblemWrong}
-            onToggleProblemWeak={handleToggleProblemWeak}
-            onJumpToProblem={(pid) => {
-              setFocusedProblemId(pid);
-              setActiveTab('problems');
-            }}
-            onPreviewImage={(src, caption) => setPreviewImg({ src, caption })}
-          />
-        )}
-
-        {activeTab === 'problems' && (
-          <ProblemMode
-            problems={ALL_PROBLEMS}
-            qas={ALL_QAS}
-            progress={progress}
-            initialSection={probInitialSection}
+            initialPage={studyPage}
+            initialSection={studySection}
+            initialStatusFilter={studyStatusFilter}
             focusedProblemId={focusedProblemId}
+            onUpdateQaStatus={handleUpdateQaStatus}
+            onUpdateQaNote={handleUpdateQaNote}
             onToggleProblemWrong={handleToggleProblemWrong}
             onToggleProblemWeak={handleToggleProblemWeak}
             onUpdateProblemNote={handleUpdateProblemNote}
-            onUpdateQaStatus={handleUpdateQaStatus}
             onPreviewImage={(src, caption) => setPreviewImg({ src, caption })}
             onClearFocusedProblem={() => setFocusedProblemId(null)}
           />
@@ -364,14 +349,12 @@ export function App() {
             onToggleProblemWrong={handleToggleProblemWrong}
             onToggleProblemWeak={handleToggleProblemWeak}
             onStartWeakQACards={(filter) => {
-              setQaInitialSection('all');
-              setQaInitialStatus(filter);
-              setActiveTab('qa');
+              setStudySection('all');
+              setStudyStatusFilter(filter);
+              setStudyPage('all');
+              setActiveTab('study');
             }}
-            onJumpToProblem={(pid) => {
-              setFocusedProblemId(pid);
-              setActiveTab('problems');
-            }}
+            onJumpToProblem={handleJumpToProblem}
           />
         )}
 
@@ -380,7 +363,7 @@ export function App() {
 
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-400">
-        통합과학1 최소단위 Q&A 학습 시스템 · 모든 학습 기록은 브라우저에 자동 저장됩니다.
+        통합과학1 최소단위 Q&A 학습 시스템 (페이지별 교재 순서 통합 뷰) · 모든 학습 기록은 브라우저에 자동 저장됩니다.
       </footer>
 
       {/* Image Preview Lightbox */}

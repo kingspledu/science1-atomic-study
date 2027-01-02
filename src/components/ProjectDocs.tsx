@@ -127,8 +127,14 @@ export const ProjectDocs: React.FC<ProjectDocsProps> = ({ qas, problems }) => {
       icon: <FolderGit2 className="w-4 h-4 text-slate-700" />,
     },
     {
-      title: 'src/data/ (12개 JSON 청크 원본)',
-      desc: '단원별로 분할된 전체 JSON 데이터셋 및 통합 로더(index.ts)',
+      title: 'src/components/PageStudyMode.tsx',
+      desc: '페이지별 교재 순서 통합 학습 뷰 (개념→용어·어원→문항+내장 Q&A, 접힘 없음)',
+      href: `${REPO_URL}/blob/main/src/components/PageStudyMode.tsx`,
+      icon: <BookText className="w-4 h-4 text-indigo-600" />,
+    },
+    {
+      title: 'src/data/ (15개 JSON 청크 원본)',
+      desc: '단원별 12개 본문·문제 청크 + 3개 핵심 용어·어원 심화 청크 및 통합 로더(index.ts)',
       href: `${REPO_URL}/tree/main/src/data`,
       icon: <Database className="w-4 h-4 text-teal-600" />,
     },

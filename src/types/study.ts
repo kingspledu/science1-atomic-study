@@ -29,7 +29,8 @@ export type SourceType =
   | '문제 보기/발문'
   | '옳은 선지'
   | '틀린 선지'
-  | '해설 핵심';
+  | '해설 핵심'
+  | '용어·어원·원리';
 
 export interface AtomicQA {
   id: string;
@@ -265,6 +266,8 @@ export const SECTION_ORDER: SectionId[] = [
   'u3_life_154_173',
   'u3_summary_174_184',
 ];
+
+export const UNIT_ORDER: UnitId[] = ['unit1', 'unit2', 'unit3'];
 
 export function getUnitByPage(page: number): UnitId {
   if (page <= 45) return 'unit1';
