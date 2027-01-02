@@ -29,8 +29,7 @@ export type SourceType =
   | '문제 보기/발문'
   | '옳은 선지'
   | '틀린 선지'
-  | '해설 핵심'
-  | '용어·어원·원리';
+  | '해설 핵심';
 
 export interface AtomicQA {
   id: string;

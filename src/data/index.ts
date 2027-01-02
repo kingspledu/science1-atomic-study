@@ -11,9 +11,6 @@ import chunk05 from './chunk05_u3_earth.json';
 import chunk06 from './chunk06_u3_mech.json';
 import chunk07 from './chunk07_u3_life.json';
 import chunk08 from './chunk08_u3_summary.json';
-import chunk09 from './chunk09_u1_etymology.json';
-import chunk10 from './chunk10_u2_etymology.json';
-import chunk11 from './chunk11_u3_etymology.json';
 
 interface DataChunk {
   qas: AtomicQA[];
@@ -33,9 +30,6 @@ const chunks: DataChunk[] = [
   chunk06 as unknown as DataChunk,
   chunk07 as unknown as DataChunk,
   chunk08 as unknown as DataChunk,
-  chunk09 as unknown as DataChunk,
-  chunk10 as unknown as DataChunk,
-  chunk11 as unknown as DataChunk,
 ];
 
 export function naturalIdCompare(a: string, b: string): number {

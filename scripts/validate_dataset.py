@@ -41,7 +41,6 @@ VALID_SOURCE_TYPES = {
     "옳은 선지",
     "틀린 선지",
     "해설 핵심",
-    "용어·어원·원리",
 }
 
 
@@ -107,6 +106,8 @@ def main() -> int:
     figs = glob.glob(os.path.join(PUBLIC_DIR, "figures", "*.png"))
     src_counts = Counter(q["sourceType"] for q in all_qas)
     easy_tip_count = sum(1 for q in all_qas if "💡" in (q.get("explanation") or ""))
+    etym_tip_count = sum(1 for q in all_qas if "📖 [용어·어원 정리]" in (q.get("explanation") or ""))
+    sci_tip_count = sum(1 for q in all_qas if "👤 [과학자 소개]" in (q.get("explanation") or ""))
 
     print("=== 통합과학1 데이터셋 무결성 검증 결과 ===")
     print(f"- 청크 파일 수: {len(files)}개")
@@ -115,6 +116,8 @@ def main() -> int:
     print(f"- 커버 페이지: {len(pages)}쪽 (누락: {len(missing_pages)}쪽)")
     print(f"- 추출 그림 파일: {len(figs)}개")
     print(f"- 💡 쉬운 설명 포함 카드: {easy_tip_count}개 ({easy_tip_count * 100 / max(1, len(all_qas)):.1f}%)")
+    print(f"- 📖 용어·어원 정리 포함 카드: {etym_tip_count}개 ({etym_tip_count * 100 / max(1, len(all_qas)):.1f}%)")
+    print(f"- 👤 과학자 소개 포함 카드: {sci_tip_count}개 ({sci_tip_count * 100 / max(1, len(all_qas)):.1f}%)")
     print("- 출처 유형별 분포:")
     for k, v in src_counts.most_common():
         print(f"    * {k}: {v}개")

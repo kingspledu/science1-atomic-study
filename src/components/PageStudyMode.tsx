@@ -28,7 +28,6 @@ import {
   HelpCircle,
   RotateCcw,
   Search,
-  Sparkles,
   Star,
   StickyNote,
   XCircle,
@@ -52,7 +51,7 @@ interface PageStudyModeProps {
   onClearFocusedProblem: () => void;
 }
 
-type ContentTypeFilter = 'all' | 'concept_only' | 'etymology_only' | 'problems_only';
+type ContentTypeFilter = 'all' | 'concept_only' | 'problems_only';
 
 export const PageStudyMode: React.FC<PageStudyModeProps> = ({
   qas,
@@ -204,14 +203,12 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
   };
 
   // 페이지별 통합 스트림 구성:
-  // 1) 개념 본문 · THE 알기 · 개념 체크 Q&A (problemId 없음 & 용어·어원·원리 아님)
-  // 2) 이 페이지의 용어·어원·원리 심화 Q&A (problemId 없음 & 용어·어원·원리)
-  // 3) 원문 문항 + 해당 문항에 속한 모든 내장 Q&A (해설·선지 분해 포함, 절대 별도 카드로 분리하지 않음)
+  // 1) 개념 본문 · THE 알기 · 개념 체크 Q&A (problemId 없음, 각 카드 하단에 💡 쉬운 설명 + 📖 용어·어원 + 👤 과학자 소개 내장)
+  // 2) 원문 문항 + 해당 문항에 속한 모든 내장 Q&A (해설·선지 분해 포함, 절대 별도 카드로 분리하지 않음)
   interface PageBundle {
     page: number;
     section: SectionId;
     conceptQAs: AtomicQA[];
-    etymologyQAs: AtomicQA[];
     problemEntries: { problem: ProblemItem; embeddedQAs: AtomicQA[] }[];
   }
 
@@ -222,7 +219,7 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
     const ensureBundle = (page: number, section: SectionId): PageBundle => {
       let b = pageMap.get(page);
       if (!b) {
-        b = { page, section, conceptQAs: [], etymologyQAs: [], problemEntries: [] };
+        b = { page, section, conceptQAs: [], problemEntries: [] };
         pageMap.set(page, b);
       }
       return b;
@@ -238,26 +235,21 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
       return true;
     };
 
-    // 1 & 2. 독립 개념 Q&A + 용어·어원·원리 심화 (problemId 없는 항목만)
+    // 1. 독립 개념 Q&A (problemId 없는 항목만)
     if (typeFilter !== 'problems_only') {
       for (const qa of qas) {
-        if (qa.problemId) continue; // 문항 파생 Q&A는 반드시 해당 원문 문항 카드 내부에만 내장
+        if (qa.problemId) continue;
         if (!inScope(qa.page, qa.section)) continue;
         if (!matchesStatus(qa.id)) continue;
         if (!matchesQaSearch(qa, qLower)) continue;
 
-        const isEty = qa.sourceType === '용어·어원·원리';
-        if (typeFilter === 'etymology_only' && !isEty) continue;
-        if (typeFilter === 'concept_only' && isEty) continue;
-
         const bundle = ensureBundle(qa.page, qa.section);
-        if (isEty) bundle.etymologyQAs.push(qa);
-        else bundle.conceptQAs.push(qa);
+        bundle.conceptQAs.push(qa);
       }
     }
 
-    // 3. 원문 문항 + 내장 Q&A
-    if (typeFilter !== 'concept_only' && typeFilter !== 'etymology_only') {
+    // 2. 원문 문항 + 내장 Q&A
+    if (typeFilter !== 'concept_only') {
       for (const prob of problems) {
         if (!inScope(prob.page, prob.section)) continue;
 
@@ -295,7 +287,6 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
       .map((b) => ({
         ...b,
         conceptQAs: b.conceptQAs.sort((a, b2) => naturalIdCompare(a.id, b2.id)),
-        etymologyQAs: b.etymologyQAs.sort((a, b2) => naturalIdCompare(a.id, b2.id)),
         problemEntries: b.problemEntries.sort((a, b2) =>
           naturalIdCompare(a.problem.id, b2.problem.id)
         ),
@@ -353,7 +344,7 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
     );
   };
 
-  const renderQACard = (qa: AtomicQA, idx: number, variant: 'concept' | 'etymology' | 'embedded') => {
+  const renderQACard = (qa: AtomicQA, idx: number, variant: 'concept' | 'embedded') => {
     const isRevealed = showAllAnswers || Boolean(localReveal[qa.id]);
     const noteText = progress.qaNotes[qa.id] || '';
     const isNoteOpen = Boolean(openNotes[qa.id]) || Boolean(noteText);
@@ -366,8 +357,6 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
         ? 'border-amber-300 bg-amber-50/25'
         : st === 'retry'
         ? 'border-violet-300 bg-violet-50/25'
-        : variant === 'etymology'
-        ? 'border-emerald-200 bg-emerald-50/35'
         : variant === 'embedded'
         ? 'border-slate-200 bg-slate-50/75'
         : 'border-slate-200 bg-white shadow-xs';
@@ -377,8 +366,6 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
         ? 'bg-rose-100 text-rose-700 border-rose-200'
         : qa.sourceType === '옳은 선지'
         ? 'bg-emerald-100 text-emerald-700 border-emerald-200'
-        : qa.sourceType === '용어·어원·원리'
-        ? 'bg-teal-100 text-teal-800 border-teal-200'
         : 'bg-indigo-50 text-indigo-700 border-indigo-200';
 
     return (
@@ -478,10 +465,7 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
     );
   };
 
-  const totalRenderedConcepts = pageBundles.reduce(
-    (acc, b) => acc + b.conceptQAs.length + b.etymologyQAs.length,
-    0
-  );
+  const totalRenderedConcepts = pageBundles.reduce((acc, b) => acc + b.conceptQAs.length, 0);
   const totalRenderedProblems = pageBundles.reduce((acc, b) => acc + b.problemEntries.length, 0);
   const totalRenderedEmbedded = pageBundles.reduce(
     (acc, b) => acc + b.problemEntries.reduce((s, e) => s + e.embeddedQAs.length, 0),
@@ -672,7 +656,6 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
           >
             <option value="all">교재 순서 전체 보기</option>
             <option value="concept_only">개념 본문·체크 Q&A만</option>
-            <option value="etymology_only">용어·어원·원리 심화만</option>
             <option value="problems_only">원문 문항(+내장 Q&A)만</option>
           </select>
 
@@ -693,7 +676,7 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
           </select>
 
           <span className="text-xs font-semibold text-slate-500 ml-auto">
-            표시 중: 개념·어원 {totalRenderedConcepts} · 문항 {totalRenderedProblems} (내장 Q&A{' '}
+            표시 중: 개념 {totalRenderedConcepts} · 문항 {totalRenderedProblems} (내장 Q&A{' '}
             {totalRenderedEmbedded})
           </span>
         </div>
@@ -739,9 +722,6 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
               </div>
               <div className="flex items-center gap-2.5 text-xs text-slate-300 font-semibold">
                 {bundle.conceptQAs.length > 0 && <span>개념 {bundle.conceptQAs.length}</span>}
-                {bundle.etymologyQAs.length > 0 && (
-                  <span className="text-emerald-300">용어·어원 {bundle.etymologyQAs.length}</span>
-                )}
                 {bundle.problemEntries.length > 0 && (
                   <span className="text-amber-300">문항 {bundle.problemEntries.length}</span>
                 )}
@@ -759,18 +739,7 @@ export const PageStudyMode: React.FC<PageStudyModeProps> = ({
               </div>
             )}
 
-            {/* 2. 이 페이지의 용어 · 어원 · 원리 심화 */}
-            {bundle.etymologyQAs.length > 0 && (
-              <div className="space-y-3">
-                <div className="flex items-center gap-2 text-xs font-extrabold text-emerald-800 px-1">
-                  <Sparkles className="w-4 h-4 text-emerald-600" />
-                  <span>이 페이지의 용어 · 어원 · 원리 심화 ({bundle.etymologyQAs.length}개)</span>
-                </div>
-                {bundle.etymologyQAs.map((qa, i) => renderQACard(qa, i, 'etymology'))}
-              </div>
-            )}
-
-            {/* 3. 원문 문항 + 내장 최소단위 Q&A (접힘 없이 전부 펼침) */}
+            {/* 2. 원문 문항 + 내장 최소단위 Q&A (접힘 없이 전부 펼침) */}
             {bundle.problemEntries.length > 0 && (
               <div className="space-y-5">
                 <div className="flex items-center gap-2 text-xs font-extrabold text-amber-800 px-1">

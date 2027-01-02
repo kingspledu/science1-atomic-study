@@ -133,8 +133,8 @@ export const ProjectDocs: React.FC<ProjectDocsProps> = ({ qas, problems }) => {
       icon: <BookText className="w-4 h-4 text-indigo-600" />,
     },
     {
-      title: 'src/data/ (15개 JSON 청크 원본)',
-      desc: '단원별 12개 본문·문제 청크 + 3개 핵심 용어·어원 심화 청크 및 통합 로더(index.ts)',
+      title: 'src/data/ (12개 JSON 청크 원본)',
+      desc: '단원별 12개 본문·문제 청크(각 카드에 💡 쉬운 설명 + 📖 용어·어원 + 👤 과학자 소개 내장) 및 로더',
       href: `${REPO_URL}/tree/main/src/data`,
       icon: <Database className="w-4 h-4 text-teal-600" />,
     },
